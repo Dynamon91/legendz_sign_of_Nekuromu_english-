@@ -468,3 +468,30 @@ needed for cold quest return.
   and tests on real phones remain open.
 
 ![Reborn naming, legacy Continue, and two cold quest returns](preview/virtual-doll-compatibility.png)
+
+### Virtual Doll Safe Rollover Preview
+
+- The existing full-journal exit now tries to reclaim one sector.
+  Each candidate must contain only known DQM2 records with valid
+  checksums and erased padding. The routine checks for the native
+  timestamp keys outside the journal in both banks and keeps the
+  pending key. It verifies the erased sector before returning to
+  the original writer, which commits the record tag last. It
+  does not alter campaign slots or erase the other sector.
+- Using disposable full-journal fixtures with genuine records,
+  arranged the referenced records so either sector could be the
+  stale one. Each variant reused the correct sector and a native
+  Windhome quest returned after a restart: 100 XP, 2,845 total.
+  Both battery files matched the previous manually renewed run
+  outside the journal. The unreclaimed sector stayed exact.
+- With both sectors referenced, a bad checksum in the only
+  otherwise stale sector, or an unknown record there, the
+  routine did not erase anything or append a new record. The
+  copy-only utility remains a fallback before departure. A
+  record never written cannot be recovered with that utility.
+- The ordinary non-full Clearbay cold return remained entirely
+  byte-identical. Tests used the desktop mGBA core. Phone apps,
+  real-hardware power loss, native multi-slot reset and a full
+  campaign without a physical Doll are still unverified.
+
+![Matched cold returns after automatic journal recycling](preview/virtual-doll-rollover.png)
