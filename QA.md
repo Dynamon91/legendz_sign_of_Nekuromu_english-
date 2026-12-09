@@ -626,3 +626,19 @@ needed for cold quest return.
   untranslated, and the idle cold-start ownership issue is unchanged.
 
 ![Alternate Windhome diary entries](preview/windhome-alternate-diary.png)
+
+
+### Idle Doll ownership diagnosis
+
+- The latest preview reproduced the issue in mGBA with a genuine
+  post-claim battery. Windhome awarded 173 XP and a Tornado Card; the
+  reopened campaign retained its save but Auto-Quest rejected the Doll.
+- The cold read was blank. Replaying from the same prompt with only the
+  genuine updated Doll restored in a disposable snapshot passed the
+  native check. Blank and invalid records failed. The earlier valid
+  quest record also passed, but differed from the settled record by
+  29 bytes; restoring it would roll back Doll data.
+- [Code trace and reproducible QA](src/save-migration/IDLE-OWNERSHIP.md).
+  The public ROM patch is unchanged.
+
+![Cold restart rejection and native acceptance with the restored test record](preview/idle-doll-ownership.png)

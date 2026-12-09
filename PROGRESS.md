@@ -23,6 +23,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Idle Doll ownership diagnosis | Reproduced the cold failure in mGBA. The authentic post-return Doll passes the same check in a controlled replay; the battery journal has only its earlier state. |
 | Windhome Alternate Diary | Translated four tree and broken-altar diary passages. All four tips kept identical XP, loot and battery saves in paired cold mGBA replays. |
 | Windhome Diary and Banner | Translated six Japanese diary entries and the Middlesouth arrival subtitle. Native mGBA playback produced identical rewards and battery saves. |
 | Auto-Quest Text Cleanup | Restored the missing apostrophe and redrew the return greeting. Translated five ownership and 0 HP warning pages. The matched Windhome reward and battery save stayed the same. |
@@ -76,7 +77,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Reproduce the idle cold-start Doll ownership failure with this build, then trace which post-return Doll data is missing when Continue loads.
+Prototype a separate record for the updated Doll after quest return. Test that it survives an idle restart without rolling back stats or repeating rewards.
 
 ## Updating this tracker
 
