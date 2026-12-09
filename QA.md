@@ -140,3 +140,27 @@ below the panel are unchanged.
   solved by this typography update.
 
 ![Before and after: bolder results and diary text](preview/auto-quest-readability.png)
+
+### Clearbay Clue English Preview
+
+- Translated 23 pages in the Clearbay Search Tip block, including three
+  failure-path pages not reached in the successful replay. The live
+  scene shows Triton, his hilltop monument clue, the Emerald Pearl
+  instruction, and the guide's summary in readable bold English.
+- Each line retains the original renderer's width and character-cell
+  count. English text has the correct solid background in the dialogue
+  font and matching transparent colors in the alternate font. An
+  earlier draft let part of the beach show through the letters; matched
+  mGBA captures confirmed that artifact is gone. Portrait and beach art
+  are unchanged. Only the Triton record is edited in the isolated
+  Auto-Quest nameplate table.
+- Matched mGBA runs from the same disposable Clearbay battery save and
+  fixed test RTC produced byte-identical complete battery saves. The
+  Quest Tonic, XP (57 earned in this run), and next-site unlock remained
+  intact. The game returned to the field. The failure dialogue and
+  later act of placing the Emerald Pearl were not played in this run.
+- Main boots; Giant Crab entrance, commands and Help pixel-match the
+  previous build; both BPS roundtrips passed. The optional Flash Lab is
+  still required for cold quest return.
+
+![The Clearbay clue before and after](preview/clearbay-clue.png)
