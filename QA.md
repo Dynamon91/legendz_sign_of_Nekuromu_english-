@@ -495,3 +495,22 @@ needed for cold quest return.
   campaign without a physical Doll are still unverified.
 
 ![Matched cold returns after automatic journal recycling](preview/virtual-doll-rollover.png)
+
+### Virtual Doll Save Warning Preview
+
+- The virtual link can acknowledge a write even when the flash journal
+  cannot persist it. The game now marks a qualifying quest write as
+  pending until the flash tag commits. The departure and shutdown
+  dialogue show separate campaign and Doll results on failure.
+- Desktop mGBA: the both-referenced, bad-checksum and unknown-layout
+  fixtures displayed the warning, and all three battery saves matched
+  the equivalent Safe Rollover runs byte-for-byte. The two successful
+  rollover cases also matched byte-for-byte and showed the original
+  success path. A cold Windhome return again awarded 100 XP and matched
+  the earlier save exactly. The Giant Crab entrance and battle command
+  screenshots matched the earlier build pixel for pixel.
+- The warning does not repair an unrecorded quest. A backup from before
+  departure is still required if both sectors must be preserved. Phone
+  apps and real hardware remain unverified.
+
+![Auto-Quest warning and successful sync in mGBA](preview/virtual-doll-save-warning.png)

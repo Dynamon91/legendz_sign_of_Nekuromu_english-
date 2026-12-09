@@ -14,11 +14,11 @@ Apply the main BPS to your own clean Japanese **BLVJ rev. 0** dump, not to an ol
 
 ## One-step virtual Doll patch
 
-[Download the Virtual Doll safe-rollover preview](patches/Legendz-Virtual-Doll-Safe-Rollover-Preview.zip) for the Ruby Crystal translation with Flash Lab already included. Apply it directly to the clean Japanese BLVJ rev. 0 dump. Do not stack another patch over it.
+[Download the Virtual Doll Save Warning Preview](patches/Legendz-Virtual-Doll-Save-Warning-Preview.zip) for the Ruby Crystal translation with Flash Lab already included. Apply it directly to the clean Japanese BLVJ rev. 0 dump. Do not stack another patch over it.
 
-The preview declares 128 KiB flash and can automatically recycle a full journal sector when none of its records is still needed. Try it on a copy of your battery save. A journal with referenced records in both sectors still needs manual maintenance; the ZIP includes the copy-only tool. Desktop mGBA core tests cover naming, legacy Continue, cold quest returns and the rollover cases. Real phone apps and other cores still need testing.
+The preview declares 128 KiB flash and safely recycles a full stale journal sector. If it cannot record the quest, it now distinguishes a saved campaign from a failed Doll write. Use a copy of your battery save. Desktop mGBA was tested; phone apps and other cores remain unverified.
 
-[Previous compatibility preview](patches/Legendz-Ruby-Crystal-Virtual-Doll-Preview.zip)
+[Warning screenshots](preview/virtual-doll-save-warning.png) · [Previous safe-rollover preview](patches/Legendz-Virtual-Doll-Safe-Rollover-Preview.zip) · [Earlier compatibility preview](patches/Legendz-Ruby-Crystal-Virtual-Doll-Preview.zip)
 
 ## Gameplay preview
 
