@@ -1,0 +1,30 @@
+# Legendz project progress
+
+**[████░░░░░░] 4/10 milestones verified**
+
+This counts verified milestones, not the percentage of translation or gameplay completed.
+
+- [x] ROM mapping and working patch workflow.
+- [x] First summon and first battle without the physical Soul Doll Adapter in mGBA.
+- [x] English title screen and artwork.
+- [x] English naming screens and playable opening.
+- [ ] Full campaign translation. Ending dialogue is translated; the full route still needs checking.
+- [ ] All menus, battle text, items, moves, and system messages. All 210 named moves are translated; 188 additional battle-name entries are in the latest checkpoint.
+- [ ] Side dialogue, Auto-Quest diary, remaining graphics, and credits.
+- [ ] Full Soul Doll roster and unlock rules. Seven virtual profiles have been tested.
+- [ ] Independent persistent Doll data across saves and verified Reset Doll. The Flash Lab is optional and experimental.
+- [ ] Full New Game-to-ending playthrough without the adapter, including native progression, rewards, and save/continue.
+
+## Verified checkpoints
+
+| Checkpoint | Evidence |
+| --- | --- |
+| Battle Names | Natural Wisp encounter in mGBA, checking the entrance and HP nameplate. Six additional display-only name samples. Giant Crab regression check passed. |
+| Battle Messages | 18 English battle messages; verified entrance, summon, failed escape, and resisted attack in mGBA. |
+| Battle Commands | Five English commands selected with native controls; the sixth graphic was checked separately. |
+| Lindblum fix | Corrected arrival matches the Japanese original pixel for pixel in mGBA. |
+| Move Catalog | All 210 named move records translated. Combat record parameters unchanged. |
+
+## Updating this tracker
+
+Record each published patch, its test evidence, and what remains unverified. Only check off a milestone when its full scope has been tested. Refresh the README and preview if the latest release changes.

@@ -1,0 +1,14 @@
+*.gba
+*.gb
+*.gbc
+*.rom
+*.sav
+*.srm
+*.ss*
+*.state
+*.sgm
+*.mGBA
+__pycache__/
+*.pyc
+/local/
+/build/
