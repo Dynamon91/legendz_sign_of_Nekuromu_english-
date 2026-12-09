@@ -19,6 +19,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Reborn Names | Added 189 English creature-name entries to Reborn portraits. Verified the native starter hatch through naming and syncing in mGBA; six other nameplates were display-tested. |
 | Reborn Naming Hotfix | Replaced the Japanese fresh-Doll nickname placeholder with editable Ally. Both default and edited names synced and appeared in dialogue in mGBA. Clock and Giant Crab regression frames were unchanged. |
 | Giant Crab Display Hotfix | Fixed Help clipping and the encounter name spacing. Tested both Help panels and completed the fight through the island transition in mGBA. |
 | Battle Cues | English field warning and both battle Help labels. R opened both Help panels and the natural Wisp encounter matched the previous build. |

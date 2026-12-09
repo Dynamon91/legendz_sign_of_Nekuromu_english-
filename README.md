@@ -6,15 +6,17 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 
 ## Current playable checkpoint
 
-**Reborn Naming Hotfix · 4/10 whole-project milestones verified**
+**Reborn Names English Preview · 4/10 whole-project milestones verified**
 
-[Download the cumulative patch ZIP](patches/Legendz-Reborn-Naming-Hotfix.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
+[Download the cumulative patch ZIP](patches/Legendz-Reborn-Names-English-Preview.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
 
 Apply the main BPS to your own clean Japanese **BLVJ rev. 0** dump, not to an older patched ROM. The ZIP includes the patcher and expected checksums. The optional Flash Lab is experimental; back up your battery save before trying it.
 
 ## Gameplay preview
 
-![Reborn nickname entry and dialogue in mGBA](preview/reborn-naming.png)
+![Reborn English creature nameplates in mGBA](preview/reborn-names.png)
+
+[Reborn nickname entry](preview/reborn-naming.png)
 
 [Giant Crab and Help display fixes](preview/giant-crab-hotfix.png)
 
