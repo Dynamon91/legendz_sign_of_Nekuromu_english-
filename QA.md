@@ -1,7 +1,7 @@
-# Open localization issues
+# Localization audit
 
-Latest build audited: **Field Locations English Preview**. These findings do
-not represent a new release. No changes were made to the playable patch.
+Initial build audited: **Field Locations English Preview**. The five
+findings below are resolved in **Auto-Quest Map English Preview**.
 
 ## Auto-Quest: region banner and location card
 
@@ -20,9 +20,12 @@ The guide's instructions are English, but five labels remain Japanese:
 
 ![Untranslated labels in the live Auto-Quest map and location card](preview/auto-quest-text-audit.png)
 
-Acceptance check: the localized labels fit at 240×160 without changing
-the level, duration, star rating, or map selection. Also check a second
-site and a region change for stale tiles and other untranslated names.
+Fixed the banner, all 73 site titles, the three stat labels, and four map
+commands. Compared live Wind Lea and Clearbay cards at 240×160 in mGBA
+and confirmed their stats and frame artwork were preserved. Other region
+banners and map transitions are still open for later review.
+
+![Localized Auto-Quest map and card](preview/auto-quest-map.png)
 
 ## False positive ruled out
 

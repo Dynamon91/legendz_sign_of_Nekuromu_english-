@@ -1,34 +1,34 @@
-Legendz: Sign of Nekuromu | Field Locations English Preview
+Legendz: Sign of Nekuromu | Auto-Quest Map English Preview
 
-Apply the cumulative patch to your own clean Japanese BLVJ rev. 0
+Apply the cumulative BPS patch to your own clean Japanese BLVJ rev. 0
 ROM, not to an older preview. Back up your in-game battery save first.
 
-  py bps_patch.py apply original.gba Legendz-Field-Locations-English-Preview.bps Legendz-English.gba
+  py bps_patch.py apply original.gba Legendz-Auto-Quest-Map-English-Preview.bps Legendz-English.gba
 
-The field Command menu now shows English location names below Coins.
-All 87 location labels were localized. Long names are shortened only
-on this screen to fit its native 12-cell row. Story dialogue, map IDs,
-travel, rewards, and progression are unchanged. Other screens that
-look up location names have not been updated by this patch.
+The Emerald Isles banner, all 73 site-card names, the four map commands,
+and the Level, Time and Difficulty labels are in English. Some names are
+shortened to fit the native eight-cell title. Quest levels, time, star
+ratings, requirements, story flags, saves and rewards are unchanged.
+This preview does not translate the other regional banner graphics or
+claim that quests were finished across every map.
 
-Opened, closed, and reopened the Command menu in mGBA on the original
-Middlesouth route. All 87 labels were exercised in the same native
-renderer with display-only samples. In frame-matched comparisons no
-pixels changed outside the location row. This is not a playthrough of
-all 87 locations.
+In mGBA, reached the map through the normal field Auto-Quest menu
+without an adapter and moved from Wind Lea to Clearbay. Compared the
+live command menu and both site cards against the previous patch, and
+rendered all 73 labels in the original site-card renderer using display
+samples. The samples do not represent 73 completed quests.
 
 OPTIONAL FLASH LAB. Use a copy of your battery save. Apply to the
 cumulative English ROM from the first command, not the clean Japanese ROM.
 The experimental reset code is not validated on hardware.
 
-  py bps_patch.py apply Legendz-English.gba OPTIONAL-LAB-ONLY-Field-Locations.bps Legendz-LAB.gba
+  py bps_patch.py apply Legendz-English.gba OPTIONAL-LAB-ONLY-Auto-Quest-Map.bps Legendz-LAB.gba
 
 No original ROM, emulator, battery save, or replay fixture is included.
-To rebuild this pass from Inventory and Records English Hotfix, use
-build_locations.py and locations.tsv. verify_labels.py checks paired
-mGBA captures and 87 native-renderer samples.
+Builders use Python, Pillow and DejaVu Sans Bold. Start with the verified
+Field Locations English Preview ROM when running build_quest_map.py.
 
 SHA-256:
 aff1d97032fa2a927ed71e44bf5b77fd281cb352159d580ff2ede96c778c5556  ../original.gba
-56e44e0eccc7210a3dd4ba63f351afec1ea2075cd184b5f48ee8a53eeda9794a  locations.gba
-3e366b6559501efaa87e53f540b6baf7da7901dc35513f8faa30a2ad9db44259  locations-lab.gba
+2c2c16a384da010faea34323c91383c4855cd158889473cde51d19c4b8cea676  quest-map.gba
+3f9c05f7531f188ff40b20a22670b5919c915857d8917a0c0c95e1bd87ee991f  quest-map-lab.gba

@@ -17,12 +17,13 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Open QA findings
 
-[Auto-Quest map and location card: five Japanese labels reproduced in mGBA](QA.md). No milestone changed.
+[Auto-Quest map audit and fix verification](QA.md). The first region and site cards are localized; other region banners still need review.
 
 ## Verified checkpoints
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Auto-Quest Map | Fixed all five labels from the audit, four map commands, and all 73 site names. Verified the Wind Lea and Clearbay cards in live mGBA gameplay and checked all titles in native display samples. |
 | Field Locations | Localized all 87 names in the field Command menu. Reopened it on the live Middlesouth route and checked all label layouts in native mGBA display samples. No pixels changed outside the location row. |
 | Inventory and Records | Completed the Sort graphic on both inventory tabs and removed leftover Japanese suffixes from six Records counters. Verified all three sort modes and the four Records tabs in mGBA. |
 | Support Effects | Translated all 51 long battle Help entries including the no-effect message. Checked every entry in mGBA display fixtures and verified the normal battle Help screen was unchanged. |
