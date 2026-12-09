@@ -720,3 +720,15 @@ The downloadable patch is unchanged.
   The public download is unchanged.
 
 ![Automatic reuse, protected-storage warning and confirmed Reset](preview/doll-storage-reuse.png)
+
+## SkyEmu v4: full Doll storage and Reset
+
+The automatic reuse lab now passed a second desktop core. The full
+first-sector fixture kept its existing native reference, reclaimed the
+second sector, and restored the exact 128-byte Doll after a process
+restart. Protecting both sectors retained the campaign and displayed
+the Doll-save warning. All three return cases awarded the same Tornado
+Card and 176 XP. Final Reset cancel was byte-identical; confirm changed
+only Doll records, and cold Continue still loaded the campaign. The
+Reset details panel still shows Japanese species and field labels.
+The public patch is unchanged. See the [replay and captures](src/doll-reuse-lab/SKYEMU.md).

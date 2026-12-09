@@ -23,6 +23,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| SkyEmu full-storage retest | Reclaimed only the unreferenced sector, restored the exact Doll and 176 XP reward on a fresh process, and verified Reset confirm and cancel. [Replay and results](src/doll-reuse-lab/SKYEMU.md). |
 | Automatic Doll reuse lab | Both storage sectors can be reused without Reset. Real native keys, unknown data and external reference fixtures were protected. The second sector restored the Doll after restarting. |
 | New Game warnings and fresh Reborn | Localized 13 title pages. After a confirmed reset, a fresh Hexadragon named Ally hatched and continued after restarting. Fixed a false save warning in the lab. |
 | Doll capacity lab | Reused a full sector of reset records; protected live or unfamiliar storage and showed a separate Doll-save warning. Campaign bytes matched controls in all seven mGBA cases. |
@@ -82,7 +83,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Replay the full-store return and idle restart on another emulator core. The Reborn greeting still needs its dynamic species name translated.
+Test interrupted saving during sector reclaim and Reset Doll using copies of the campaign save, before folding the lab into the public patch. The Reborn greeting still needs its dynamic species name translated.
 
 ## Updating this tracker
 

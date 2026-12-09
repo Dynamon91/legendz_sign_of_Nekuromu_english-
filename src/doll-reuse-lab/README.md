@@ -61,3 +61,9 @@ the Reset result. No original ROM, battery or save state is included.
 Test the same full-store return and idle restart on another emulator
 core, and verify behavior under an interrupted write and reset.
 Independently authored save-slot and phone tests are still open.
+
+## Second-core verification
+
+The unchanged lab also passed the full storage return, cold restart and
+Reset checks in desktop SkyEmu v4. See [the replay and screenshots](SKYEMU.md).
+This is not yet a public patch update or a mobile test.
