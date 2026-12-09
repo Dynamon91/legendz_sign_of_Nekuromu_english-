@@ -732,3 +732,12 @@ Card and 176 XP. Final Reset cancel was byte-identical; confirm changed
 only Doll records, and cold Continue still loaded the campaign. The
 Reset details panel still shows Japanese species and field labels.
 The public patch is unchanged. See the [replay and captures](src/doll-reuse-lab/SKYEMU.md).
+
+## SkyEmu v4: interruption before virtual Doll commit
+
+Nine byte-operation checkpoint images cold-booted without campaign
+damage or a repeated reward. Auto-Quest rejected the Doll in four
+return cases before its commit tag, even though the campaign already
+contained the new reward. After the tag it restored exactly. A cut
+before completion of Reset could leave the original Doll available;
+retrying Reset finished the operation. [Reproduction and release blocker](src/doll-reuse-lab/INTERRUPTIONS.md).

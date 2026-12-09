@@ -23,6 +23,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Interrupted Doll storage QA | Nine fresh SkyEmu boots preserved the campaign. Closing before Doll commit still loses access to the updated Doll; Reset can be retried after a partial reset. [Evidence](src/doll-reuse-lab/INTERRUPTIONS.md). |
 | SkyEmu full-storage retest | Reclaimed only the unreferenced sector, restored the exact Doll and 176 XP reward on a fresh process, and verified Reset confirm and cancel. [Replay and results](src/doll-reuse-lab/SKYEMU.md). |
 | Automatic Doll reuse lab | Both storage sectors can be reused without Reset. Real native keys, unknown data and external reference fixtures were protected. The second sector restored the Doll after restarting. |
 | New Game warnings and fresh Reborn | Localized 13 title pages. After a confirmed reset, a fresh Hexadragon named Ally hatched and continued after restarting. Fixed a false save warning in the lab. |
@@ -83,7 +84,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Test interrupted saving during sector reclaim and Reset Doll using copies of the campaign save, before folding the lab into the public patch. The Reborn greeting still needs its dynamic species name translated.
+Prototype a recoverable Doll write before native campaign commit, then repeat the same interruption checks before folding the lab into the public patch. The Reborn greeting still needs its dynamic species name translated.
 
 ## Updating this tracker
 
