@@ -20,6 +20,12 @@ The preview declares 128 KiB flash and safely recycles a full stale journal sect
 
 [Warning screenshots](preview/virtual-doll-save-warning.png) · [Previous safe-rollover preview](patches/Legendz-Virtual-Doll-Safe-Rollover-Preview.zip) · [Earlier compatibility preview](patches/Legendz-Ruby-Crystal-Virtual-Doll-Preview.zip)
 
+### Importing a legacy battery save
+
+[Download the save preparation tool](patches/Legendz-Virtual-Doll-Save-Migration.zip) · [Instructions](src/save-migration/README.md) · [Emulator screenshots](preview/legacy-save-migration.png)
+
+Some emulators can open a 64 KiB save but fill the added flash bank with zeroes, which prevents a new Auto-Quest record from being written. The tool makes a separate 128 KiB copy and preserves your original campaign data. A prepared save supported a new departure in desktop mGBA and a return after fully restarting SkyEmu v4. This does not require reapplying the ROM patch. Phone app support is not yet verified.
+
 ## Gameplay preview
 
 ![The Cloud Giant gives the Ruby Crystal at Windhome](preview/ruby-crystal-quest.png)

@@ -514,3 +514,29 @@ needed for cold quest return.
   apps and real hardware remain unverified.
 
 ![Auto-Quest warning and successful sync in mGBA](preview/virtual-doll-save-warning.png)
+
+### Legacy Save Migration
+
+- Used the unmodified SkyEmu v4 GBA core and its native save loader
+  (commit `36771a16bfde7eb5c1c0315877b5e465e6f38858`) with a headless
+  input harness. A real 64 KiB save and its byte-preserved padded
+  counterpart both reached Continue. The 64 KiB import had a completely
+  zero-filled upper bank; a fresh game and the padded copy both had
+  erased (`FF`) upper banks.
+- Compared those three exact upper-bank states on the same live mGBA
+  pre-departure fixture. The zero-filled case showed the failure warning
+  and wrote no Doll record. The fresh/padded cases created identical
+  battery files. After a full mGBA restart, the padded case completed
+  Windhome at 2,845 XP (+100 from 2,745).
+- Separately cold-loaded the actual migrated departure save into SkyEmu
+  v4, advanced the test clock to the next day, and opened Auto-Quest.
+  The native return and diary completed and the cartridge save kept
+  its second bank exactly. This separate run (different clock) ended
+  at 2,914 XP, which persisted after another SkyEmu cold launch.
+  Reward logic is unchanged.
+- Tests exercise guarded raw 64 KiB and fully zero-filled 128 KiB padding,
+  refusal of unknown layouts and already populated upper banks, and
+  output-path collisions. Existing ROM/BPS and story data are unchanged.
+  The full departure and return in the same phone app are not verified.
+
+![Side-by-side failure, successful sync, and SkyEmu return](preview/legacy-save-migration.png)

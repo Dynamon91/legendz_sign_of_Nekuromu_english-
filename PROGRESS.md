@@ -23,6 +23,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Legacy Save Migration | Verified SkyEmu v4 zero-fills raw 64 KiB imports. Backing up and padding the save restored quest writes in the matched mGBA trial; SkyEmu completed the stored quest after a cold launch. |
 | Virtual Doll Save Warning | Shows a readable warning when the quest record cannot be saved. Both sector-reuse cases still wrote identical saves, and a cold mGBA return awarded the same 100 XP. |
 | Virtual Doll safe-rollover preview | Verified automatic recycling of either fully stale sector, a cold return after each, and non-erasure when both sectors are referenced or the candidate is invalid. Phone tests and full campaign remain open. |
 | Virtual Doll compatibility preview | Declared 128 KiB flash, verified legacy Continue and cold returns in the desktop mGBA core, and reproduced the 32-slot limit. Optional backup-only cleanup passed an active-quest test. Automatic rollover and phone testing remain open. |
@@ -68,6 +69,10 @@ This counts verified milestones, not the percentage of translation or gameplay c
 | Battle Commands | Five English commands selected with native controls; the sixth graphic was checked separately. |
 | Lindblum fix | Corrected arrival matches the Japanese original pixel for pixel in mGBA. |
 | Move Catalog | All 210 named move records translated. Combat record parameters unchanged. |
+
+## Next milestone step
+
+Run Auto-Quest from departure to reward in the same phone emulator, using a prepared battery save and fully closing the app between departure and return.
 
 ## Updating this tracker
 
