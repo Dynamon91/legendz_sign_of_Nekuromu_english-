@@ -233,3 +233,29 @@ needed for cold quest return.
   resolution. Both cumulative and lab BPS roundtrips passed.
 
 ![Before and after: the live Capekeep Timber instructions](preview/capekeep-bridge.png)
+
+### Dirge Mt and Pearl Clues English Preview
+
+- Translated 46 pages for the memorial, Peryton, and the Vampire's
+  directions. All were rendered at 240×160, including layout samples
+  for alternate branches. Original line cell counts, dialogue control
+  codes and nickname substitutions are intact.
+- A disposable map fixture made Odd Bog and Fiendkey selectable so the
+  quest paths could be tested without claiming a natural unlock.
+  Commit/build outputs contain no fixture code or data. The game used
+  its native quest scripts and rewards after normal departure. In the
+  matched first Odd Bog return, the first flower was placed at the
+  memorial and the Vampire directed the player south. A return journey
+  placed a second flower; the third traversal brought out Peryton and
+  awarded a Platinum Stone. No flower counters or items were injected.
+- An early draft's longer Latin nameplates altered the level-up stat
+  roll on the third visit. The final patch packs the names into their
+  original sprite counts and positions them inside the existing bars.
+  Matched mGBA cold returns from the first and third departure saves had
+  byte-identical complete battery saves, including the Platinum Stone,
+  level-up stats, 583 total XP and 100 coins on the third return.
+- The normal map unlock chain and the full Emerald Pearl-to-Ruby-Peaks
+  trip remain unverified. Main boots; Giant Crab entrance, commands and
+  Help are pixel-identical; both BPS roundtrips passed.
+
+![Peryton and the Vampire before and after translation](preview/dirge-mt-pearl-clues.png)
