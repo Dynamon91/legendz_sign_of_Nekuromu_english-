@@ -6,15 +6,17 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 
 ## Current playable checkpoint
 
-**Emerald Pearl and Anna English Preview · 4/10 whole-project milestones verified**
+**Carbuncle and Gold Pit English Preview · 4/10 whole-project milestones verified**
 
-[Download the cumulative patch ZIP](patches/Legendz-Emerald-Pearl-and-Anna-English-Preview.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
+[Download the cumulative patch ZIP](patches/Legendz-Carbuncle-and-Gold-Pit-English-Preview.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
 
 Apply the main BPS to your own clean Japanese **BLVJ rev. 0** dump, not to an older patched ROM. The ZIP includes the patcher and expected checksums. The optional Flash Lab is required to finish Auto-Quests across a restart. Start the quest in the Lab and use a copy of your battery save.
 
 ## Gameplay preview
 
-![Scylla victory, Emerald Pearl reward, and Spriggan’s loan](preview/emerald-pearl-and-anna.png)
+![Surf Tor return and Carbuncle text checks](preview/carbuncle-and-surf-tor.png)
+
+[Scylla victory and Spriggan’s Pearl loan](preview/emerald-pearl-and-anna.png)
 
 [Spriggan at Calm Lea and the first Scylla encounter](preview/spriggan-and-scylla.png)
 

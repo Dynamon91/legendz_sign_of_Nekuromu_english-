@@ -343,3 +343,30 @@ needed for cold quest return.
   at the Surf Tor monument still need live verification.
 
 ![Scylla victory and loan playthrough with Anna layout sample](preview/emerald-pearl-and-anna.png)
+
+### Carbuncle and Gold Pit English Preview
+
+- Translated 23 pages across Carbuncle's desert rescue and Gold
+  Pit clue. Used the existing Quest Tonic and Gold Pit labels.
+  Checked both branches in the native 240×160 renderer through
+  display fixtures. Original line timing and control codes match;
+  the rescue and the new map unlock are not yet verified live.
+- Continued from the live post-loan test save through Fiendkey,
+  Odd Bog, Dryfield, Capekeep, Clearbay, Wind Lea and Surf Tor.
+  Cursor placement was assisted, but each departure, return,
+  payout and map hop was native. No new map access or item
+  edits were made on this route beyond the inherited earlier
+  access fixture. The second Surf Tor trip reached the monument,
+  but it took the missing-item branch.
+- The same missing-item branch occurred on a disposable shortcut
+  with the initial map position moved to Surf Tor directly after
+  the loan. No inventory or result data were edited in that
+  shortcut. Extra travel therefore isn't required to reproduce
+  the blocker. Root cause remains open; no Pearl gate or save
+  logic was bypassed in this release.
+- The matched first Surf Tor return in the previous and current
+  builds produced identical battery saves. Both BPS roundtrips
+  passed. The main boot and Giant Crab entrance/commands/Help
+  checks passed.
+
+![Surf Tor blocker and Carbuncle dialogue layout tests](preview/carbuncle-and-surf-tor.png)
