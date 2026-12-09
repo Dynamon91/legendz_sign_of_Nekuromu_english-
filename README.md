@@ -6,15 +6,17 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 
 ## Current playable checkpoint
 
-**Soul Doll Readability Hotfix · 4/10 whole-project milestones verified**
+**UI Readability Audit · 4/10 whole-project milestones verified**
 
-[Download the cumulative patch ZIP](patches/Legendz-Soul-Doll-Readability-Hotfix.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
+[Download the cumulative patch ZIP](patches/Legendz-UI-Readability-Audit.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
 
 Apply the main BPS to your own clean Japanese **BLVJ rev. 0** dump, not to an older patched ROM. The ZIP includes the patcher and expected checksums. The optional Flash Lab is experimental; back up your battery save before trying it.
 
 ## Gameplay preview
 
-![Soul Doll stat labels before and after the contrast fix in mGBA](preview/soul-doll-readability.png)
+![Battle name spacing and Skill List sort labels before and after in mGBA](preview/ui-readability-audit.png)
+
+[Soul Doll stat contrast fix](preview/soul-doll-readability.png)
 
 [Native-resolution screenshot](preview/soul-doll-readability-native.png)
 
