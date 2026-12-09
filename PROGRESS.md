@@ -15,6 +15,10 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - [ ] Independent persistent Doll data across saves and verified Reset Doll. The Flash Lab is optional and experimental.
 - [ ] Full New Game-to-ending playthrough without the adapter, including native progression, rewards, and save/continue.
 
+## Open QA findings
+
+[Auto-Quest map and location card: five Japanese labels reproduced in mGBA](QA.md). No milestone changed.
+
 ## Verified checkpoints
 
 | Checkpoint | Evidence |
