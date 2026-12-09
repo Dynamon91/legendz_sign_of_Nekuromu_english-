@@ -17,12 +17,13 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Open QA findings
 
-[Auto-Quest QA findings](QA.md). The optional Flash Lab now finishes two consecutive Wind Lea quests after restart and retains their XP. Clearbay Search Tip also returns to the field. The standard build still lacks cold-return Doll persistence. All region banners, site cards, and result labels are localized. The reward card and 12 English diary openings use larger lettering. Triton’s Clearbay clue and the Guide’s follow-up have passed a 26-page legibility check. The Surf Tor monument and linked reports are now English. Capekeep’s bridge, the flower memorial, and the Vampire’s Pearl directions are also in English. The diving reports, Shoal tide directions and Spriggan’s Pearl quest dialogue are now English. Pearl activation and the completed Timber delivery route still need end-to-end testing. Live travel to the later regions still needs checking.
+[Auto-Quest QA findings](QA.md). The optional Flash Lab now finishes two consecutive Wind Lea quests after restart and retains their XP. Clearbay Search Tip also returns to the field. The standard build still lacks cold-return Doll persistence. All region banners, site cards, and result labels are localized. The reward card and 12 English diary openings use larger lettering. Triton’s Clearbay clue and the Guide’s follow-up have passed a 26-page legibility check. The Surf Tor monument and linked reports are now English. Capekeep’s bridge, the flower memorial, and the Vampire’s Pearl directions are also in English. The diving reports, Shoal tide directions and Spriggan’s Pearl quest dialogue are now English. The Pearl reward and loan now work in the tested Flash Lab route. Activation at Surf Tor and the completed Timber delivery route still need end-to-end testing. Live travel to the later regions still needs checking.
 
 ## Verified checkpoints
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Emerald Pearl and Anna English Preview | Verified Scylla’s defeat, the Pearl reward and Spriggan’s loan in mGBA. Translated 11 pages for Anna’s sighting and checked their native layouts. |
 | Spriggan and Scylla English Preview | Translated 56 dialogue pages and two Auto-Quest nameplates. Reached Spriggan and played the Dark Sea encounter in mGBA; the Pearl win and loan remain layout-only. |
 | Pearl Dialogue Text Hotfix | Proofread 18 pages at native resolution. Rechecked Deep Sea and flower-memorial returns against earlier saves; native rewards and progress matched. |
 | Pearl Diving and Tides English Preview | Translated 29 diving, item and tide pages. Deep Sea no-find scene ran in mGBA; matching Deep Sea and Fiendkey saves stayed identical. Successful dives and tide branches remain layout-only. |

@@ -6,15 +6,17 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 
 ## Current playable checkpoint
 
-**Spriggan and Scylla English Preview · 4/10 whole-project milestones verified**
+**Emerald Pearl and Anna English Preview · 4/10 whole-project milestones verified**
 
-[Download the cumulative patch ZIP](patches/Legendz-Spriggan-and-Scylla-English-Preview.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
+[Download the cumulative patch ZIP](patches/Legendz-Emerald-Pearl-and-Anna-English-Preview.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
 
 Apply the main BPS to your own clean Japanese **BLVJ rev. 0** dump, not to an older patched ROM. The ZIP includes the patcher and expected checksums. The optional Flash Lab is required to finish Auto-Quests across a restart. Start the quest in the Lab and use a copy of your battery save.
 
 ## Gameplay preview
 
-![Spriggan at Calm Lea and the Scylla encounter](preview/spriggan-and-scylla.png)
+![Scylla victory, Emerald Pearl reward, and Spriggan’s loan](preview/emerald-pearl-and-anna.png)
+
+[Spriggan at Calm Lea and the first Scylla encounter](preview/spriggan-and-scylla.png)
 
 [Deep Sea and Vampire dialogue corrections](preview/pearl-dialogue-text-fix.png)
 

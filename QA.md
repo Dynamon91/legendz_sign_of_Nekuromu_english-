@@ -320,3 +320,26 @@ needed for cold quest return.
   preview. Both BPS roundtrips passed.
 
 ![Live Calm Lea and Dark Sea scenes with a loan layout sample](preview/spriggan-and-scylla.png)
+
+### Emerald Pearl and Anna English Preview
+
+- Retried Dark Sea after the previous loss, using the game's
+  Battle Tip. Scylla surrendered and the result awarded the
+  Emerald Pearl, 330 XP and a level-up. Then returned to Calm Lea,
+  where Spriggan thanked the player and lent the Pearl. The earlier
+  disposable map access fixture was still in use, but no items,
+  level changes or result flags were injected for either trip.
+- Both before/after mGBA cold-return save pairs were byte-identical.
+  The win finished at 1,463 total XP and the loan at 1,563 XP,
+  both with the original 100-coin balance. The comparison used
+  the same saved departure and fixed emulator time for each pair.
+  This confirms the existing translated branches preserve rewards.
+- Translated 11 new pages for Anna and alternate diary reports.
+  Checked all at 240×160 with display fixtures. A live Wood Lk
+  return was also compared, but it did not reach Anna's dialogue.
+  No quest logic changed. Main boots, and Giant Crab entrance,
+  commands and Help remain pixel-identical. Both BPS roundtrips passed.
+- The full natural map unlock chain, Anna's event, and Pearl use
+  at the Surf Tor monument still need live verification.
+
+![Scylla victory and loan playthrough with Anna layout sample](preview/emerald-pearl-and-anna.png)
