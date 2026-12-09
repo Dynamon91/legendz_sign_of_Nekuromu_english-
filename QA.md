@@ -395,3 +395,25 @@ needed for cold quest return.
   Carbuncle's live rescue and the rest of Ruby Peaks remain open.
 
 ![Native packing, monument activation, Ruby Peaks, and Heat Bay](preview/surf-tor-packing.png)
+
+### Gold Pit Mining English Preview
+
+- Translated 10 Gold Pit pages and the Auto-Quest Carbuncle
+  nameplate. Checked all pages at 240×160, including display
+  fixtures for the gem branch. Kept the original text cell and
+  six-sprite nameplate counts, and left the main-game name alone.
+- Continued the native route from Heat Bay to Windhome via
+  Dry Dune. Without a drink, Carbuncle left and Gold Pit remained
+  locked. Packing Quest Tonic gave the native rescue and opened
+  Gold Pit. No new map access, items or quest flags were injected;
+  the inherited test route began with an earlier Emerald Isles
+  access fixture.
+- In paired mGBA cold returns, the complete saves before and
+  after the nameplate and dialogue edits matched byte-for-byte.
+  The Windhome rescue gave 110 XP, reaching 2,385 total. Gold Pit
+  returned 360 XP and no gem, reaching 2,745 total. Both left the
+  balance at 100 coins. Successful mining is still unverified.
+- Both BPS roundtrips passed. Main boots and the Giant Crab
+  entrance, commands and Help remain pixel-identical.
+
+![Native tonic rescue and Gold Pit unlock with a gem layout sample](preview/gold-pit-mining.png)
