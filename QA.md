@@ -55,3 +55,36 @@ search quest. Neither attempt confirmed any XP or item grant. These
 are separate from the caption fix; keep the Flash Lab experimental.
 
 ![Diary heading before and after](preview/auto-quest-diary.png)
+
+### Playback Hotfix: both freezes fixed
+
+The scrolling diary selected a theme-specific font whose descriptors ended
+at glyph 0xDF. Lowercase English aliases indexed outside that table and
+triggered the native scratch allocator's fatal loop at 0x080C08FC. After
+supplying the missing glyphs, a second native fatal loop at 0x080A08AA
+identified an overwritten task ID: two English diary entries exceeded
+the 92-halfword text-to-task boundary in IWRAM. The builder packs all 12
+previously translated scrolling opening entries into short native glyph
+rows, preserves the existing control codes and palette, and keeps each
+entry at or below 60 halfwords including its terminator. Battle glyphs
+and all existing native low glyphs are unchanged. No reward logic was
+modified.
+
+Disposable mGBA tests (battery saves, separate emulator processes, test
+RTC advanced after departure):
+
+- Wind Lea: the Doll started at 21 XP, earned 55 XP, and returned to the
+  field. Started Wind Lea again in the same campaign, shut down, and
+  resumed from battery. The second quest awarded 50 XP, an item, and a
+  level-up. A third cold Continue loaded 126 XP and the original 100
+  coins without replaying either reward.
+- Clearbay Search Tip: finished the encounter/lead sequence and returned
+  to the field. Its native XP total was 76 from the same 21 XP baseline.
+- Main build boots and Giant Crab entrance, commands, and Help screenshots
+  match the previous release. Main still lacks cold-return Doll persistence.
+  The optional 128 KiB Flash Lab must be used from before quest departure.
+- Not verified: hardware, other emulator cores, all quest variants, journal
+  capacity/rollover, all save combinations, or Reset Doll in this pass.
+  Later diary and results text still contains Japanese.
+
+![Auto-Quest playback and the second Wind Lea reward screen](preview/auto-quest-playback.png)
