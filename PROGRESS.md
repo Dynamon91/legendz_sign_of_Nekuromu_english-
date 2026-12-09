@@ -23,6 +23,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Pearl Dialogue Text Hotfix | Proofread 18 pages at native resolution. Rechecked Deep Sea and flower-memorial returns against earlier saves; native rewards and progress matched. |
 | Pearl Diving and Tides English Preview | Translated 29 diving, item and tide pages. Deep Sea no-find scene ran in mGBA; matching Deep Sea and Fiendkey saves stayed identical. Successful dives and tide branches remain layout-only. |
 | Dirge Mt and Pearl Clues English Preview | Translated 46 pages; tested all three native flower offerings and the Vampire clue using a disposable map fixture. Matched saves preserved rewards and stats. |
 | Capekeep Bridge English Preview | Translated 47 pages for the Yeti bridge, Timber and related reports. Verified the live no-Timber path and identical matched saves. |

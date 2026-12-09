@@ -279,3 +279,23 @@ needed for cold quest return.
   entrance, commands and Help remain pixel-identical.
 
 ![Live Deep Sea return and layout-only reward and tide samples](preview/pearl-diving-and-tides.png)
+
+### Pearl Dialogue Text Hotfix
+
+- Corrected 18 pages across the memorial, Vampire directions, Deep
+  Sea, and the Shoal cave. Made the Vampire's bat remark and remote
+  southern island clue clearer, fixed the isolated nickname followed
+  by a new question, and clarified where the tide window leads.
+- Checked all 18 at 240×160, using display fixtures for alternate
+  branches. The natural Deep Sea no-find scene and the third memorial
+  visit ran in mGBA. Starting from the same test departure saves,
+  all three before/after battery saves matched byte for byte.
+  The third memorial visit still gave the Platinum Stone.
+- Binary delta is limited to 18 text pointers, packed script and
+  unused font cells. No timing controls, story flags or quest rules
+  changed. Main boots, and Giant Crab entrance/commands/Help match.
+  Both cumulative BPS roundtrips passed.
+- Successful dives and the full Shoal route still need gameplay
+  verification. This hotfix does not complete the English script.
+
+![Live Deep Sea and Vampire samples with the Shoal layout test](preview/pearl-dialogue-text-fix.png)
