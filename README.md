@@ -6,15 +6,17 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 
 ## Current playable checkpoint
 
-**Auto-Quest Playback Hotfix · 4/10 whole-project milestones verified**
+**Auto-Quest Rewards Preview · 4/10 whole-project milestones verified**
 
-[Download the cumulative patch ZIP](patches/Legendz-Auto-Quest-Playback-Hotfix.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
+[Download the cumulative patch ZIP](patches/Legendz-Auto-Quest-Rewards-Preview.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
 
 Apply the main BPS to your own clean Japanese **BLVJ rev. 0** dump, not to an older patched ROM. The ZIP includes the patcher and expected checksums. The optional Flash Lab is required to finish Auto-Quests across a restart. Start the quest in the Lab and use a copy of your battery save.
 
 ## Gameplay preview
 
-![Fixed Auto-Quest diary playback and the second Wind Lea reward screen in mGBA](preview/auto-quest-playback.png)
+![Wind Lea reward text before and after the localization fix](preview/auto-quest-rewards.png)
+
+[Auto-Quest playback and save verification](preview/auto-quest-playback.png)
 
 [Auto-Quest Diary heading before and after](preview/auto-quest-diary.png)
 

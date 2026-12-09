@@ -88,3 +88,30 @@ RTC advanced after departure):
   Later diary and results text still contains Japanese.
 
 ![Auto-Quest playback and the second Wind Lea reward screen](preview/auto-quest-playback.png)
+
+### Rewards Preview: results-card audit
+
+The result card had a separate Japanese text path for XP, result status,
+and both item labels and names. The fix rewrites the card's labels and
+uses the existing localized inventory name tables for its three display
+reads (regular items, Auto-Quest supplies, key items). No values in the
+quest data tables and no code that awards XP, items or site unlocks were
+changed. The XP number format, Level Up animation and the name/dialogue
+below the panel are unchanged.
+
+- Live Flash Lab results in mGBA: Wind Lea showed 55 XP and Magnifier,
+  then 50 XP, Spirit Dew and Level Up in the second trip from the same
+  campaign. Clearbay Search Tip showed 55 XP and Quest Tonic. One more
+  cold Continue still showed 126 accumulated XP and 100 coins for the
+  Wind Lea campaign.
+- Three display-only branches: no item, failed, and key-item label.
+  These were not actual completed quests in those branches, and no
+  fixture ROM or save is distributed.
+- The paired Wind Lea screenshots differ only inside the results-card
+  text box. Normal Giant Crab encounter, commands and Help matched
+  pixel-for-pixel. Main cold boot and both BPS roundtrips passed.
+- The standard build still cannot restore the returning Doll on cold
+  boot. The optional Flash Lab must be used before starting the quest.
+  Some scrolling diary text and Clearbay's clue dialogue remain Japanese.
+
+![Paired Wind Lea rewards screenshots](preview/auto-quest-rewards.png)
