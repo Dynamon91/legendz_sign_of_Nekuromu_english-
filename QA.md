@@ -688,3 +688,19 @@ The downloadable patch is unchanged.
   The public download is unchanged.
 
 ![Normal save, the storage warning and cold restoration](preview/doll-storage-warning.png)
+
+
+### New Game warnings and fresh Reborn
+
+- Replaced thirteen previously Japanese title prompts. Tested existing-save
+  Cancel, the active-quest warning and Yes, and the English save notices.
+- After native Reset Doll, cold-booted twice on separate copies: Continue
+  reopened the old campaign; New Game reached a fresh Hexadragon Reborn,
+  accepted Ally, and the new campaign reopened with that Doll present.
+- The lab no longer mistakes a first Reborn write for a failed Auto-Quest
+  return. The corrected and earlier lab replays produced identical
+  campaign batteries. A genuinely blocked quest write still warns.
+- [Controller replay, experimental guard and remaining limits](src/title-reborn-check/README.md).
+  The public ZIP updates title text only, not the experimental storage.
+
+![English New Game warnings and a fresh Reborn after Reset Doll](preview/new-game-warning-and-reborn.png)

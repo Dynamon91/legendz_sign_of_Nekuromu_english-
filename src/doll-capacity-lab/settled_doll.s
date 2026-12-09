@@ -44,13 +44,13 @@ capture:
     ldr r1, =0x080d6b59
     cmp r0, r1
     bne write_exit
-    ldr r3, =0x0203f83c
-    ldr r0, =0x53464149
-    str r0, [r3]          @ default to warning until a record is safe
     ldr r10, =0x0203874c
     bl key_ok
     cmp r0, #0
-    beq write_exit
+    beq write_exit       @ fresh Reborn also shares this native write
+    ldr r3, =0x0203f83c
+    ldr r0, =0x53464149
+    str r0, [r3]          @ default to warning until a quest record is safe
     sub sp, sp, #144
     ldr r0, =0x31535144
     str r0, [sp]

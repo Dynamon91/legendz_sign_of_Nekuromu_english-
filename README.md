@@ -6,15 +6,15 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 
 ## Current playable checkpoint
 
-**Windhome Alternate Diary Preview · 4/10 whole-project milestones verified**
+**New Game Warning English Preview · 4/10 whole-project milestones verified**
 
-[Download the cumulative patch ZIP](patches/Legendz-Windhome-Alternate-Diary-Preview.zip) · [Screenshots](preview/windhome-alternate-diary.png) · [Progress tracker](PROGRESS.md)
+[Download the cumulative patch ZIP](patches/Legendz-New-Game-Warning-English-Preview.zip) · [Screenshots](preview/new-game-warning-and-reborn.png) · [Progress tracker](PROGRESS.md)
 
 Apply the BPS to your own clean Japanese **BLVJ rev. 0** dump, not to an older patched ROM. The one-step patch already includes Flash Lab and the virtual Doll work. Back up your 128 KiB battery save before changing builds.
 
-The Search, XP, and Time Tip paths now have English diary entries for the tree and broken altar. Before-and-after mGBA tests matched rewards and battery saves on all four tips. The [idle cold-start Doll ownership issue](src/save-migration/IDLE-OWNERSHIP.md) has a [working lab prototype](src/settled-doll-lab/README.md), but is not fixed in the public download. [Reset Doll passed Cancel and Confirm tests in mGBA](src/reset-doll-lab/README.md). [Full storage safeguards and the new save warning](src/doll-capacity-lab/README.md) passed their mGBA lab tests. Reclaim without Reset, interrupted resets and phone tests remain open.
+Thirteen English pages cover the existing-save New Game prompt, Soul Doll instructions and the active-quest warning. [Reset and fresh Reborn tests](src/title-reborn-check/README.md) passed in mGBA. The separate post-return Doll persistence and storage work is still for lab testing only.
 
-[Previous diary and banner preview](patches/Legendz-Windhome-Diary-and-Banner-Preview.zip) · [Earlier save warning preview](patches/Legendz-Virtual-Doll-Save-Warning-Preview.zip)
+[Previous Windhome Alternate Diary Preview](patches/Legendz-Windhome-Alternate-Diary-Preview.zip) · [Full storage safeguards and save warning](src/doll-capacity-lab/README.md)
 
 ### Importing a legacy battery save
 

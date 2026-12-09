@@ -23,6 +23,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| New Game warnings and fresh Reborn | Localized 13 title pages. After a confirmed reset, a fresh Hexadragon named Ally hatched and continued after restarting. Fixed a false save warning in the lab. |
 | Doll capacity lab | Reused a full sector of reset records; protected live or unfamiliar storage and showed a separate Doll-save warning. Campaign bytes matched controls in all seven mGBA cases. |
 | Reset Doll lab | Both Cancel prompts preserved the battery; Confirm invalidated the old Doll without changing the campaign. Verified after a full restart in mGBA. |
 | Post-return Doll lab | Retained the updated Doll through two idle restarts and a second Windhome quest. Campaign bytes beyond the experimental sector match. Reset and cleanup still block release. |
@@ -80,7 +81,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Verify fresh Reborn after Reset Doll, then make full storage reusable without requiring a reset while preserving records referenced by any save slot.
+Test storage reuse without requiring a reset, while protecting every saved Doll referenced by any campaign slot. The Reborn greeting still needs its dynamic species name translated.
 
 ## Updating this tracker
 
