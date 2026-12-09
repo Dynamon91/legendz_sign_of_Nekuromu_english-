@@ -1,0 +1,27 @@
+# Legendz: Sign of Nekuromu | English fan translation
+
+An in-progress English localization and a virtual Soul Doll adapter for the Game Boy Advance game. This repository distributes **patches only**. It does not contain a game ROM or battery save.
+
+![English title screen captured in mGBA](preview/title-screen.png)
+
+## Current playable checkpoint
+
+**Battle Names English Preview · 4/10 whole-project milestones verified**
+
+[Download the cumulative patch ZIP](patches/Legendz-Battle-Names-English-Preview.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
+
+Apply the main BPS to your own clean Japanese **BLVJ rev. 0** dump, not to an older patched ROM. The ZIP includes the patcher and expected checksums. The optional Flash Lab is experimental; back up your battery save before trying it.
+
+## Gameplay preview
+
+![Wisp encounter before and after the English battle names patch](preview/wisp-encounter.png)
+
+[Battle commands](preview/battle-commands.png) · [Lindblum graphics fix](preview/lindblum-hotfix.png)
+
+## Development backup
+
+[Latest source and patch tools](src/) · [Development sources snapshot](archive/development-sources.zip) · [SHA-256 checksums](SHA256SUMS)
+
+The source snapshot preserves available builders, text tables, and assembly from earlier stages. Some historical builders expect the exact preceding preview ROM; this is not a one-command source rebuild. The cumulative BPS is the verified restore path from a clean dump.
+
+When publishing a new checkpoint, update [PROGRESS.md](PROGRESS.md) and add a real emulator screenshot where it helps show the change. Label temporary display fixtures separately from playthrough evidence.
