@@ -370,3 +370,28 @@ needed for cold quest return.
   checks passed.
 
 ![Surf Tor blocker and Carbuncle dialogue layout tests](preview/carbuncle-and-surf-tor.png)
+
+### Surf Tor Packing English Hotfix
+
+- Resolved the earlier apparent missing-Pearl blocker. The Pearl
+  survived in the dedicated Auto-Quest Key Items tab. The earlier
+  replay accepted No at Bring an item?, which is the game's default.
+  This was a route mistake, not a save loss or failed loan.
+- Choose Yes at Bring an item?, then switch to Key Items, pick
+  Emerald Pearl, and confirm Pack this item? The English patch
+  translates this confirmation and clarifies the missing-item
+  clue at Surf Tor. Both choices fit the original box and No
+  returns to the list without packing. No quest code changed.
+- With the Pearl packed, a successful search lit the monument,
+  awarded 100 XP and Wind Ark, and opened Ruby Peaks. Heat Bay,
+  the first native destination there, cleared for 110 XP and a
+  Power Stone. The map access fixture used earlier in the Pearl
+  quest is still part of the test history; no Pearl or Ruby Peaks
+  unlock was injected.
+- Matched cold-return battery saves are byte-identical across old
+  and new ROMs for both a successful packed return and the
+  unpacked monument visit. Both BPS roundtrips passed; the main
+  title and the Giant Crab entrance/commands/Help checks passed.
+  Carbuncle's live rescue and the rest of Ruby Peaks remain open.
+
+![Native packing, monument activation, Ruby Peaks, and Heat Bay](preview/surf-tor-packing.png)

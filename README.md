@@ -6,15 +6,17 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 
 ## Current playable checkpoint
 
-**Carbuncle and Gold Pit English Preview · 4/10 whole-project milestones verified**
+**Surf Tor Packing English Hotfix · 4/10 whole-project milestones verified**
 
-[Download the cumulative patch ZIP](patches/Legendz-Carbuncle-and-Gold-Pit-English-Preview.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
+[Download the cumulative patch ZIP](patches/Legendz-Surf-Tor-Packing-English-Hotfix.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
 
 Apply the main BPS to your own clean Japanese **BLVJ rev. 0** dump, not to an older patched ROM. The ZIP includes the patcher and expected checksums. The optional Flash Lab is required to finish Auto-Quests across a restart. Start the quest in the Lab and use a copy of your battery save.
 
 ## Gameplay preview
 
-![Surf Tor return and Carbuncle text checks](preview/carbuncle-and-surf-tor.png)
+![Packing the Emerald Pearl, opening Ruby Peaks, and clearing Heat Bay](preview/surf-tor-packing.png)
+
+[Carbuncle and Gold Pit text checks](preview/carbuncle-and-surf-tor.png)
 
 [Scylla victory and Spriggan’s Pearl loan](preview/emerald-pearl-and-anna.png)
 
