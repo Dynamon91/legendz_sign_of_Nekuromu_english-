@@ -17,12 +17,13 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Open QA findings
 
-[Auto-Quest map audit and fix verification](QA.md). All region banners and site cards are localized. Live travel to the later regions still needs checking.
+[Auto-Quest QA findings](QA.md). The optional Flash Lab reached the diary after restart, but reward playback is still blocked. All region banners and site cards are localized. Live travel to the later regions still needs checking.
 
 ## Verified checkpoints
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Auto-Quest Diary | Fixed the returning Doll’s diary heading. Reproduced the cold-return blockers; verified the new caption in the Flash Lab and checked Giant Crab frames for font regressions. |
 | Auto-Quest Regions | Translated Ruby Peaks and Sky Island, completing all three region banners. Checked their native sprite layouts and palettes in mGBA display samples and confirmed the live Emerald Isles screen was unchanged. |
 | Auto-Quest Map | Fixed all five labels from the audit, four map commands, and all 73 site names. Verified the Wind Lea and Clearbay cards in live mGBA gameplay and checked all titles in native display samples. |
 | Field Locations | Localized all 87 names in the field Command menu. Reopened it on the live Middlesouth route and checked all label layouts in native mGBA display samples. No pixels changed outside the location row. |

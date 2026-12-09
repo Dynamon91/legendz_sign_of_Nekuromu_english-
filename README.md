@@ -6,15 +6,17 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 
 ## Current playable checkpoint
 
-**Auto-Quest Regions English Preview · 4/10 whole-project milestones verified**
+**Auto-Quest Diary English Hotfix · 4/10 whole-project milestones verified**
 
-[Download the cumulative patch ZIP](patches/Legendz-Auto-Quest-Regions-English-Preview.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
+[Download the cumulative patch ZIP](patches/Legendz-Auto-Quest-Diary-English-Hotfix.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
 
 Apply the main BPS to your own clean Japanese **BLVJ rev. 0** dump, not to an older patched ROM. The ZIP includes the patcher and expected checksums. The optional Flash Lab is experimental; back up your battery save before trying it.
 
 ## Gameplay preview
 
-![All three Auto-Quest region banners in English](preview/auto-quest-regions.png)
+![Auto-Quest Diary heading before and after the localization fix](preview/auto-quest-diary.png)
+
+[All three Auto-Quest region banners](preview/auto-quest-regions.png)
 
 [Auto-Quest map and site cards before and after](preview/auto-quest-map.png)
 
