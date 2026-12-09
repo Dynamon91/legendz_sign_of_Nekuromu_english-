@@ -14,11 +14,11 @@ Apply the main BPS to your own clean Japanese **BLVJ rev. 0** dump, not to an ol
 
 ## One-step virtual Doll patch
 
-[Download the Auto-Quest Text Cleanup Preview](patches/Legendz-Auto-Quest-Text-Cleanup-Preview.zip) for the Ruby Crystal translation with Flash Lab already included. Apply it directly to the clean Japanese BLVJ rev. 0 dump. Do not stack another patch over it.
+[Download the Windhome Diary and Banner Preview](patches/Legendz-Windhome-Diary-and-Banner-Preview.zip) for the Ruby Crystal translation with Flash Lab already included. Apply it directly to the clean Japanese BLVJ rev. 0 dump. Do not stack another patch over it.
 
-This preview restores missing apostrophes in dialogue and translates five Auto-Quest warning pages. It retains the 128 KiB Virtual Doll save support and failed-write warning. Use a copy of your battery save. Desktop emulator tests do not establish phone app compatibility.
+This preview translates six scrolling diary entries and the Middlesouth arrival subtitle. It retains the earlier apostrophe fix, Auto-Quest warnings, and 128 KiB Virtual Doll save support. Use a copy of your battery save. Desktop emulator tests do not establish phone app compatibility.
 
-[Text cleanup screenshots](preview/auto-quest-text-cleanup.png) · [Previous save warning preview](patches/Legendz-Virtual-Doll-Save-Warning-Preview.zip) · [Earlier safe-rollover preview](patches/Legendz-Virtual-Doll-Safe-Rollover-Preview.zip)
+[Diary and arrival screenshots](preview/windhome-diary-and-banner.png) · [Previous text cleanup preview](patches/Legendz-Auto-Quest-Text-Cleanup-Preview.zip) · [Earlier save warning preview](patches/Legendz-Virtual-Doll-Save-Warning-Preview.zip)
 
 ### Importing a legacy battery save
 

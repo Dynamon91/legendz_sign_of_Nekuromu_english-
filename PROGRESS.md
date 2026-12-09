@@ -23,6 +23,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Windhome Diary and Banner | Translated six Japanese diary entries and the Middlesouth arrival subtitle. Native mGBA playback produced identical rewards and battery saves. |
 | Auto-Quest Text Cleanup | Restored the missing apostrophe and redrew the return greeting. Translated five ownership and 0 HP warning pages. The matched Windhome reward and battery save stayed the same. |
 | SkyEmu Auto-Quest Round Trip | Departed, fully restarted and claimed a Magnifier and 90 XP in SkyEmu v4. A later cold start with no active quest exposed a Doll ownership blocker. |
 | Legacy Save Migration | Verified SkyEmu v4 zero-fills raw 64 KiB imports. Backing up and padding the save restored quest writes in the matched mGBA trial; SkyEmu completed the stored quest after a cold launch. |
@@ -74,7 +75,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Translate the Japanese still visible in the scrolling Auto-Quest diary and the arrival banner. The cold-start Doll ownership fix remains a separate technical step.
+Replay Windhome with a different tip to identify untranslated encounter and diary variants. The cold-start Doll ownership fix remains a separate technical step.
 
 ## Updating this tracker
 

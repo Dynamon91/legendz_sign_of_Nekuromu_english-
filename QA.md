@@ -585,3 +585,24 @@ needed for cold quest return.
   bug is not fixed by localizing its message.
 
 ![Fixed greeting and newly translated Auto-Quest warnings](preview/auto-quest-text-cleanup.png)
+
+### Windhome Diary and Banner Preview
+
+- Six Japanese entries in the tested Windhome scroll now cover the
+  dusty terrain, a friendly foe, discovery of a windy spot, the
+  invigorating breeze, the stat boost, and the tired closing line.
+  The renderer wraps after seven cells. The builder preserves each
+  native script's exact length and break-token positions, pads with
+  the native blank cell, and checks all seven themed font tile budgets.
+- The scoped field arrival table translates the lower Middlesouth
+  subtitle only. The original upper “Midden Islands” title, field
+  Command menu, other location records, and map titles are unchanged.
+- Cold mGBA replay from the same battery save and fixed clock showed
+  all six translated entries during native animation. Both runs
+  awarded 169 XP and a Tornado Card, with a final total of 2,914 XP.
+  The 128 KiB battery saves matched byte-for-byte, including level-up
+  stats. The banner was inspected on live return at native resolution.
+- Other diary variants still contain Japanese. The idle cold-start
+  Doll ownership issue is unchanged.
+
+![Windhome diary and Middlesouth arrival banner](preview/windhome-diary-and-banner.png)
