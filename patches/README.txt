@@ -1,36 +1,37 @@
-Legendz: Sign of Nekuromu | Auto-Quest Rewards Preview
+Legendz: Sign of Nekuromu | Auto-Quest Readability Hotfix
 
-Back up your in-game battery save first. Use your own clean Japanese
-BLVJ rev. 0 dump, not an earlier patched ROM:
+Back up your in-game battery save. Apply to a clean Japanese
+BLVJ rev. 0 dump, not a previous patched build:
 
-  py bps_patch.py apply original.gba Legendz-Auto-Quest-Rewards-Preview.bps Legendz-English.gba
+  py bps_patch.py apply original.gba Legendz-Auto-Quest-Readability-Hotfix.bps Legendz-English.gba
 
-The native Auto-Quest results card now displays XP, item names, and
-clear/found/failed messages in English. Reward names match the
-localized inventory labels. The diary freeze fixes are included.
-The game still calculates and grants XP, items and unlocks as before.
+The Auto-Quest results card uses bigger, bolder lettering for reward
+names, destinations and outcomes. The 12 English diary openings use a
+larger outlined font with the same line breaks, timing, and control codes.
+Both fixes are limited to these screens. Some later dialogue is still
+Japanese. This release does not change story gates or native rewards.
 
-To finish quests across an emulator restart, apply the included Lab
+To finish Auto-Quests across a restart, apply the optional Flash Lab
 patch to the cumulative English ROM from the first command:
 
-  py bps_patch.py apply Legendz-English.gba OPTIONAL-LAB-ONLY-Auto-Quest-Rewards.bps Legendz-LAB.gba
+  py bps_patch.py apply Legendz-English.gba OPTIONAL-LAB-ONLY-Auto-Quest-Readability.bps Legendz-LAB.gba
 
-Always use a copy of your battery save with the Lab, and begin the
-quest in the Lab before shutting down. An in-flight quest begun in
-the standard build does not carry the matching Lab Doll record.
+Use a COPY of the battery save and begin the quest in the Lab. The
+standard build cannot restore the returning Doll on a cold boot.
 The Lab uses 128 KiB flash and is still experimental on other
 emulators, hardware, and untested save/reset combinations.
 
-Verified in mGBA: two Wind Lea returns and a Clearbay Search Tip
-return. The completed Wind Lea campaign has 126 XP and 100 coins
-after another restart. No-item, failed, and key-item layouts were
-checked with display-only samples. Some diary dialogue is still
-Japanese. This archive contains patches and source, not a game ROM.
+Verified with two Wind Lea quests and Clearbay Search Tip in mGBA.
+Paired before/after runs with identical test clocks produced byte-for-
+byte identical battery saves, including the second quest's level-up.
 
-Rebuild using build_quest_rewards.py on the previous cumulative
-Auto-Quest Playback Hotfix main or Lab ROM.
+Rebuild on the previous Auto-Quest Rewards Preview main or Lab ROM
+with Python, Pillow, and Liberation Sans Bold:
+  py build_quest_readability.py previous.gba output.gba --font /path/to/LiberationSans-Bold.ttf
+
+No ROM, emulator, battery save or fixture is included.
 
 SHA-256:
 aff1d97032fa2a927ed71e44bf5b77fd281cb352159d580ff2ede96c778c5556  ../original.gba
-71eed21000b3a35be206a9bf075881ad04de7fec8bcea6dd97978e294b57b12c  rewards.gba
-005ddf5ca236789f7879de3595e6bc8549d0d778bd4ca48ca5f241869a23ae2f  rewards2-lab.gba
+6501bb11527685c5ace0650945974e81b42c9982d4f1e41fe688bba817f35053  big.gba
+ac43b29d301e23e5705a4e2257c326437c38a67244276fccc6427a702bf919a3  big-lab.gba

@@ -115,3 +115,28 @@ below the panel are unchanged.
   Some scrolling diary text and Clearbay's clue dialogue remain Japanese.
 
 ![Paired Wind Lea rewards screenshots](preview/auto-quest-rewards.png)
+
+### Readability Hotfix: larger type, same outcomes
+
+- Enlarged the results text locally rather than modifying the game's
+  shared glyphs. All 61 named rewards and 73 site labels fit their cell
+  limits. Live Wind Lea and Clearbay results and separate display-only
+  long-name, key-item and no-item layouts passed. The ordinary Giant
+  Crab entrance, commands and Help matched at 240×160.
+- The 12 previously translated diary openings use thicker, higher
+  letters and a dark outline. A discarded prototype added line breaks
+  and changed the randomized stat rolls on the second quest's level-up,
+  despite matching XP. The published builder retains the old line
+  breaks, cell counts and advances, then redraws within those bounds.
+- Before/after mGBA tests used the same frozen test RTC and identical
+  button sequence, from copies of the same battery saves. The first
+  Wind Lea quest, second Wind Lea quest and Clearbay Search Tip returned
+  identical full battery files in their matched pairs. This also covers
+  the second quest's native level-up and subsequent cold Continue:
+  127 XP and 100 coins in this paired run. XP can vary between RTC
+  settings, so do not compare this value to the previous run's 126 XP.
+- Both cumulative/optional BPS roundtrips passed. Other diary entries,
+  other emulators, and cold return without the Flash Lab were not
+  solved by this typography update.
+
+![Before and after: bolder results and diary text](preview/auto-quest-readability.png)
