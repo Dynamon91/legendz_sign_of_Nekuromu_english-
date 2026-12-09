@@ -741,3 +741,12 @@ return cases before its commit tag, even though the campaign already
 contained the new reward. After the tag it restored exactly. A cut
 before completion of Reset could leave the original Doll available;
 retrying Reset finished the operation. [Reproduction and release blocker](src/doll-reuse-lab/INTERRUPTIONS.md).
+
+## Write-ahead Doll prototype
+
+The full native Doll payload is ready before the campaign Flash write.
+Staging it first restored the exact Doll on cold boot in the previous
+failure window. The uninterrupted battery is byte-identical to the
+prior lab. A delayed retry can produce a different Doll while reusing
+the same quest key; an incomplete stage can block the only eligible
+sector. Neither is release-ready. See the [replay and evidence](src/doll-write-ahead-lab/README.md).
