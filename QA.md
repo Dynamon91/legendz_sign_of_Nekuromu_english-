@@ -657,3 +657,18 @@ restart opened the route again without another reward or a save change.
 The downloadable patch is unchanged.
 
 ![Two native quest rewards and acceptance after idle restarts](preview/settled-doll-roundtrip.png)
+
+
+### Reset Doll lab
+
+The new check prevents post-return records from undoing a confirmed
+reset. Both native Cancel prompts left every byte intact. Confirm
+performed the old quest-journal reset and invalidated two settled
+records without changing the campaign. Full cold reopens accepted the
+Doll after Cancel and rejected the old Doll after Confirm. A mixed
+sector test preserved unfamiliar, torn and invalid-checksum bytes.
+
+[Experimental builder and test details](src/reset-doll-lab/README.md).
+The downloadable patch is unchanged.
+
+![Reset Doll Cancel and Confirm through cold restarts](preview/reset-doll-restart.png)

@@ -1,0 +1,324 @@
+@ ARM7TDMI, two entry points called by the existing Flash Lab hooks.
+@ Experimental: no erases. One 4 KiB sector, on the second flash bank.
+@ This does not change the active-quest journal or native ownership rules.
+
+restore:
+    @ Called only for a blank 128-byte Doll read with no active quest.
+    ldr r0, [sp, #48]
+    ldr r1, =0x080d6b35
+    cmp r0, r1
+    bne read_exit
+    ldr r10, =0x0203874c
+    bl key_ok
+    cmp r0, #0
+    beq read_exit
+    bl select_bank
+    cmp r0, #0
+    beq read_exit
+    ldr r0, =0x31535144    @ DQS1, distinct from DQM\x02 departure
+    ldr r5, =0x0e00d000
+    ldr r6, =0x0e00e000
+    bl find_record
+    cmp r0, #0
+    beq restore_done
+    add r5, r5, #12
+    ldr r7, =0x0203fbc0
+    mov r8, #128
+restore_copy:
+    ldrb r0, [r5], #1
+    strb r0, [r7], #1
+    subs r8, r8, #1
+    bne restore_copy
+restore_done:
+    bl leave_bank
+read_exit:
+    b 0x098001cc
+
+capture:
+    @ Native write already ran. Only the return path writes from 020361f0.
+    ldr r0, [sp]
+    ldr r1, =0x020361f0
+    cmp r0, r1
+    bne write_exit
+    ldr r0, [sp, #48]
+    ldr r1, =0x080d6b59
+    cmp r0, r1
+    bne write_exit
+    ldr r10, =0x0203874c
+    bl key_ok
+    cmp r0, #0
+    beq write_exit
+    sub sp, sp, #144
+    ldr r0, =0x31535144
+    str r0, [sp]
+    ldm r10, {r0, r1}
+    str r0, [sp, #4]
+    str r1, [sp, #8]
+    ldr r5, =0x0203fbc0
+    ldrb r0, [r5]
+    cmp r0, #255
+    beq capture_release
+    mov r7, #128
+    add r6, sp, #12
+capture_copy:
+    ldrb r0, [r5], #1
+    strb r0, [r6], #1
+    subs r7, r7, #1
+    bne capture_copy
+    add r7, sp, #4
+    bl fnv
+    str r0, [sp, #140]
+    bl select_bank
+    cmp r0, #0
+    beq capture_release
+    @ Never create an idle record without a valid matching departure.
+    ldr r0, =0x024d5144
+    ldr r5, =0x0e00b000
+    ldr r6, =0x0e00d000
+    bl find_record
+    cmp r0, #0
+    beq capture_done
+    @ Preserve already published records. No duplicates or in-place updates.
+    ldr r0, =0x31535144
+    ldr r5, =0x0e00d000
+    ldr r6, =0x0e00e000
+    bl find_record
+    cmp r0, #0
+    bne capture_done
+    ldr r5, =0x0e00d000
+free_record:
+    mov r7, r5
+    add r8, r5, #256
+free_byte:
+    ldrb r0, [r7], #1
+    cmp r0, #255
+    bne next_free
+    cmp r7, r8
+    blo free_byte
+    b write_record
+next_free:
+    add r5, r5, #256
+    cmp r5, r6
+    blo free_record
+    b capture_done
+write_record:
+    @ Program all metadata and payload first, then commit with the first byte.
+    add r7, sp, #1
+    add r8, sp, #144
+    add r5, r5, #1
+record_byte:
+    ldrb r11, [r7], #1
+    cmp r11, #255
+    beq record_next
+    bl program_byte
+    cmp r0, #0
+    beq capture_done
+record_next:
+    add r5, r5, #1
+    cmp r7, r8
+    blo record_byte
+    sub r5, r5, #144
+    mov r11, #68
+    bl program_byte
+capture_done:
+    bl leave_bank
+capture_release:
+    add sp, sp, #144
+write_exit:
+    b 0x098005f0
+
+key_ok:
+    ldm r10, {r0, r1}
+    cmp r0, #0
+    cmpne r1, r0
+    movhi r0, #1
+    movls r0, #0
+    bx lr
+
+select_bank:
+    @ Same TAKA and bank-switch guard used by the existing Flash Lab.
+    push {lr}
+    ldr r3, =0x0e000000
+    bl is_taka
+    cmp r0, #0
+    beq selected
+    ldr r1, =0x0e005555
+    ldr r2, =0x0e002aaa
+    ldr r4, =0x04000208
+    ldrh r9, [r4]
+    mov r0, #0
+    strh r0, [r4]
+    mov r0, #1
+    bl bank_command
+    bl is_taka
+    cmp r0, #0
+    moveq r0, #1
+    beq selected
+    bl leave_bank
+    mov r0, #0
+selected:
+    pop {lr}
+    bx lr
+
+is_taka:
+    ldrb r0, [r3]
+    cmp r0, #84
+    ldrbeq r0, [r3, #1]
+    cmpeq r0, #65
+    ldrbeq r0, [r3, #2]
+    cmpeq r0, #75
+    ldrbeq r0, [r3, #3]
+    cmpeq r0, #65
+    moveq r0, #1
+    movne r0, #0
+    bx lr
+
+leave_bank:
+    push {lr}
+    mov r0, #0
+    bl bank_command
+    strh r9, [r4]
+    pop {lr}
+    bx lr
+
+bank_command:
+    mov r12, #170
+    strb r12, [r1]
+    mov r12, #85
+    strb r12, [r2]
+    mov r12, #176
+    strb r12, [r1]
+    strb r0, [r3]
+    bx lr
+
+find_record:
+    @ r0 magic, r5 start, r6 exclusive end, r10 candidate campaign key.
+    @ Returns r0=1 and r5=slot only when checksum and complete key match.
+    push {r6, r7, r8, r11, lr}
+    mov r11, r0
+find_loop:
+    mov r7, r5
+    mov r8, r11
+    mov r12, #4
+find_magic:
+    ldrb r0, [r7], #1
+    and lr, r8, #255
+    cmp r0, lr
+    bne find_next
+    mov r8, r8, lsr #8
+    subs r12, r12, #1
+    bne find_magic
+    mov r8, r10
+    mov r12, #8
+find_key:
+    ldrb r0, [r7], #1
+    ldrb lr, [r8], #1
+    cmp r0, lr
+    bne find_next
+    subs r12, r12, #1
+    bne find_key
+    add r7, r5, #4
+    push {r6}
+    bl fnv
+    pop {r6}
+    mov r12, #4
+find_sum:
+    ldrb r8, [r7], #1
+    and lr, r0, #255
+    cmp r8, lr
+    bne find_next
+    mov r0, r0, lsr #8
+    subs r12, r12, #1
+    bne find_sum
+    mov r0, #1
+    b find_exit
+find_next:
+    add r5, r5, #256
+    cmp r5, r6
+    blo find_loop
+    mov r0, #0
+find_exit:
+    pop {r6, r7, r8, r11, lr}
+    bx lr
+
+fnv:
+    @ r7 input; r0 output. r7 ends at checksum.
+    ldr r0, =0x811c9dc5
+    ldr r12, =0x01000193
+    mov r8, #136
+hash_byte:
+    ldrb r6, [r7], #1
+    eor r6, r0, r6
+    mul r0, r6, r12
+    subs r8, r8, #1
+    bne hash_byte
+    bx lr
+
+program_byte:
+    mov r12, #170
+    strb r12, [r1]
+    mov r12, #85
+    strb r12, [r2]
+    mov r12, #160
+    strb r12, [r1]
+    strb r11, [r5]
+    mov r12, #0x200000
+program_wait:
+    ldrb r0, [r5]
+    cmp r0, r11
+    moveq r0, #1
+    bxeq lr
+    subs r12, r12, #1
+    bne program_wait
+    mov r0, #0
+    bx lr
+.ltorg
+
+reset_settled:
+    @ Reached only on the already-recognized native blank-template write.
+    @ Bank 1 is selected and IRQs are masked by the original reset routine.
+    @ Do not erase a sector; invalidate only individually recognized records.
+    push {r0, r5, r6, r7, r8, r10, r11, r12, lr}
+    ldr r5, =0x0e00d000
+    ldr r10, =0x0e00e000
+reset_slot:
+    ldrb r0, [r5]
+    cmp r0, #68
+    ldrbeq r0, [r5, #1]
+    bne reset_next
+    cmp r0, #81
+    ldrbeq r0, [r5, #2]
+    cmpeq r0, #83
+    ldrbeq r0, [r5, #3]
+    cmpeq r0, #49
+    bne reset_next
+    add r7, r5, #144
+    add r8, r5, #256
+reset_padding:
+    ldrb r0, [r7], #1
+    cmp r0, #255
+    bne reset_next
+    cmp r7, r8
+    blo reset_padding
+    add r7, r5, #4
+    bl fnv
+    mov r8, #4
+reset_sum:
+    ldrb r6, [r7], #1
+    and r12, r0, #255
+    cmp r6, r12
+    bne reset_next
+    mov r0, r0, lsr #8
+    subs r8, r8, #1
+    bne reset_sum
+    @ Flash may clear bits without an erase. 0x44 -> 0x00 is one-way.
+    mov r11, #0
+    bl program_byte
+reset_next:
+    add r5, r5, #256
+    cmp r5, r10
+    blo reset_slot
+    pop {r0, r5, r6, r7, r8, r10, r11, r12, lr}
+    ldr r5, =0x0e00b000   @ displaced load; preserve original DQM reset
+    ldr pc, =0x098010fc
+.ltorg

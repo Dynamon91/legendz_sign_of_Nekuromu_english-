@@ -23,6 +23,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Reset Doll lab | Both Cancel prompts preserved the battery; Confirm invalidated the old Doll without changing the campaign. Verified after a full restart in mGBA. |
 | Post-return Doll lab | Retained the updated Doll through two idle restarts and a second Windhome quest. Campaign bytes beyond the experimental sector match. Reset and cleanup still block release. |
 | Idle Doll ownership diagnosis | Reproduced the cold failure in mGBA. The authentic post-return Doll passes the same check in a controlled replay; the battery journal has only its earlier state. |
 | Windhome Alternate Diary | Translated four tree and broken-altar diary passages. All four tips kept identical XP, loot and battery saves in paired cold mGBA replays. |
@@ -78,7 +79,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Test Reset Doll against the post-return storage, then finish safe record recycling and reporting when storage is full.
+Add safe recycling and a clear warning when the updated Doll cannot be saved, then check fresh Reborn and an interrupted reset.
 
 ## Updating this tracker
 
