@@ -23,6 +23,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Blocked Doll save recovery | Clear warning and confirm/restart verified in SkyEmu and mGBA. Both loaded the previous campaign and preserved all save bytes. [Replay](src/doll-recovery-screen/README.md). |
 | Timestamp-bound Doll lab | Delayed retry restored the new Doll in SkyEmu, and an exact interrupted stage resumed without changing the native save. [Replay](src/doll-bound-lab/README.md). |
 | Write-ahead Doll lab | SkyEmu restored an updated Doll before native sync. Delayed retries and incomplete staging still block release. [Evidence](src/doll-write-ahead-lab/README.md). |
 | Interrupted Doll storage QA | Nine fresh SkyEmu boots preserved the campaign. Closing before Doll commit still loses access to the updated Doll; Reset can be retried after a partial reset. [Evidence](src/doll-reuse-lab/INTERRUPTIONS.md). |
@@ -86,7 +87,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Replace the lab-only save stop with a readable recovery screen and a safe route back to the last saved campaign. Then verify it on a second emulator. The Reborn greeting still needs its dynamic species name translated.
+Verify that older virtual Doll records can migrate safely to the timestamp-bound format, including cold Continue and Reset on both emulator cores. The Reborn greeting still needs its dynamic species name translated.
 
 ## Updating this tracker
 

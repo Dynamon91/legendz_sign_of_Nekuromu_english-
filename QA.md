@@ -759,3 +759,12 @@ Doll, and retrying an exact partial stage matched the successful
 baseline byte for byte. A deliberately ambiguous same-time attempt
 did not write the native bank; the test build stopped before saving.
 It still needs a player-facing recovery path. [Replay and limitations](src/doll-bound-lab/README.md).
+
+## Blocked Doll-save recovery in SkyEmu and mGBA
+
+The lab no longer freezes on these blocked save fixtures. Its warning
+and restart confirmation rendered at native resolution in both desktop
+cores. Back, held A and A+B did not restart; a separate A press did.
+Both recovered the last campaign at 2,745 XP with the pending quest.
+Every captured battery stayed byte-identical, and the normal SkyEmu
+return matched the prior bound lab. [Replay and captures](src/doll-recovery-screen/README.md).
