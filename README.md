@@ -6,15 +6,17 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 
 ## Current playable checkpoint
 
-**Gold Pit Mining English Preview · 4/10 whole-project milestones verified**
+**Ruby Crystal English Preview · 4/10 whole-project milestones verified**
 
-[Download the cumulative patch ZIP](patches/Legendz-Gold-Pit-Mining-English-Preview.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
+[Download the cumulative patch ZIP](patches/Legendz-Ruby-Crystal-English-Preview.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
 
 Apply the main BPS to your own clean Japanese **BLVJ rev. 0** dump, not to an older patched ROM. The ZIP includes the patcher and expected checksums. The optional Flash Lab is required to finish Auto-Quests across a restart. Start the quest in the Lab and use a copy of your battery save.
 
 ## Gameplay preview
 
-![Carbuncle’s rescue and the Gold Pit unlock](preview/gold-pit-mining.png)
+![The Cloud Giant gives the Ruby Crystal at Windhome](preview/ruby-crystal-quest.png)
+
+[Carbuncle’s rescue and the Gold Pit unlock](preview/gold-pit-mining.png)
 
 [Opening Ruby Peaks and clearing Heat Bay](preview/surf-tor-packing.png)
 

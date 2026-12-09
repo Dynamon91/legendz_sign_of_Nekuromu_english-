@@ -417,3 +417,26 @@ needed for cold quest return.
   entrance, commands and Help remain pixel-identical.
 
 ![Native tonic rescue and Gold Pit unlock with a gem layout sample](preview/gold-pit-mining.png)
+
+### Ruby Crystal English Preview
+
+- Translated 36 pages: the Cloud Giant's Ruby Crystal gift,
+  forest warning, return directions and alternate quest results.
+  Kept the original nameplate sprite count and dialogue timing.
+  All pages passed 240×160 layout checks.
+- Replayed the same first Windhome trip from Heat Bay used for
+  Carbuncle's rescue and captured the later, previously unseen
+  Cloud Giant scene. The native gift awarded the Ruby Crystal.
+  After mGBA restart, the Crystal appeared in the Auto-Quest
+  packing screen's Key Items tab. The first-visit full battery
+  save matched the prior preview byte for byte.
+- From the post-Gold Pit test save, one Windhome attempt found
+  nothing; a repeat reached the Cloud Giant and got directions,
+  100 XP and Tornado Card, not a duplicate Crystal. Both pairs
+  of old/new battery saves matched exactly. No new map access,
+  key items, rewards or story flags were injected for these tests.
+- Main boots; Giant Crab entrance/commands/Help match; both
+  BPS roundtrips passed. Ruby Mountain's summit, forest access
+  and the full natural path to Ruby Peaks are not yet verified.
+
+![Native Ruby Crystal gift, repeat advice and saved key item](preview/ruby-crystal-quest.png)

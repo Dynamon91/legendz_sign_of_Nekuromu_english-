@@ -23,6 +23,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Ruby Crystal English Preview | Added 36 English Windhome pages and the Cloud Giant nameplate. Verified the first Ruby Crystal gift, repeat directions and the saved key item in mGBA. |
 | Gold Pit Mining English Preview | Verified Carbuncle’s rescue and the Gold Pit unlock via Windhome. Added 10 mining pages and the Auto-Quest nameplate. Successful mining remains layout-only. |
 | Surf Tor Packing English Hotfix | Traced the missing-Pearl result to the default No at the packing prompt. Packed the borrowed Pearl, activated Surf Tor, opened Ruby Peaks and cleared Heat Bay in mGBA. |
 | Carbuncle and Gold Pit English Preview | Checked 23 newly translated rescue pages at native resolution. Reproduced the missing-Pearl branch at Surf Tor after a confirmed loan; activation remains blocked in the tested Flash Lab route. |
