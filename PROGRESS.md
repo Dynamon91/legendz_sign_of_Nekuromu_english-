@@ -19,6 +19,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Soul Doll Readability Hotfix | Redrew all five labels with solid white letters and dark outlines. Open, close, and reopen checks in mGBA found no changes outside the stat label area. |
 | Soul Doll Details | Translated all five stat labels. Opened the screen through Talisdam in mGBA and confirmed the pixel changes were confined to the label rows. |
 | Talisdam Menu | Translated Doll Care controls and all four Skill List sort labels. Opened Doll Care and cycled all four sort modes with Select in mGBA. |
 | Reborn Names | Added 189 English creature-name entries to Reborn portraits. Verified the native starter hatch through naming and syncing in mGBA; six other nameplates were display-tested. |

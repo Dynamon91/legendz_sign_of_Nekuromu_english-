@@ -1,31 +1,27 @@
-Legendz: Sign of Nekuromu | Soul Doll Details English Preview
+Legendz: Sign of Nekuromu | Soul Doll Readability Hotfix
 
 Apply this cumulative English patch to your own clean Japanese BLVJ rev. 0
 ROM, not to an older preview. Back up your in-game battery save first.
 
-  py bps_patch.py apply original.gba Legendz-Soul-Doll-Details-English-Preview.bps Legendz-English.gba
+  py bps_patch.py apply original.gba Legendz-Soul-Doll-Readability-Hotfix.bps Legendz-English.gba
 
-Talisdam > Soul Doll > Details now shows Attack, Defense, Magic,
-M Defense (Magic Defense), and Speed in English. The species header
-is not part of this pass. The native numbers, portrait, stat formulas,
-story gates, and save behavior are unchanged. The Details screen was
-opened from the in-game menu in mGBA, and the pixel comparison found
-changes only in the five label rows. Doll Care, the Skill List sort
-hint, and the Giant Crab entry and Help screens were unchanged in the
-checked frames.
+The five stat labels on Talisdam > Soul Doll > Details now use solid
+white, hand-drawn pixel letters with dark outlines. The native numbers,
+portrait, and species header are unchanged. In mGBA, opening, closing,
+and reopening Details changed only the stat label graphics. This
+hotfix supersedes the Soul Doll Details English Preview.
 
 OPTIONAL FLASH LAB. Use a copy of your battery save. Apply to the
 cumulative English ROM from the first command, not the clean Japanese ROM.
 The experimental reset code is not validated on hardware.
 
-  py bps_patch.py apply Legendz-English.gba OPTIONAL-LAB-ONLY-Soul-Doll-Details-Bypass.bps Legendz-LAB.gba
+  py bps_patch.py apply Legendz-English.gba OPTIONAL-LAB-ONLY-Soul-Doll-Readability.bps Legendz-LAB.gba
 
 No original ROM, emulator, battery save, or replay fixture is included.
 To rebuild this pass from Talisdam Menu English Preview, run
-build_details.py with Pillow and --font pointing at
-DejaVuSansCondensed-Bold.ttf.
+build_stat_contrast.py with Pillow installed.
 
 SHA-256:
 aff1d97032fa2a927ed71e44bf5b77fd281cb352159d580ff2ede96c778c5556  ../original.gba
-7bcc40c8dd26fa28c638a196009b1743d15dc1215ab7a3a7c1890c9f2f84b64c  details.gba
-a6fe81f6b7e8477b46f0bb17ec05156580a65b2964235b8c64ed7b8c0b4864bb  details-lab.gba
+b0a164a531a32223658c586b8f1d1746c297199826f3f24959b29a7e4adf611c  contrast.gba
+96327671aab495b34b35917a0a37d297466677939288e0b45151320e9c8dc976  contrast-lab.gba
