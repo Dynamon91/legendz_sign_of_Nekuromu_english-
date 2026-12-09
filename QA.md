@@ -768,3 +768,12 @@ cores. Back, held A and A+B did not restart; a separate A press did.
 Both recovered the last campaign at 2,745 XP with the pending quest.
 Every captured battery stayed byte-identical, and the normal SkyEmu
 return matched the prior bound lab. [Replay and captures](src/doll-recovery-screen/README.md).
+
+
+## Offline legacy Doll migration
+
+A direct load of two verified old-format batteries left Auto-Quest without
+its Doll. Copy-only upgrade restored the identical Doll data and original
+party XP in both desktop cores. Reset cancel changes nothing; confirm clears
+only Doll storage. The same-key delayed retry demonstrates why unknown old
+saves must not auto-migrate. [Replay and scope](src/legacy-doll-migration/README.md).

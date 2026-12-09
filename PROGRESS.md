@@ -23,6 +23,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Legacy Doll migration lab | Two verified legacy saves retain exact Doll data and XP in SkyEmu and mGBA; Reset leaves campaign data untouched. [Results](src/legacy-doll-migration/README.md). |
 | Blocked Doll save recovery | Clear warning and confirm/restart verified in SkyEmu and mGBA. Both loaded the previous campaign and preserved all save bytes. [Replay](src/doll-recovery-screen/README.md). |
 | Timestamp-bound Doll lab | Delayed retry restored the new Doll in SkyEmu, and an exact interrupted stage resumed without changing the native save. [Replay](src/doll-bound-lab/README.md). |
 | Write-ahead Doll lab | SkyEmu restored an updated Doll before native sync. Delayed retries and incomplete staging still block release. [Evidence](src/doll-write-ahead-lab/README.md). |
@@ -87,7 +88,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Verify that older virtual Doll records can migrate safely to the timestamp-bound format, including cold Continue and Reset on both emulator cores. The Reborn greeting still needs its dynamic species name translated.
+Test a fresh Reborn after resetting a migrated save, and correct the Japanese species names on the Reborn and Reset screens. General migration remains blocked when an older save cannot prove which Doll record belongs to its return.
 
 ## Updating this tracker
 
