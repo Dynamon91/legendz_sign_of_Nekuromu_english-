@@ -19,6 +19,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Support Effects | Translated all 51 long battle Help entries including the no-effect message. Checked every entry in mGBA display fixtures and verified the normal battle Help screen was unchanged. |
 | Support Help | Added 48 short Details Help descriptions, bringing the active set to 50. Rendered all 48 in mGBA display fixtures and verified the starter screens were unchanged. |
 | Soul Doll Traits | Localized nine headings, 30 traits and resistances, 51 short support names, and two Help popups. Checked Command Hexa and Skeleton in mGBA; the first stat page was unchanged. |
 | Reborn Training Bonus | Localized the animated Pod Training Bonus banner. Compared mGBA frames before, during, and after the overlay, and continued the adapter-free Skeleton hatch through nickname entry and sync. |
