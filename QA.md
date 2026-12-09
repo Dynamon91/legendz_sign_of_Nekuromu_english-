@@ -259,3 +259,23 @@ needed for cold quest return.
   Help are pixel-identical; both BPS roundtrips passed.
 
 ![Peryton and the Vampire before and after translation](preview/dirge-mt-pearl-clues.png)
+
+### Pearl Diving and Tides English Preview
+
+- Translated 29 dialogue pages: Deep Sea diving, the Opera Glasses
+  and Dew Vial variants, and both Shoal cave tide reports. The native
+  low-tide window is 15:00 to 19:59. Checked all pages in the 240×160
+  renderer; alternate branches were checked using display fixtures.
+- A disposable map fixture opened Deep Sea and Fiendkey, then both
+  quests used native departure and cold return in mGBA Flash Lab.
+  Deep Sea reached the no-find dialogue live. The 120 XP from Deep Sea
+  and 110 XP from Fiendkey, the 100-coin balance, and the complete
+  battery saves matched each corresponding unmodified-preview run.
+- Successful dives, Shoal entry and the normal map unlock route
+  are not verified. No scripts controlling quest requirements,
+  item awards, weather or the clock were edited. Only 29 text pointers,
+  their new dialogue, and unused font cells differ from the last preview.
+- Both BPS roundtrips passed. The main title boots; Giant Crab
+  entrance, commands and Help remain pixel-identical.
+
+![Live Deep Sea return and layout-only reward and tide samples](preview/pearl-diving-and-tides.png)
