@@ -23,6 +23,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Auto-Quest Text Cleanup | Restored the missing apostrophe and redrew the return greeting. Translated five ownership and 0 HP warning pages. The matched Windhome reward and battery save stayed the same. |
 | SkyEmu Auto-Quest Round Trip | Departed, fully restarted and claimed a Magnifier and 90 XP in SkyEmu v4. A later cold start with no active quest exposed a Doll ownership blocker. |
 | Legacy Save Migration | Verified SkyEmu v4 zero-fills raw 64 KiB imports. Backing up and padding the save restored quest writes in the matched mGBA trial; SkyEmu completed the stored quest after a cold launch. |
 | Virtual Doll Save Warning | Shows a readable warning when the quest record cannot be saved. Both sector-reuse cases still wrote identical saves, and a cold mGBA return awarded the same 100 XP. |
@@ -73,7 +74,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Restore the correct owned Doll after a cold start with no quest active, then run consecutive quests before testing the same flow on a phone.
+Translate the Japanese still visible in the scrolling Auto-Quest diary and the arrival banner. The cold-start Doll ownership fix remains a separate technical step.
 
 ## Updating this tracker
 

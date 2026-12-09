@@ -564,3 +564,24 @@ needed for cold quest return.
   not a phone app. The checker only reads copies of the test captures.
 
 ![Windhome departure, complete restart, and reward](preview/skyemu-auto-quest-roundtrip.png)
+
+### Auto-Quest Text Cleanup Preview
+
+- The apostrophe glyph for code `0x02f4` was completely blank in both
+  normal dialogue banks. Restored a visible mark in each bank. Redrew
+  three standard “I'm back!” greeting variants, retaining their original
+  cell counts, controls, and pacing. The marked return line and the
+  nearby “Today’s stop” line were verified at native 240×160 in mGBA.
+  The marked greeting was also verified in desktop SkyEmu v4.
+- Translated the two Japanese ownership pages and three 0 HP pages.
+  The ownership message was reached normally on the cold idle test.
+  The HP pages were displayed at native size through a temporary text
+  pointer fixture only. That fixture is not part of the released patch.
+- Matched mGBA cold Windhome returns finished at 3,004 XP, the native
+  90 XP gain, with byte-for-byte identical battery saves and the
+  same Magnifier. Save logic and story flags were not changed.
+- Remaining Japanese identified: later scrolling diary lines and the
+  lower Middlesouth arrival banner. The idle cold-start ownership
+  bug is not fixed by localizing its message.
+
+![Fixed greeting and newly translated Auto-Quest warnings](preview/auto-quest-text-cleanup.png)
