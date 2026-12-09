@@ -6,15 +6,17 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 
 ## Current playable checkpoint
 
-**Battle Cues English Preview · 4/10 whole-project milestones verified**
+**Giant Crab Display Hotfix · 4/10 whole-project milestones verified**
 
-[Download the cumulative patch ZIP](patches/Legendz-Battle-Cues-English-Preview.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
+[Download the cumulative patch ZIP](patches/Legendz-Giant-Crab-Display-Hotfix.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
 
 Apply the main BPS to your own clean Japanese **BLVJ rev. 0** dump, not to an older patched ROM. The ZIP includes the patcher and expected checksums. The optional Flash Lab is experimental; back up your battery save before trying it.
 
 ## Gameplay preview
 
-![English encounter warning and battle Help labels in mGBA](preview/battle-cues.png)
+![Giant Crab and Help display fixes in mGBA](preview/giant-crab-hotfix.png)
+
+[Battle cues](preview/battle-cues.png)
 
 [Wisp encounter](preview/wisp-encounter.png)
 

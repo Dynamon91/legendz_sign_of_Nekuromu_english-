@@ -19,6 +19,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Giant Crab Display Hotfix | Fixed Help clipping and the encounter name spacing. Tested both Help panels and completed the fight through the island transition in mGBA. |
 | Battle Cues | English field warning and both battle Help labels. R opened both Help panels and the natural Wisp encounter matched the previous build. |
 | Battle Names | Natural Wisp encounter in mGBA, checking the entrance and HP nameplate. Six additional display-only name samples. Giant Crab regression check passed. |
 | Battle Messages | 18 English battle messages; verified entrance, summon, failed escape, and resisted attack in mGBA. |
