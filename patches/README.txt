@@ -1,32 +1,31 @@
-Legendz: Sign of Nekuromu | Talisdam Menu English Preview
+Legendz: Sign of Nekuromu | Soul Doll Details English Preview
 
 Apply this cumulative English patch to your own clean Japanese BLVJ rev. 0
 ROM, not to an older preview. Back up your in-game battery save first.
 
-  py bps_patch.py apply original.gba Legendz-Talisdam-Menu-English-Preview.bps Legendz-English.gba
+  py bps_patch.py apply original.gba Legendz-Soul-Doll-Details-English-Preview.bps Legendz-English.gba
 
-Doll Care now labels its controls "Polish" and "Switch Doll." The
-Skill List sort hint is now in English in all four modes: No., Element,
-Category, and Name. The native button icons remain in place.
-
-I opened Doll Care and cycled all four modes with Select in mGBA.
-The sort-screen differences were confined to the label. This is a
-graphics-only update, not a change to sorting, polishing, unlocks,
-or saves. The Doll Details stat labels are not part of this pass.
-Prior Reborn and Giant Crab fixes are included.
+Talisdam > Soul Doll > Details now shows Attack, Defense, Magic,
+M Defense (Magic Defense), and Speed in English. The species header
+is not part of this pass. The native numbers, portrait, stat formulas,
+story gates, and save behavior are unchanged. The Details screen was
+opened from the in-game menu in mGBA, and the pixel comparison found
+changes only in the five label rows. Doll Care, the Skill List sort
+hint, and the Giant Crab entry and Help screens were unchanged in the
+checked frames.
 
 OPTIONAL FLASH LAB. Use a copy of your battery save. Apply to the
 cumulative English ROM from the first command, not the clean Japanese ROM.
 The experimental reset code is not validated on hardware.
 
-  py bps_patch.py apply Legendz-English.gba OPTIONAL-LAB-ONLY-Talisdam-Menu-Bypass.bps Legendz-LAB.gba
+  py bps_patch.py apply Legendz-English.gba OPTIONAL-LAB-ONLY-Soul-Doll-Details-Bypass.bps Legendz-LAB.gba
 
 No original ROM, emulator, battery save, or replay fixture is included.
-To rebuild this pass from Reborn Names English Preview, run
-build_talisdam.py with Pillow and --font pointing at
+To rebuild this pass from Talisdam Menu English Preview, run
+build_details.py with Pillow and --font pointing at
 DejaVuSansCondensed-Bold.ttf.
 
 SHA-256:
 aff1d97032fa2a927ed71e44bf5b77fd281cb352159d580ff2ede96c778c5556  ../original.gba
-dbf0d96672bf8f2afb8461a7d42195407a4a553fbae8c8b5c0b8681d3504bea3  talisdam2.gba
-e7c2e0966f42cf920cabca11effe6d0d8efa020217e300f337593617b4ccceb6  talisdam-lab.gba
+7bcc40c8dd26fa28c638a196009b1743d15dc1215ab7a3a7c1890c9f2f84b64c  details.gba
+a6fe81f6b7e8477b46f0bb17ec05156580a65b2964235b8c64ed7b8c0b4864bb  details-lab.gba
