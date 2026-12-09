@@ -19,6 +19,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Field Locations | Localized all 87 names in the field Command menu. Reopened it on the live Middlesouth route and checked all label layouts in native mGBA display samples. No pixels changed outside the location row. |
 | Inventory and Records | Completed the Sort graphic on both inventory tabs and removed leftover Japanese suffixes from six Records counters. Verified all three sort modes and the four Records tabs in mGBA. |
 | Support Effects | Translated all 51 long battle Help entries including the no-effect message. Checked every entry in mGBA display fixtures and verified the normal battle Help screen was unchanged. |
 | Support Help | Added 48 short Details Help descriptions, bringing the active set to 50. Rendered all 48 in mGBA display fixtures and verified the starter screens were unchanged. |
