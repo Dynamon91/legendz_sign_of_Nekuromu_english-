@@ -23,6 +23,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Timestamp-bound Doll lab | Delayed retry restored the new Doll in SkyEmu, and an exact interrupted stage resumed without changing the native save. [Replay](src/doll-bound-lab/README.md). |
 | Write-ahead Doll lab | SkyEmu restored an updated Doll before native sync. Delayed retries and incomplete staging still block release. [Evidence](src/doll-write-ahead-lab/README.md). |
 | Interrupted Doll storage QA | Nine fresh SkyEmu boots preserved the campaign. Closing before Doll commit still loses access to the updated Doll; Reset can be retried after a partial reset. [Evidence](src/doll-reuse-lab/INTERRUPTIONS.md). |
 | SkyEmu full-storage retest | Reclaimed only the unreferenced sector, restored the exact Doll and 176 XP reward on a fresh process, and verified Reset confirm and cancel. [Replay and results](src/doll-reuse-lab/SKYEMU.md). |
@@ -85,7 +86,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Bind the staged Doll to the specific campaign save attempt and handle an interrupted stage without continuing with an unpaired campaign save. The Reborn greeting still needs its dynamic species name translated.
+Replace the lab-only save stop with a readable recovery screen and a safe route back to the last saved campaign. Then verify it on a second emulator. The Reborn greeting still needs its dynamic species name translated.
 
 ## Updating this tracker
 

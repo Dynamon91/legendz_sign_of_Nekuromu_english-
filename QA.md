@@ -750,3 +750,12 @@ failure window. The uninterrupted battery is byte-identical to the
 prior lab. A delayed retry can produce a different Doll while reusing
 the same quest key; an incomplete stage can block the only eligible
 sector. Neither is release-ready. See the [replay and evidence](src/doll-write-ahead-lab/README.md).
+
+## Timestamp-bound staging in SkyEmu v4
+
+The 12-byte native key distinguishes the two confirmed Windhome return
+attempts. A cold boot after the delayed attempt loaded its exact new
+Doll, and retrying an exact partial stage matched the successful
+baseline byte for byte. A deliberately ambiguous same-time attempt
+did not write the native bank; the test build stopped before saving.
+It still needs a player-facing recovery path. [Replay and limitations](src/doll-bound-lab/README.md).
