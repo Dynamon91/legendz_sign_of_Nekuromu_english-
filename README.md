@@ -12,6 +12,12 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 
 Apply the main BPS to your own clean Japanese **BLVJ rev. 0** dump, not to an older patched ROM. The ZIP includes the patcher and expected checksums. The optional Flash Lab is required to finish Auto-Quests across a restart. Start the quest in the Lab and use a copy of your battery save.
 
+## One-step virtual Doll patch
+
+[Download the Virtual Doll compatibility preview](patches/Legendz-Ruby-Crystal-Virtual-Doll-Preview.zip) for the Ruby Crystal translation with Flash Lab already included. Apply it directly to the clean Japanese BLVJ rev. 0 dump. Do not stack another patch over it.
+
+The preview declares its full 128 KiB flash size and includes an optional copy-only journal maintenance tool. Read the instructions in the ZIP and use a backup of your battery save. Desktop mGBA core tests cover naming, legacy Continue and cold quest returns. Android/iOS builds and other cores still need device tests.
+
 ## Gameplay preview
 
 ![The Cloud Giant gives the Ruby Crystal at Windhome](preview/ruby-crystal-quest.png)

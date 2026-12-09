@@ -23,6 +23,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Virtual Doll compatibility preview | Declared 128 KiB flash, verified legacy Continue and cold returns in the desktop mGBA core, and reproduced the 32-slot limit. Optional backup-only cleanup passed an active-quest test. Automatic rollover and phone testing remain open. |
 | Ruby Crystal English Preview | Added 36 English Windhome pages and the Cloud Giant nameplate. Verified the first Ruby Crystal gift, repeat directions and the saved key item in mGBA. |
 | Gold Pit Mining English Preview | Verified Carbuncle’s rescue and the Gold Pit unlock via Windhome. Added 10 mining pages and the Auto-Quest nameplate. Successful mining remains layout-only. |
 | Surf Tor Packing English Hotfix | Traced the missing-Pearl result to the default No at the packing prompt. Packed the borrowed Pearl, activated Surf Tor, opened Ruby Peaks and cleared Heat Bay in mGBA. |

@@ -440,3 +440,31 @@ needed for cold quest return.
   and the full natural path to Ruby Peaks are not yet verified.
 
 ![Native Ruby Crystal gift, repeat advice and saved key item](preview/ruby-crystal-quest.png)
+
+### Virtual Doll compatibility preview
+
+- The Lab build used 128 KiB but still advertised the stock
+  64 KiB flash size. The one-step preview changes only that
+  signature on the Ruby Crystal Lab ROM; all quest and save
+  logic remains the same. Some cores, including
+  [VBA-M](https://github.com/visualboyadvance-m/visualboyadvance-m/blob/master/src/libretro/libretro.cpp),
+  use it for detection. Actual phone app compatibility is unverified.
+- In the desktop mGBA libretro core, reached mixed-case Reborn
+  naming without hardware, imported a real 64 KiB battery save
+  and used Continue, and returned from a pending Clearbay quest
+  after full core restart. The 128 KiB battery save after the
+  Clearbay return matched the older Lab preview byte-for-byte.
+- A disposable save made from genuine journal records reproduced
+  full capacity at 32 entries. A new departure failed to add
+  its record and did not finish on cold return. After freeing 30
+  stale entries in a copy before departure, the same route
+  recorded the new quest and awarded 100 XP on cold return.
+  On a second active-quest save, cleanup preserved the pending
+  record and all bytes outside the journal matched the normal
+  return. The helper doesn't overwrite its source, refuses
+  unknown records, and cannot restore a quest never recorded.
+- Automatic journal rollover, Reset Doll and cross-slot stress
+  testing, the full roster, end-to-end campaign verification,
+  and tests on real phones remain open.
+
+![Reborn naming, legacy Continue, and two cold quest returns](preview/virtual-doll-compatibility.png)
