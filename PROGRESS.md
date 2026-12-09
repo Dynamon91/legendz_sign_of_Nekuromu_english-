@@ -19,6 +19,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Reborn Training Bonus | Localized the animated Pod Training Bonus banner. Compared mGBA frames before, during, and after the overlay, and continued the adapter-free Skeleton hatch through nickname entry and sync. |
 | Reborn Graphics Hotfix | Shortened the Guide nameplate to avoid writing into portrait tiles. Verified the stray letter was gone in both starter and Skeleton hatches, and the starter completed nickname entry and sync in mGBA. |
 | Soul Doll Actions | Translated the permanent Discard confirmations and corrected the sync instruction. Verified a second adapter-free hatch, No at each step, and selective removal after three confirmations in a disposable mGBA session. |
 | Doll List | Localized the list title, remaining Japanese name labels, Default and Level sorts, and the Equip Doll popup; verified all four sort modes and preserved existing English labels in mGBA. |
