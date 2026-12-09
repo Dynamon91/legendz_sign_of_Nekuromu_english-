@@ -26,6 +26,10 @@ The preview declares 128 KiB flash and safely recycles a full stale journal sect
 
 Some emulators can open a 64 KiB save but fill the added flash bank with zeroes, which prevents a new Auto-Quest record from being written. The tool makes a separate 128 KiB copy and preserves your original campaign data. A prepared save supported a new departure in desktop mGBA and a return after fully restarting SkyEmu v4. This does not require reapplying the ROM patch. Phone app support is not yet verified.
 
+[SkyEmu v4 round-trip screenshots](preview/skyemu-auto-quest-roundtrip.png) · [Reproduction and remaining blocker](src/save-migration/ROUNDTRIP.md)
+
+In the same desktop SkyEmu v4 core, I started a new Windhome quest, fully restarted the emulator and collected a Magnifier and 90 XP. Starting another quest after a cold Continue with no quest pending still needs a Doll ownership fix. Phone app support remains unverified.
+
 ## Gameplay preview
 
 ![The Cloud Giant gives the Ruby Crystal at Windhome](preview/ruby-crystal-quest.png)

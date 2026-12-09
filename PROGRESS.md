@@ -23,6 +23,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| SkyEmu Auto-Quest Round Trip | Departed, fully restarted and claimed a Magnifier and 90 XP in SkyEmu v4. A later cold start with no active quest exposed a Doll ownership blocker. |
 | Legacy Save Migration | Verified SkyEmu v4 zero-fills raw 64 KiB imports. Backing up and padding the save restored quest writes in the matched mGBA trial; SkyEmu completed the stored quest after a cold launch. |
 | Virtual Doll Save Warning | Shows a readable warning when the quest record cannot be saved. Both sector-reuse cases still wrote identical saves, and a cold mGBA return awarded the same 100 XP. |
 | Virtual Doll safe-rollover preview | Verified automatic recycling of either fully stale sector, a cold return after each, and non-erasure when both sectors are referenced or the candidate is invalid. Phone tests and full campaign remain open. |
@@ -72,7 +73,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Run Auto-Quest from departure to reward in the same phone emulator, using a prepared battery save and fully closing the app between departure and return.
+Restore the correct owned Doll after a cold start with no quest active, then run consecutive quests before testing the same flow on a phone.
 
 ## Updating this tracker
 

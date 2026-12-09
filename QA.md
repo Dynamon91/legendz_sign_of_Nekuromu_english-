@@ -540,3 +540,27 @@ needed for cold quest return.
   The full departure and return in the same phone app are not verified.
 
 ![Side-by-side failure, successful sync, and SkyEmu return](preview/legacy-save-migration.png)
+
+### SkyEmu v4 single-core Auto-Quest round trip
+
+- Started from the prior prepared Windhome departure battery fixture,
+  used SkyEmu v4 to resolve that quest, and kept the game running.
+  The live owned Doll began a fresh Windhome trip with no item and
+  Battle Tip using only game controls. A new valid DQM2 record appended
+  at `0x1b100`, leaving the older record intact. Exported the battery
+  at the game's native “You may turn off the game now” screen, then
+  closed the emulator process completely.
+- Cold-loaded only the 128 KiB battery into another SkyEmu instance
+  (fixed test clock 1797023820, departure session at 1797022320).
+  The native return and diary played. Reward: 90 XP and a Magnifier.
+  XP rose from 2,914 to 3,004, and another cold Continue retained
+  3,004 XP. The entire upper bank matched departure byte-for-byte.
+- A separate cold Continue with no quest pending loaded the party and
+  XP, but Auto-Quest rejected the Doll as unowned. The prior timestamp
+  key remains in campaign RAM while the active quest flag is zero.
+  Do not simply restore the old pre-trip payload: it may replay resolved
+  quest state or roll back the Doll. Preserve native ownership checks.
+- No ROM changes. Verified with the desktop headless SkyEmu v4 core,
+  not a phone app. The checker only reads copies of the test captures.
+
+![Windhome departure, complete restart, and reward](preview/skyemu-auto-quest-roundtrip.png)
