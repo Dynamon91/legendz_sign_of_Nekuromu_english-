@@ -6,15 +6,17 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 
 ## Current playable checkpoint
 
-**Soul Doll Traits English Preview · 4/10 whole-project milestones verified**
+**Support Help English Preview · 4/10 whole-project milestones verified**
 
-[Download the cumulative patch ZIP](patches/Legendz-Soul-Doll-Traits-English-Preview.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
+[Download the cumulative patch ZIP](patches/Legendz-Support-Help-English-Preview.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
 
 Apply the main BPS to your own clean Japanese **BLVJ rev. 0** dump, not to an older patched ROM. The ZIP includes the patcher and expected checksums. The optional Flash Lab is experimental; back up your battery save before trying it.
 
 ## Gameplay preview
 
-![Soul Doll traits and support Help in mGBA](preview/soul-doll-traits.png)
+![Soul Doll support Help layout samples captured in mGBA](preview/support-help.png)
+
+[Soul Doll traits](preview/soul-doll-traits.png)
 
 [Pod Training Bonus banner](preview/reborn-training-bonus.png)
 
