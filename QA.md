@@ -184,3 +184,29 @@ page length and control codes are unchanged.
   both BPS roundtrips passed. This is not a game-wide readability audit.
 
 ![Clearbay lettering before and after](preview/clearbay-readability.png)
+
+### Surf Tor Monument English Preview
+
+Translated 31 pages for the monument, the route to the lake, and
+related quest reports. Each page keeps the native line sizes and
+control codes; all three nickname tokens still expand to the in-game
+nickname. Checked all 31 pages with the real dialogue renderer at
+240×160. The separate display-only samples were not completed quests.
+
+Started Surf Tor from the post-Clearbay map without a Pearl. The
+first trip found nothing; the retry after its level-up reached the
+monument and explicitly asked for the missing item. In both pairs,
+the previous and translated builds returned to the field and wrote
+byte-identical battery saves under matched test clocks. The second
+return awarded its original 100 XP and did not open the portal.
+
+The shipped patch does not change item requirements or unlock code.
+The Pearl's successful insertion and the lake discovery were checked
+for text layout only. A complete Dark Sea Pearl acquisition followed
+by Surf Tor activation and travel into Ruby Peaks remains unverified.
+
+Main cold boot, Giant Crab entrance/commands/Help pixel comparisons,
+and both BPS roundtrips passed. The optional Flash Lab is still
+needed for cold quest return.
+
+![Paired mGBA captures of the Surf Tor monument](preview/surf-tor-monument.png)
