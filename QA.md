@@ -210,3 +210,26 @@ and both BPS roundtrips passed. The optional Flash Lab is still
 needed for cold quest return.
 
 ![Paired mGBA captures of the Surf Tor monument](preview/surf-tor-monument.png)
+
+### Capekeep Bridge English Preview
+
+- Localized 47 pages for the Yeti bridge event and the Timber and Water
+  Crystal reports. The bridge nameplate now reads Yeti. The source
+  fixes only that one name in the isolated Auto-Quest nameplate table.
+  All text is mixed case with clear tracking and unchanged cell counts,
+  line breaks, and nickname substitution. Rendered all 47 pages at
+  240×160, including display fixtures for branches not reached live.
+- Started a Capekeep expedition from an existing post-Surf-Tor
+  campaign. The first search found nothing; a live retry reached the
+  Yeti without Timber, learned the packing instruction, and left the
+  bridge closed. Both matched frozen-RTC comparisons produced
+  byte-identical complete battery saves. The latest one finished at
+  378 total XP with 100 coins. No reward or progression data changed.
+- Timber delivery, bridge repair and crossing were reviewed for text
+  layout only. A complete Native Timber acquisition and delivery run
+  remains unverified. The optional Flash Lab is still required for
+  cold quest return; no new Flash Lab logic was added.
+- Main boots; Giant Crab entrance/commands/Help matched at native
+  resolution. Both cumulative and lab BPS roundtrips passed.
+
+![Before and after: the live Capekeep Timber instructions](preview/capekeep-bridge.png)

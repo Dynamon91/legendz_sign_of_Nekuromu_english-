@@ -6,15 +6,17 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 
 ## Current playable checkpoint
 
-**Surf Tor Monument English Preview · 4/10 whole-project milestones verified**
+**Capekeep Bridge English Preview · 4/10 whole-project milestones verified**
 
-[Download the cumulative patch ZIP](patches/Legendz-Surf-Tor-Monument-English-Preview.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
+[Download the cumulative patch ZIP](patches/Legendz-Capekeep-Bridge-English-Preview.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
 
 Apply the main BPS to your own clean Japanese **BLVJ rev. 0** dump, not to an older patched ROM. The ZIP includes the patcher and expected checksums. The optional Flash Lab is required to finish Auto-Quests across a restart. Start the quest in the Lab and use a copy of your battery save.
 
 ## Gameplay preview
 
-![The Surf Tor monument in the original and English versions](preview/surf-tor-monument.png)
+![Yeti’s Timber instructions before and after the localization](preview/capekeep-bridge.png)
+
+[Surf Tor monument translation](preview/surf-tor-monument.png)
 
 [Clearbay dialogue readability](preview/clearbay-readability.png)
 
