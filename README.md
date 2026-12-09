@@ -12,7 +12,7 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 
 Apply the BPS to your own clean Japanese **BLVJ rev. 0** dump, not to an older patched ROM. The one-step patch already includes Flash Lab and the virtual Doll work. Back up your 128 KiB battery save before changing builds.
 
-The Search, XP, and Time Tip paths now have English diary entries for the tree and broken altar. Before-and-after mGBA tests matched rewards and battery saves on all four tips. The [idle cold-start Doll ownership issue](src/save-migration/IDLE-OWNERSHIP.md) is diagnosed but not patched; phone apps have not been verified.
+The Search, XP, and Time Tip paths now have English diary entries for the tree and broken altar. Before-and-after mGBA tests matched rewards and battery saves on all four tips. The [idle cold-start Doll ownership issue](src/save-migration/IDLE-OWNERSHIP.md) has a [working lab prototype](src/settled-doll-lab/README.md), but is not fixed in the public download. Reset, storage cleanup and phone tests remain open.
 
 [Previous diary and banner preview](patches/Legendz-Windhome-Diary-and-Banner-Preview.zip) · [Earlier save warning preview](patches/Legendz-Virtual-Doll-Save-Warning-Preview.zip)
 

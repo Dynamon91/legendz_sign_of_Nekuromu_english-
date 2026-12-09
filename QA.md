@@ -642,3 +642,18 @@ needed for cold quest return.
   The public ROM patch is unchanged.
 
 ![Cold restart rejection and native acceptance with the restored test record](preview/idle-doll-ownership.png)
+
+
+### Post-return Doll persistence lab
+
+Two genuine Windhome reward claims with a cold idle restart in between
+and a further idle restart afterwards. The lab wrote separate records
+matching both live post-claim Dolls. The first reward was 173 XP and
+a Tornado Card; the second was 161 XP and a Silver Stone. Both paired
+campaign saves were identical outside the new sector. The final idle
+restart opened the route again without another reward or a save change.
+
+[Experimental builder, verification and limits](src/settled-doll-lab/README.md).
+The downloadable patch is unchanged.
+
+![Two native quest rewards and acceptance after idle restarts](preview/settled-doll-roundtrip.png)
