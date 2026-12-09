@@ -14,7 +14,7 @@ Apply the BPS to your own clean Japanese **BLVJ rev. 0** dump, not to an older p
 
 Thirteen English pages cover the existing-save New Game prompt, Soul Doll instructions and the active-quest warning. [Reset and fresh Reborn tests](src/title-reborn-check/README.md) passed in mGBA. The separate post-return Doll persistence and storage work is still for lab testing only.
 
-[Previous Windhome Alternate Diary Preview](patches/Legendz-Windhome-Alternate-Diary-Preview.zip) · [Full storage safeguards and save warning](src/doll-capacity-lab/README.md)
+[Previous Windhome Alternate Diary Preview](patches/Legendz-Windhome-Alternate-Diary-Preview.zip) · [Automatic Doll storage reuse lab](src/doll-reuse-lab/README.md)
 
 ### Importing a legacy battery save
 

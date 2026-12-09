@@ -704,3 +704,19 @@ The downloadable patch is unchanged.
   The public ZIP updates title text only, not the experimental storage.
 
 ![English New Game warnings and a fresh Reborn after Reset Doll](preview/new-game-warning-and-reborn.png)
+
+
+### Automatic post-return Doll storage reuse lab
+
+- With both stores full, the lab reclaimed either sector as appropriate
+  without requiring Reset. A genuine historical key in native save data
+  protected the first sector. Both-pinned, bad checksum, unfamiliar
+  and upper-reference fixtures were retained unchanged.
+- All nine mGBA returns matched the previous campaign battery and its
+  173 XP / Tornado Card reward. On cold restart, the new record in the
+  second sector restored the Doll exactly, without repeating the reward.
+  Confirm Reset invalidated valid records in both sectors.
+- [Experimental builder and test details](src/doll-reuse-lab/README.md).
+  The public download is unchanged.
+
+![Automatic reuse, protected-storage warning and confirmed Reset](preview/doll-storage-reuse.png)

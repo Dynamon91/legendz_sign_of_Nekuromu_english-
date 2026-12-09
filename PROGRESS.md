@@ -23,6 +23,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Automatic Doll reuse lab | Both storage sectors can be reused without Reset. Real native keys, unknown data and external reference fixtures were protected. The second sector restored the Doll after restarting. |
 | New Game warnings and fresh Reborn | Localized 13 title pages. After a confirmed reset, a fresh Hexadragon named Ally hatched and continued after restarting. Fixed a false save warning in the lab. |
 | Doll capacity lab | Reused a full sector of reset records; protected live or unfamiliar storage and showed a separate Doll-save warning. Campaign bytes matched controls in all seven mGBA cases. |
 | Reset Doll lab | Both Cancel prompts preserved the battery; Confirm invalidated the old Doll without changing the campaign. Verified after a full restart in mGBA. |
@@ -81,7 +82,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Test storage reuse without requiring a reset, while protecting every saved Doll referenced by any campaign slot. The Reborn greeting still needs its dynamic species name translated.
+Replay the full-store return and idle restart on another emulator core. The Reborn greeting still needs its dynamic species name translated.
 
 ## Updating this tracker
 
