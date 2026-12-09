@@ -299,3 +299,24 @@ needed for cold quest return.
   verification. This hotfix does not complete the English script.
 
 ![Live Deep Sea and Vampire samples with the Shoal layout test](preview/pearl-dialogue-text-fix.png)
+
+### Spriggan and Scylla English Preview
+
+- Translated 56 pages for Spriggan's first request and repeats,
+  Scylla's surrender, and the Emerald Pearl loan. Checked each at
+  240×160, including display fixtures for alternate branches.
+  Scoped Auto-Quest nameplates retain their native five and four
+  sprite cells. The main game name tables were not edited.
+- A disposable map fixture opened the route. From Fiendkey the
+  native trip reached Calm Lea, played Spriggan's request, and
+  awarded 110 XP. The next trip reached Dark Sea and fought Scylla
+  but did not win the Pearl; it awarded 330 XP and a level-up.
+  The two pairs of complete mGBA Flash Lab saves matched byte for
+  byte. No native route rules, rewards or scripts were changed.
+- Successful recovery, the loan and the normal map unlock route
+  still need gameplay verification. The surrounding scrolling
+  diaries aren't fully translated. Main boots and the Giant Crab
+  entrance, commands and Help are pixel-identical to the previous
+  preview. Both BPS roundtrips passed.
+
+![Live Calm Lea and Dark Sea scenes with a loan layout sample](preview/spriggan-and-scylla.png)
