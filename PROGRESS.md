@@ -19,6 +19,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Talisdam Menu | Translated Doll Care controls and all four Skill List sort labels. Opened Doll Care and cycled all four sort modes with Select in mGBA. |
 | Reborn Names | Added 189 English creature-name entries to Reborn portraits. Verified the native starter hatch through naming and syncing in mGBA; six other nameplates were display-tested. |
 | Reborn Naming Hotfix | Replaced the Japanese fresh-Doll nickname placeholder with editable Ally. Both default and edited names synced and appeared in dialogue in mGBA. Clock and Giant Crab regression frames were unchanged. |
 | Giant Crab Display Hotfix | Fixed Help clipping and the encounter name spacing. Tested both Help panels and completed the fight through the island transition in mGBA. |
