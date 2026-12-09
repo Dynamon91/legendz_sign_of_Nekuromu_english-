@@ -1,34 +1,33 @@
-Legendz: Sign of Nekuromu | UI Readability Audit
+Legendz: Sign of Nekuromu | Soul Doll Species English Preview
 
 Apply the cumulative patch to your own clean Japanese BLVJ rev. 0
 ROM, not to an older preview. Back up your in-game battery save first.
 
-  py bps_patch.py apply original.gba Legendz-UI-Readability-Audit.bps Legendz-English.gba
+  py bps_patch.py apply original.gba Legendz-Soul-Doll-Species-English-Preview.bps Legendz-English.gba
 
-Fixed excess spacing in the Wisp encounter banner and the Giant
-Crab battle nameplate. Redrew the Skill List Sort heading and all
-four modes: No., Element, Category, and Name. The previous high-
-contrast Soul Doll Details fix is included.
+The Soul Doll Details species header now uses 189 width-checked
+English labels. Longer names are shortened to fit the 12-cell
+header. The starter shows "Command Hexa" during normal gameplay.
+Six additional headers, including the 12-cell "Tornado King",
+were checked with display-only fixtures. This is not a roster
+unlock or a change to any creature's underlying data.
 
-Checked the live screens at native 240x160 in mGBA, including
-the four sort modes, Wisp, Giant Crab and Help, Doll Care, XP
-Sharing, Soul Doll Details, nickname entry, title and Lindblum.
-Replayed the Giant Crab fight and confirmed Victory, 21 XP and
-Spirit Dew. The earlier Wisp HUD and Giant Crab entrance banner
-remain unchanged. This is a targeted pass, not a full campaign audit.
+In mGBA, the live starter comparison changed only the title
+pixels. The previous high-contrast stats are intact. The naming
+screen, Doll Care, all four Skill List sorts, and Giant Crab and
+Wisp battle captures were unchanged.
 
 OPTIONAL FLASH LAB. Use a copy of your battery save. Apply to the
 cumulative English ROM from the first command, not the clean Japanese ROM.
 The experimental reset code is not validated on hardware.
 
-  py bps_patch.py apply Legendz-English.gba OPTIONAL-LAB-ONLY-UI-Readability-Audit.bps Legendz-LAB.gba
+  py bps_patch.py apply Legendz-English.gba OPTIONAL-LAB-ONLY-Soul-Doll-Species.bps Legendz-LAB.gba
 
 No original ROM, emulator, battery save, or replay fixture is included.
-To rebuild this pass from Soul Doll Readability Hotfix, run
-build_audit.py with Pillow and --font pointing at
-DejaVuSansCondensed-BoldOblique.ttf.
+To rebuild this pass from UI Readability Audit, use build_species.py
+and the adjacent reborn_names.tsv label source.
 
 SHA-256:
 aff1d97032fa2a927ed71e44bf5b77fd281cb352159d580ff2ede96c778c5556  ../original.gba
-67f26a276d14c8ef6d0f69ba5c1baf69ca7cfb85adf11e2ca47fe8ca43e8e956  audit.gba
-b581a97994e0d33115406bae27aaa5537c019f563c863ba48ae9c166e1f48c12  audit-lab.gba
+175c4f372ba51a631066329415e7747823c18ccdd1eb2e350db64a88437fb0b5  species.gba
+9e119669368ca2b8750b86d3b440dcf828a510dcc4ffb9e6b011995285480624  species-lab.gba
