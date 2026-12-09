@@ -606,3 +606,23 @@ needed for cold quest return.
   Doll ownership issue is unchanged.
 
 ![Windhome diary and Middlesouth arrival banner](preview/windhome-diary-and-banner.png)
+
+### Windhome Alternate Diary Preview
+
+- Used the native Battle, Search, Time and XP tip selections from the
+  same pre-departure state, then cold-booted mGBA with only each tip's
+  battery save. Matched the full live diary buffer to four source
+  records. Search showed the tree and the Doll's dislike of its leaf
+  smell; Time and XP showed the broken altar and why the Doll left it.
+- Replayed each return against the previous and current cumulative
+  ROMs at the same clock time. All four matched final 128 KiB saves
+  byte for byte. Search gave 172 XP and no item, XP gave 297 XP and a
+  Magnifier, and Battle and Time gave 172 XP and a Tornado Card in
+  these fixtures. XP and loot are outcomes, not fixed tip rewards.
+- The seven native themed fonts still contain all prior graphics.
+  The new art uses indexed 32-byte tile reads, including indices
+  beyond the old 16-bit byte-count limit. Checked the affected diary
+  scenes in mGBA with no added engine code. Other outcomes remain
+  untranslated, and the idle cold-start ownership issue is unchanged.
+
+![Alternate Windhome diary entries](preview/windhome-alternate-diary.png)

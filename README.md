@@ -6,19 +6,15 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 
 ## Current playable checkpoint
 
-**Ruby Crystal English Preview · 4/10 whole-project milestones verified**
+**Windhome Alternate Diary Preview · 4/10 whole-project milestones verified**
 
-[Download the cumulative patch ZIP](patches/Legendz-Ruby-Crystal-English-Preview.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
+[Download the cumulative patch ZIP](patches/Legendz-Windhome-Alternate-Diary-Preview.zip) · [Screenshots](preview/windhome-alternate-diary.png) · [Progress tracker](PROGRESS.md)
 
-Apply the main BPS to your own clean Japanese **BLVJ rev. 0** dump, not to an older patched ROM. The ZIP includes the patcher and expected checksums. The optional Flash Lab is required to finish Auto-Quests across a restart. Start the quest in the Lab and use a copy of your battery save.
+Apply the BPS to your own clean Japanese **BLVJ rev. 0** dump, not to an older patched ROM. The one-step patch already includes Flash Lab and the virtual Doll work. Back up your 128 KiB battery save before changing builds.
 
-## One-step virtual Doll patch
+The Search, XP, and Time Tip paths now have English diary entries for the tree and broken altar. Before-and-after mGBA tests matched rewards and battery saves on all four tips. The idle cold-start Doll ownership issue is still open; phone apps have not been verified.
 
-[Download the Windhome Diary and Banner Preview](patches/Legendz-Windhome-Diary-and-Banner-Preview.zip) for the Ruby Crystal translation with Flash Lab already included. Apply it directly to the clean Japanese BLVJ rev. 0 dump. Do not stack another patch over it.
-
-This preview translates six scrolling diary entries and the Middlesouth arrival subtitle. It retains the earlier apostrophe fix, Auto-Quest warnings, and 128 KiB Virtual Doll save support. Use a copy of your battery save. Desktop emulator tests do not establish phone app compatibility.
-
-[Diary and arrival screenshots](preview/windhome-diary-and-banner.png) · [Previous text cleanup preview](patches/Legendz-Auto-Quest-Text-Cleanup-Preview.zip) · [Earlier save warning preview](patches/Legendz-Virtual-Doll-Save-Warning-Preview.zip)
+[Previous diary and banner preview](patches/Legendz-Windhome-Diary-and-Banner-Preview.zip) · [Earlier save warning preview](patches/Legendz-Virtual-Doll-Save-Warning-Preview.zip)
 
 ### Importing a legacy battery save
 
