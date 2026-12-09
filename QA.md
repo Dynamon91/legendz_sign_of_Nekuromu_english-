@@ -23,9 +23,12 @@ The guide's instructions are English, but five labels remain Japanese:
 Fixed the banner, all 73 site titles, the three stat labels, and four map
 commands. Compared live Wind Lea and Clearbay cards at 240×160 in mGBA
 and confirmed their stats and frame artwork were preserved. Other region
-banners and map transitions are still open for later review.
+banners were localized in the subsequent Auto-Quest Regions preview.
+Live travel to the later regions is still unverified.
 
 ![Localized Auto-Quest map and card](preview/auto-quest-map.png)
+
+![Native-renderer banner samples](preview/auto-quest-regions.png)
 
 ## False positive ruled out
 
