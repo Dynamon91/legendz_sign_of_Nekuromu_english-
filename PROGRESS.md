@@ -19,6 +19,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Doll List | Localized the list title, remaining Japanese name labels, Default and Level sorts, and the Equip Doll popup; verified all four sort modes and preserved existing English labels in mGBA. |
 | Soul Doll Species | Added 189 width-checked English species headers. Verified the live starter header in mGBA and checked six more labels in display fixtures. |
 | UI Readability Audit | Fixed Wisp and Giant Crab name spacing and redrew all four Skill List sort labels. Compared native-size mGBA frames and replayed the Giant Crab victory; 21 XP and Spirit Dew were unchanged. |
 | Soul Doll Readability Hotfix | Redrew all five labels with solid white letters and dark outlines. Open, close, and reopen checks in mGBA found no changes outside the stat label area. |
