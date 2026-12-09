@@ -9,7 +9,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - [x] English title screen and artwork.
 - [x] English naming screens and playable opening.
 - [ ] Full campaign translation. Ending dialogue is translated; the full route still needs checking.
-- [ ] All menus, battle text, items, moves, and system messages. All 210 named moves are translated; 188 additional battle-name entries are in the latest checkpoint.
+- [ ] All menus, battle text, items, moves, and system messages. All 210 named moves are translated; 188 additional battle-name entries and three battle cue graphics are translated.
 - [ ] Side dialogue, Auto-Quest diary, remaining graphics, and credits.
 - [ ] Full Soul Doll roster and unlock rules. Seven virtual profiles have been tested.
 - [ ] Independent persistent Doll data across saves and verified Reset Doll. The Flash Lab is optional and experimental.
@@ -19,6 +19,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Battle Cues | English field warning and both battle Help labels. R opened both Help panels and the natural Wisp encounter matched the previous build. |
 | Battle Names | Natural Wisp encounter in mGBA, checking the entrance and HP nameplate. Six additional display-only name samples. Giant Crab regression check passed. |
 | Battle Messages | 18 English battle messages; verified entrance, summon, failed escape, and resisted attack in mGBA. |
 | Battle Commands | Five English commands selected with native controls; the sixth graphic was checked separately. |
