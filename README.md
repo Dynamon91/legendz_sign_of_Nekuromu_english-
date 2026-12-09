@@ -6,15 +6,17 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 
 ## Current playable checkpoint
 
-**Clearbay Clue English Preview · 4/10 whole-project milestones verified**
+**Clearbay Readability Hotfix · 4/10 whole-project milestones verified**
 
-[Download the cumulative patch ZIP](patches/Legendz-Clearbay-Clue-English-Preview.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
+[Download the cumulative patch ZIP](patches/Legendz-Clearbay-Readability-Hotfix.zip) · [Installation](patches/README.txt) · [Progress tracker](PROGRESS.md)
 
 Apply the main BPS to your own clean Japanese **BLVJ rev. 0** dump, not to an older patched ROM. The ZIP includes the patcher and expected checksums. The optional Flash Lab is required to finish Auto-Quests across a restart. Start the quest in the Lab and use a copy of your battery save.
 
 ## Gameplay preview
 
-![Triton’s Clearbay clue before and after translation](preview/clearbay-clue.png)
+![Re-lettered Clearbay clue and Guide pages in mGBA](preview/clearbay-readability.png)
+
+[Clearbay Japanese-to-English comparison](preview/clearbay-clue.png)
 
 [Auto-Quest results and diary readability](preview/auto-quest-readability.png)
 

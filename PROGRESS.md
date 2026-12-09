@@ -17,12 +17,13 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Open QA findings
 
-[Auto-Quest QA findings](QA.md). The optional Flash Lab now finishes two consecutive Wind Lea quests after restart and retains their XP. Clearbay Search Tip also returns to the field. The standard build still lacks cold-return Doll persistence. All region banners, site cards, and result labels are localized. The reward card and 12 English diary openings use larger lettering. Triton’s Clearbay clue and the Guide’s follow-up are now in English. Several later diary scenes still need English. Live travel to the later regions still needs checking.
+[Auto-Quest QA findings](QA.md). The optional Flash Lab now finishes two consecutive Wind Lea quests after restart and retains their XP. Clearbay Search Tip also returns to the field. The standard build still lacks cold-return Doll persistence. All region banners, site cards, and result labels are localized. The reward card and 12 English diary openings use larger lettering. Triton’s Clearbay clue and the Guide’s follow-up have passed a 26-page legibility check. Several later diary scenes still need English. Live travel to the later regions still needs checking.
 
 ## Verified checkpoints
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Clearbay Readability Hotfix | Re-lettered 26 dialogue pages with clearer spacing. Checked each at native resolution in mGBA, and verified the Clearbay save was unchanged. |
 | Clearbay Clue English Preview | Localized 23 Triton/Guide pages and verified the Clearbay unlock and rewards in a matched cold-return run. |
 | Auto-Quest Readability Hotfix | Enlarged results and English diary openings. Three matched cold-return tests produced identical battery saves, including level-up stats. |
 | Auto-Quest Rewards Preview | Localized the results card and reused inventory item names. Verified both Wind Lea returns, Clearbay, and three layout-only cases. |

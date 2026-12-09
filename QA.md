@@ -164,3 +164,23 @@ below the panel are unchanged.
   still required for cold quest return.
 
 ![The Clearbay clue before and after](preview/clearbay-clue.png)
+
+### Clearbay Readability Hotfix
+
+The last Clearbay build had heavy outlines that filled letter gaps at
+the GBA's native resolution. Re-lettered 26 pages with a clear baseline,
+separate characters, visible word spacing and white text on the dark panel.
+The three post-quest report pages also got the new style. This does not
+replace fonts globally. Every new line fits its original cell budget;
+page length and control codes are unchanged.
+
+- Reviewed 23 pages in a live mGBA Clearbay quest replay and rendered
+  the three failure pages as layout-only samples in the same textbox.
+  Confirmed no clipped lines, green background holes or merged letters.
+- Same battery save and fixed test RTC produced byte-identical complete
+  battery files before and after. The quest still awarded the Quest
+  Tonic and 57 XP for this run, and unlocked the next site.
+- Main boots; Giant Crab entrance, commands and Help matched at 240×160;
+  both BPS roundtrips passed. This is not a game-wide readability audit.
+
+![Clearbay lettering before and after](preview/clearbay-readability.png)
