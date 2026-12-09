@@ -672,3 +672,19 @@ sector test preserved unfamiliar, torn and invalid-checksum bytes.
 The downloadable patch is unchanged.
 
 ![Reset Doll Cancel and Confirm through cold restarts](preview/reset-doll-restart.png)
+
+
+### Post-return capacity and save warning lab
+
+- Compared seven mGBA returns: blank, fully reset, live, mixed,
+  uncommitted, checksum-invalid and unknown. All campaign and unrelated
+  storage bytes matched the previous lab. The fully reset store was
+  reclaimed and matched the blank-store battery exactly.
+- The five protected cases kept their sector intact and showed a readable
+  warning that the campaign saved but the Doll did not. The recycled
+  store restored the updated Doll on a full restart without repeating
+  the reward. Confirm, Cancel and the earlier departure warning still work.
+- [Experimental builder and comparisons](src/doll-capacity-lab/README.md).
+  The public download is unchanged.
+
+![Normal save, the storage warning and cold restoration](preview/doll-storage-warning.png)
