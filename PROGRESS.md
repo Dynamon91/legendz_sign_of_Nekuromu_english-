@@ -27,6 +27,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Nezad Village investigation | Reached the village, checked the Elder and the food theft, and triggered the fleeing Dwarf scene. Native Nezad Continue passed. Cleaned two battle headers, the village arrival, and the Elder's tag. [Tests and screenshot](src/nezad-investigation/README.md). |
 | Eastern volcano and cavern Continue | Mia opened the route, Triton let the party through, and desktop mGBA cold-continued inside the cavern without an adapter. Removed the duplicate Japanese arrival subtitle. [Replay and screenshots](src/volcanic-path-checkpoint/README.md). |
 | Agadia rescued, Chimera and the Fire Crystal | Cleared three Hellhounds and Chimera, verified 38 XP and the Fire Crystal, and cold-reopened at the Chief’s house. Corrected stat captions, the water header, and the Chief and loot labels. [Replays and screenshots](src/agadia-rescue-checkpoint/README.md). |
 | Mia’s hand-in, the Agadia road and battle Help | Verified the closed and open road, reached and cold-reopened at Agadia, and localized battle item Help, healing captions, and Doll Polish. [Replays, screenshot, and next milestone](src/marinova-agadia-road/README.md). |
@@ -111,7 +112,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Traverse the volcanic cavern, reach Nezad and verify Mia’s assignment without the adapter. Check the arrival label and dialogue in gameplay.
+Check Ally’s HP, pursue the Dwarf out of Nezad, and verify that the native battle opens the desert passage.
 
 ## Updating this tracker
 
