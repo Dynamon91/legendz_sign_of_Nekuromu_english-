@@ -25,6 +25,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Griffin/Werewolf checkpoint binding | Reproduced a real old-key collision and bound checkpoints to saved species. Both desktop cores selected the right Doll; Werewolf passes 100 coins without spending them. [QA](src/roster-doll-ownership/README.md). |
 | Skeleton ownership and localization | Exact Skeleton record selected over Hexadragon in two cores. A full desktop wind-quest cycle kept 55 XP and a Magnifier. Six pages localized. [Replay](src/skeleton-doll-cycle/README.md). |
 | Retired Reborn storage reuse | Reborn reclaims verified Reset tombstones only, then boots and departs normally. [Results](src/reborn-retired-reclaim/README.md). |
 | Guarded Reborn save | Full storage preserves the whole save; five SkyEmu cut points still load the previous campaign. Exact partial body can resume. [Results](src/reborn-save-guard/README.md). |
@@ -96,7 +97,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Run Griffin and a coin-gated Doll through the same restart and ownership checks. Also continue the uncovered diary branches. Same-nickname retry remains open.
+Fix the wrong post-quest showcase sprite and develop verified migration for the earlier untagged Doll records. Then check more profiles and diary branches.
 
 ## Updating this tracker
 

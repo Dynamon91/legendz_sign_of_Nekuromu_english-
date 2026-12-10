@@ -844,3 +844,15 @@ Magnifier and updated Doll across another restart. Two nickname pages
 and four tested diary records now render in English. Earlier Japanese
 diary variants remain open. No campaign or reward mechanics were changed.
 [Evidence](src/skeleton-doll-cycle/README.md).
+
+
+## Griffin and Werewolf checkpoint binding
+
+Independent native hatches with the same owner, nickname and generated
+serial exposed a real collision in the earlier Reborn checkpoint. The
+new tagged species key correctly distinguishes both Dolls in mGBA and
+SkyEmu. Werewolf reaches Reborn at 100 coins without payment; a 99-coin
+control does not select it. Both mGBA reward loops retained 55 XP and
+Magnifier. Four naming replies are localized. The post-reward showcase
+still shows a Hexadragon for both and should be corrected separately.
+[Replays and compatibility limits](src/roster-doll-ownership/README.md).

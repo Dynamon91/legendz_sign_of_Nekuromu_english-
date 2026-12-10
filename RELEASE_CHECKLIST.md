@@ -28,6 +28,10 @@ not the percentage of Japanese text translated.
 - ✅ **Skeleton reward:** 55 XP and a Magnifier in the tested run, retained across another restart without a duplicate reward.
 - ✅ **Doll separation:** with Skeleton and Hexadragon records in the same test battery, cold Skeleton campaigns restored their exact record, not Hexadragon's, in mGBA and SkyEmu.
 - ✅ **Skeleton text:** two nickname pages and the four tested Wind Lea boss/ending diary pages are now English in the lab.
+- ✅ **Griffin and Werewolf:** native Reborn, cold ownership in two desktop cores, and an mGBA reward cycle each. Werewolf's 100-coin threshold was tested without spending coins.
+- ✅ **Griffin/Werewolf nickname responses:** four more English pages.
+- ⬜ **Report graphics:** Griffin and Werewolf still show a Hexadragon in the short post-reward showcase.
+- ⬜ **Earlier Reborn records:** migrate only when the original species can be verified; the new species key deliberately refuses ambiguous untagged records.
 - ✅ **Protection cases:** confirmed Reset can retire Doll records without changing the campaign in tested fixtures; full storage, interrupted writes, and retired-only reclaim are covered by desktop lab tests.
 
 See [progress and the next step](PROGRESS.md) and [QA results](QA.md).
