@@ -811,3 +811,14 @@ fixture. Five cold guard negatives reject the Doll without any battery
 writes. SkyEmu saved and reset a native Reborn Doll and accepted a
 cross-core field checkpoint. Two additional failure diary pages now render
 in English. [Replay, screenshot, and limits](src/starter-doll-persistence/README.md).
+
+
+## Guarded Reborn save
+
+Reborn writes its starter checkpoint before changing the campaign.
+The full-store warning preserved the entire battery and restarted to the
+old campaign. Five separate cold boots from flash-operation snapshots
+reopened the old save. An exact full-key partial write resumed; a torn
+tag and conflicting valid Doll did not. New blank saves and the ordinary
+Wind Lea return matched the unguarded version byte-for-byte.
+[Replay and remaining work](src/reborn-save-guard/README.md).
