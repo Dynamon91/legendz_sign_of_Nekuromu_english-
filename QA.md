@@ -799,3 +799,15 @@ departure. The next two battery-only boots kept the 55 XP and Magnifier
 and did not duplicate the reward. Four newly traced diary entries are
 English and the retranslated replay produces the identical save.
 [Reproduction and remaining work](src/first-auto-quest-from-reborn/README.md).
+
+
+## Starter Doll persistence
+
+The new lab saves the original Hexadragon record on Reborn. A normal
+mGBA restart now passes the native first-quest ownership check, completes
+Wind Lea and keeps its 50 XP after another restart. Reset cancel changes
+nothing, and confirm invalidates only the starter record in the fresh
+fixture. Five cold guard negatives reject the Doll without any battery
+writes. SkyEmu saved and reset a native Reborn Doll and accepted a
+cross-core field checkpoint. Two additional failure diary pages now render
+in English. [Replay, screenshot, and limits](src/starter-doll-persistence/README.md).
