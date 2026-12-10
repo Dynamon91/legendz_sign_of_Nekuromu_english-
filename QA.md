@@ -777,3 +777,13 @@ its Doll. Copy-only upgrade restored the identical Doll data and original
 party XP in both desktop cores. Reset cancel changes nothing; confirm clears
 only Doll storage. The same-key delayed retry demonstrates why unknown old
 saves must not auto-migrate. [Replay and scope](src/legacy-doll-migration/README.md).
+
+
+## Reset and fresh Reborn
+
+An upgraded legacy test save can reset only its Doll, hatch a new Hexadragon
+in a fresh campaign, and retain the new nickname after cold Continue. The
+Reset card and native Reborn species labels are now English in the lab.
+The mGBA export was 64 KiB after New Game while SkyEmu exported 128 KiB.
+Fresh Auto-Quest journal persistence still needs testing.
+[Evidence](src/reset-reborn-english/README.md).
