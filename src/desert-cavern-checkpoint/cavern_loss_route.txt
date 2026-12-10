@@ -1,0 +1,27 @@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+run 135 7
+run 175 4,7
+run 170 7
+run 75 5
+run 190 7
+run 170 4,7
+tap 67
+run 190 4,7
+run 190 7
+run 145 5,7
+run 170 4
+run 190 4,6
+run 190 6
+tap 29
+run 7 8
+run 25
+shot loss.png
+run 100
+tap 5
+shot return.png

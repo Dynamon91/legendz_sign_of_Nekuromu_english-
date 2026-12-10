@@ -27,6 +27,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Desert Path Element Orb and defeat text | Opened the ledge chest, retained one Element Orb after cold Continue, and translated the defeat ticker. Matched saves from the chest route were byte-identical. The cavern exit and mine fight remain unverified. [Replays and screenshots](src/desert-cavern-checkpoint/README.md). |
 | Dwarf victory and Desert Path | Healed Ally, beat the Dwarf, and verified the desert gate and cold Continue in the final development build. Cleaned three banners; Stone Cure and Power Stone matched the inventory. [Replays and screenshots](src/desert-path-checkpoint/README.md). |
 | Nezad Village investigation | Reached the village, checked the Elder and the food theft, and triggered the fleeing Dwarf scene. Native Nezad Continue passed. Cleaned two battle headers, the village arrival, and the Elder's tag. [Tests and screenshot](src/nezad-investigation/README.md). |
 | Eastern volcano and cavern Continue | Mia opened the route, Triton let the party through, and desktop mGBA cold-continued inside the cavern without an adapter. Removed the duplicate Japanese arrival subtitle. [Replay and screenshots](src/volcanic-path-checkpoint/README.md). |
@@ -113,7 +114,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Cross Desert Path, reach the Dwarf’s Mine, and verify the next boss encounter without the adapter.
+Find and verify the exit from Desert Path from the Element Orb checkpoint, then reach the Dwarf’s Mine and verify its boss.
 
 ## Updating this tracker
 
