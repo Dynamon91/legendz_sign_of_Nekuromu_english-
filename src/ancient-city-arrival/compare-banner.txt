@@ -1,0 +1,22 @@
+load ../day2.state
+run 75 4
+shot gate.png
+run 55
+run 65
+shot arrival.png
+run 300
+shot field.png
+run 7 3
+run 180
+shot city-menu.png
+run 7 5
+run 50
+run 7 5
+run 50
+run 7 8
+run 190
+shot save-confirm.png
+run 7 8
+run 775
+shot saved.png
+savebattery result.sav
