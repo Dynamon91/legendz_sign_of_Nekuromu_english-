@@ -1,0 +1,92 @@
+375
+15:3
+260
+15:3
+185
+8:8
+412
+shot start.png
+7:3
+180
+shot menu.png
+7:5
+50
+7:8
+175
+7:5
+34
+7:5
+34
+7:5
+34
+shot dew.png
+tap 4
+shot dew-used.png
+7:0
+70
+7:0
+70
+7:0
+130
+175:5,7
+140
+state before-kalahari.state
+110:5
+125
+shot e2.png
+120:5,7
+125
+shot e3.png
+190:5
+190:5
+140:5
+105:6
+125:5,6
+90:5
+190:7
+190:7
+120
+tap 36
+64:7
+shot w10.png
+7:8
+170
+shot d0.png
+state before-dwarf.state
+tap 3
+shot d3.png
+tap 41
+shot win-end.png
+state after-dwarf.state
+tap 10
+shot s9.png
+tap 18
+85:7
+125
+shot p1.png
+60
+7:3
+180
+7:5
+50
+7:8
+175
+190
+7:3
+180
+7:5
+50
+7:8
+175
+shot item2.png
+7:0
+125
+7:5
+50
+7:8
+180
+shot save-confirm.png
+7:8
+775
+shot saved-native.png
+savebattery result.sav

@@ -1,0 +1,72 @@
+375
+15:3
+260
+15:3
+185
+8:8
+412
+7:3
+180
+7:5
+50
+7:8
+175
+7:5
+34
+7:5
+34
+7:5
+34
+tap 4
+7:0
+70
+7:0
+70
+7:0
+130
+175:5,7
+140
+110:5
+125
+120:5,7
+125
+190:5
+190:5
+70:6
+90:5
+30:7
+18:5,7
+7:8
+170
+shot short-ask.png
+state before-dwarf.state
+tap 3
+shot short-wasteland.png
+tap 44
+shot short-end.png
+tap 13
+shot short-story12.png
+tap 19
+shot short-story-end.png
+85:7
+125
+shot short-passage.png
+340
+7:3
+180
+shot short-menu.png
+7:5
+50
+7:8
+175
+shot short-items.png
+7:0
+125
+7:5
+50
+7:8
+180
+7:8
+775
+shot short-saved.png
+savebattery result.sav

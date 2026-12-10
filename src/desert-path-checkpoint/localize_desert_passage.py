@@ -1,0 +1,78 @@
+#!/usr/bin/env python3
+"""Clean two arrival labels, Wasteland, and two native Dwarf battle drops."""
+from argparse import ArgumentParser
+from hashlib import sha256
+from pathlib import Path
+from struct import pack, pack_into, unpack_from
+
+BASE='8e2c1dd948ae4b97f51aaa00437f9568af16ee8722f03f38b894953d4e1360b8'
+ROM=0x08000000
+ENTRY=0x108d04
+OLD=0x09e99501
+HOOK=0x1e995c0
+ROW=0x1e995e0
+TEXT=0x1e96600
+
+def build(source):
+    if sha256(source).hexdigest()!=BASE:
+        raise ValueError('Expected the verified Nezad investigation development ROM.')
+    out=bytearray(source)
+
+    def check(ok,what):
+        if not ok:
+            raise ValueError('Unexpected '+what)
+    def allocate(at,data):
+        check(source[at:at+len(data)]==b'\xff'*len(data),
+              f'nonempty reservation at {at:#x}')
+        out[at:at+len(data)]=data
+
+    check(unpack_from('<I',source,0xbe030)==(0x098d1800,),'arrival table')
+    for index, row, english in (
+            (15,(0x08280b70,0x082803f4,0x08280b84),'KALAHARI WEST'),
+            (82,(0x08281682,0x082808aa,0x08281692),'DESERT PATH')):
+        address=0x18d1800+12*index
+        check(unpack_from('<3I',source,address)==row, f'arrival row {index}')
+        code=tuple(0 if c==' ' else 0xa4+ord(c)-65 for c in english)+(0xffff,)
+        en=row[2]-ROM
+        check(source[en-2:en]==b'\xff\xff' and
+              unpack_from(f'<{len(code)}H',source,en)==code, f'arrival strings {index}')
+        pack_into('<I',out,address,row[2]-2)
+
+    check(unpack_from('<4I',source,0xfc9918)==(0x0833c9c6,0x0833ca80,0x0833cac8,0x0833caea),
+          'Wasteland asset row')
+    check(source[0x33ca80:0x33ca84]==b'\x20\x00\x24\x00' and
+          unpack_from('<16H',source,0x33caa8)==(47,48,51,52,53,54,49,50,55,56,57,58,59,60,61,5)
+          and source[0x33caec+5*32:0x33caec+6*32]==bytes(32),'Wasteland subtitle layout')
+    pack_into('<16H',out,0x33caa8,*([5]*16))
+
+    # Both names already appear in the field inventory. Only the battle
+    # Found ticker gets these names. Every other caller reaches the old chain.
+    glyph={c:i for i,c in enumerate(' !-DEFLSWacdefghiklnoprtuwTmsy',0x305)}
+    glyph['C']=0xa6
+    glyph['P']=0xb3
+    previous=OLD
+    for item,label,original,native,stock,hook,row,location in (
+            (15,'Stone Cure',0x151d12c,0x1da202,(0xe,7,6,0x15,5,0xc,0xffff),HOOK,ROW,TEXT),
+            (36,'Power Stone',0x151d2d0,0x1da9da,(0x11,6,0x27,0x19,2,0xc,0xffff),
+             0x1e99600,0x1e99620,0x1e96620)):
+        check(unpack_from('<I',source,original)==(ROM+native,) and
+              unpack_from('<7H',source,native)==stock, f'{label} stock record')
+        allocate(location,pack(f'<{len(label)+1}H',*(glyph[c] for c in label),0xffff))
+        allocate(row,pack('<I',ROM+location)+source[original+4:original+20])
+        # cmp r0,#item; bne old; check r8 against the native Found context;
+        # return the clone row or tail-call the previous hook. Native item
+        # attributes, count, battle roll, and all other callers are unchanged.
+        allocate(hook,pack('<10HIII',0x2800|item,0xd105,0x4641,0x4a03,0x4291,
+                           0xd101,0x4802,0x4770,0x4b02,0x4718,0x083371ba,ROM+row,previous))
+        previous=ROM+hook+1
+    check(unpack_from('<I',source,ENTRY)==(OLD,),'item lookup hook')
+    pack_into('<I',out,ENTRY,previous)
+    return bytes(out)
+
+if __name__=='__main__':
+    p=ArgumentParser(description=__doc__)
+    p.add_argument('source',type=Path);p.add_argument('output',type=Path)
+    a=p.parse_args()
+    patched=build(a.source.read_bytes())
+    with a.output.open('xb') as f:f.write(patched)
+    print(sha256(patched).hexdigest())
