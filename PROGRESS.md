@@ -27,6 +27,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Gray Cave Gorgon and Wind Pendant | A native level-16 battle without the adapter awarded a Fire Crystal and the Wind Pendant. Fixed the Stone Cure chest caption without changing the saved reward. [Replays and captures](src/gray-cave-wind-pendant/README.md). |
 | Wisp victory and Gray Cave | Ally beat Wisp without the adapter, kept the Fire Crystal after restart, and reached Gray Cave on a continuous native route. Cleaned the Gray Cave banner and cold-continued with both rewards. [Replays and captures](src/wisp-gray-cave-checkpoint/README.md). |
 | Ancient City arrival | Verified the continuous return from Wyvern’s arena through Kalahari East to Ancient City and cold Continue with Magic Stone. Corrected the arrival banner and reached the native Wisp encounter. The Wisp win and Nezad handoff remain open. [Replay and captures](src/ancient-city-arrival/README.md). |
 | Wyvern victory and native reward | Ally advanced to level 10 through two Surf Tor expeditions, won the native fight, and retained one Magic Stone after a cold Continue. Fixed that ticker and two Wind Lea diary entries; both matched save comparisons passed. [Replays and captures](src/wyvern-victory-checkpoint/README.md). |
@@ -122,7 +123,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Find the Wind Pendant in Gray Cave and test whether it puts out Muspel’s flames in Ancient City.
+Use the verified Wind Pendant to test Muspel’s flames in Ancient City, then save and cold-continue past the gate.
 
 ## Updating this tracker
 

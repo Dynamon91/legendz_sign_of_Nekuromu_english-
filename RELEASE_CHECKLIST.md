@@ -28,6 +28,8 @@ Finish the game first. Keep the current public preview unchanged while translati
 
 ## Verified work inside open milestones
 
+- ✅ **Gray Cave and Wind Pendant:** Gorgon defeated on native controls without the adapter; the Stone Cure chest caption is readable and the matched saves are unchanged by the text fix. Muspel’s flames still need live verification.
+
 - ✅ **Hexadragon and Skeleton:** desktop mGBA saved their own native Doll data and restored it on a cold boot. Both completed a Wind Lea cycle without a physical adapter.
 - ✅ **Skeleton reward:** 55 XP and a Magnifier in the tested run, retained across another restart without a duplicate reward.
 - ✅ **Doll separation:** with Skeleton and Hexadragon records in the same test battery, cold Skeleton campaigns restored their exact record, not Hexadragon's, in mGBA and SkyEmu.
