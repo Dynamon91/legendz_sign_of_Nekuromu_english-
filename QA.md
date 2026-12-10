@@ -893,3 +893,20 @@ and both kept their native rewards through restart. Mixed and
 wrong-only checkpoints were tested separately. The public BPS was
 not changed.
 [Replays and preview](src/wind-lea-parallel-qa/README.md).
+
+
+## Gargoyle, three Wind Lea report paths, and older save formats
+
+The existing Gargoyle gate was checked at 299/300 coins and with
+eligibility disabled in a disposable control. The native reward
+survived mGBA restart and both desktop cores restored the hatch.
+Harpy, Mermaid and Gargoyle's tested reports are English, and all
+seven tested profiles use their correct native arrival portraits.
+Further randomized branches/regions remain open.
+
+The unified copy tool retains the earlier five verified pairs and
+handles an older renamed Hexadragon, Harpy/Mermaid's ambiguous previous
+format with exact provenance, and two legacy settled returns on the
+current lab. It never writes an input file. Unknown data still requires
+proof. [Report QA](src/other-doll-reports/README.md) ·
+[Save verification](src/unified-old-doll-upgrade/README.md).

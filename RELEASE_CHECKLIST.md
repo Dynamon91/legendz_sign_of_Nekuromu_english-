@@ -34,8 +34,10 @@ not the percentage of Japanese text translated.
 - ✅ **Wind Lea diary:** four Griffin and Werewolf victory/return entries now render in English.
 - ✅ **Wind Lea entrance and dialogue:** correct entrance actors for Griffin and Werewolf; mismatched fallback portraits removed. Thirty additional diary records passed native control and line-fit checks.
 - ✅ **Harpy and Mermaid ownership:** shared-class collision fixed; tested coin thresholds, two desktop cold opens, and mGBA rewards.
-- ⬜ **Other Doll profiles and report branches:** still need individual native checks.
-- ✅ **Known earlier Reborn records:** five exact pairs passed copy-only migration; eleven unsafe or unsupported inputs were refused.
+- ✅ **Seven selectable virtual-Doll profiles:** Gargoyle joined the six prior checks, including the 300-coin boundary, eligibility control and cold reward retention.
+- ✅ **Wind Lea reports for Harpy, Mermaid and Gargoyle:** 44 diary records through 52 references, and the correct arrival portraits for all seven tested profiles.
+- ⬜ **Other regions, randomized report branches and creature forms:** still need individual native checks.
+- ✅ **Known earlier saves:** ten pairs supported by one copy-only upgrader across older first-slot and settled quest formats. Ambiguous, damaged and unsupported inputs refuse safely.
 - ⬜ **Other older saves:** migration still needs independently verifiable ownership evidence.
 - ✅ **Protection cases:** confirmed Reset can retire Doll records without changing the campaign in tested fixtures; full storage, interrupted writes, and retired-only reclaim are covered by desktop lab tests.
 
