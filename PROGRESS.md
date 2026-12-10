@@ -141,9 +141,15 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - ✅ Verified the native, adapter-free forest route into Galeria and a cold Continue at the entrance. The optional Golem story encounter and battle started separately; the shaved-ice kit is not yet recovered.
 - ✅ Removed two duplicate Japanese subtitles and matched Galeria’s field-menu spelling to the native banner. [Screenshots and replays](src/golem-galeria/README.md).
 
+## Undersea Path and Dragon's Den
+
+- ✅ Verified the adapter-free Undersea traversal, Cure crystal, northern Galeria exit, and cold Continue at Dragon's Den.
+- ✅ Removed two duplicate Japanese subtitles; verified that both native English banners and surrounding art were unchanged. [Screenshots and replays](src/undersea-dragons-den/README.md).
+- ⬜ Den boss and reward still need a native replay.
+
 ## Next milestone step
 
-Reach the Undersea Path from Galeria and verify the route into Fire Den.
+Clear Dragon's Den without the adapter and verify its story reward after a cold Continue.
 
 ## Updating this tracker
 

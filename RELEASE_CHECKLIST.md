@@ -61,7 +61,10 @@ Finish the game first. Keep the current public preview unchanged while translati
 - ✅ **Rooth Area and Lakeside House:** verified the adapter-free woodland crossing, cleaned both arrival banners, and cold-continued at the Lakeside House. [Evidence](src/rooth-lakeside/README.md).
 - ✅ **Delmaiden and Raji:** the adapter-free town arrival, Raji’s full initial request and cold Continue at the manor passed. The English nameplate and paired native save outputs were checked. [Evidence](src/delmaiden-raji/README.md).
 - ✅ **Golem Forest and Galeria:** verified the adapter-free through-route, separate optional Golem battle entry, two cleaned banners, and Galeria cold Continue. [Evidence](src/golem-galeria/README.md).
-- ⬜ **Golem Forest side quest:** recover Raji’s kit and verify the reward. The Undersea Path and Fire Den also remain open.
+- ⬜ **Golem Forest side quest:** recover Raji’s kit and verify the reward.
+
+- ✅ **Undersea Path and Dragon's Den:** native traversal, Cure crystal, Den cold Continue, and both banner cleanups verified. [Evidence](src/undersea-dragons-den/README.md).
+- ⬜ **Dragon's Den boss:** verify the fight, reward, and next story gate.
 
 See [progress and the next step](PROGRESS.md) and [QA results](QA.md).
 This lab does not replace the current public preview.

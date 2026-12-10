@@ -1,0 +1,38 @@
+battery undersea-native.sav
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot continue.png
+run 100 5
+run 550
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 90 6
+run 180 5
+run 180 6
+shot north-galeria.png
+run 180 6
+run 120 4
+run 80 6
+shot den.png
+run 220
+run 7 3
+run 180
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+run 7 8
+run 775
+shot den-saved.png
+savebattery den-result.sav
