@@ -27,6 +27,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Mystic Vial chest in Dwarf’s Mine | Localized the pickup, retained the Vial after cold Continue, and checked that native item use heals Ally and consumes the Vial. The mine boss remains unverified. [Replays and screenshots](src/mystic-vial-checkpoint/README.md). |
 | Kalahari East and Dwarf’s Mine | Crossed Desert Path and cold-continued inside the mine without the adapter. Learned Blow at the crystal and reopened that checkpoint. Cleaned both arrival banners. [Routes and screenshots](src/dwarf-mine-checkpoint/README.md). |
 | Desert Path Element Orb and defeat text | Opened the ledge chest, retained one Element Orb after cold Continue, and translated the defeat ticker. Matched saves from the chest route were byte-identical. The cavern exit was verified in the later mine checkpoint. [Replays and screenshots](src/desert-cavern-checkpoint/README.md). |
 | Dwarf victory and Desert Path | Healed Ally, beat the Dwarf, and verified the desert gate and cold Continue in the final development build. Cleaned three banners; Stone Cure and Power Stone matched the inventory. [Replays and screenshots](src/desert-path-checkpoint/README.md). |
@@ -115,7 +116,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Find and verify the Dwarf’s Mine boss route and story reward.
+Reach the lower doorway from the Mystic Vial checkpoint and verify the Dwarf’s Mine boss and story reward.
 
 ## Updating this tracker
 
