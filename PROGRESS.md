@@ -25,6 +25,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Seaside Path checkpoint and four coastal banners | Removed duplicate Japanese from Prairies, Cave, Seventh Shrine, and Seaside Path. Native Wisp encounter cleared; saved and cold-reopened at Seaside Path. [Tests and next step](src/coastal-banner-cleanup/README.md). |
 | Gold Pit, Middlesouth and wider identity checks | Five Gold Pit diary pages translated, attack tickers verified, fresh campaign saved/reopened in Middlesouth, and two wrong-Doll restores blocked. [Campaign/checkpoint tests](src/gold-pit-coast-checkpoint/README.md). |
 | Gargoyle, native report portraits and older saves | Verified the seventh selectable Doll; added 44 Wind Lea diary records. One copy-only tool covers ten verified pairs across two earlier formats. [Reports](src/other-doll-reports/README.md) · [Saves](src/unified-old-doll-upgrade/README.md). |
 | Parallel Wind Lea and roster fixes | Fixed entrance and wrong fallback portraits, localized 30 diary records, and separated Harpy/Mermaid saves. [Combined lab](src/wind-lea-parallel-qa/README.md). |
