@@ -30,7 +30,9 @@ not the percentage of Japanese text translated.
 - ✅ **Skeleton text:** two nickname pages and the four tested Wind Lea boss/ending diary pages are now English in the lab.
 - ✅ **Griffin and Werewolf:** native Reborn, cold ownership in two desktop cores, and an mGBA reward cycle each. Werewolf's 100-coin threshold was tested without spending coins.
 - ✅ **Griffin/Werewolf nickname responses:** four more English pages.
-- ⬜ **Report graphics:** Griffin and Werewolf still show a Hexadragon in the short post-reward showcase.
+- ✅ **Post-reward showcase:** Griffin and Werewolf now show their own sprites after Wind Lea in both desktop cores. Matched campaign and earned rewards were preserved.
+- ✅ **Wind Lea diary:** four Griffin and Werewolf victory/return entries now render in English.
+- ⬜ **Separate report entrance animation and other Doll profiles:** still need verification.
 - ⬜ **Earlier Reborn records:** migrate only when the original species can be verified; the new species key deliberately refuses ambiguous untagged records.
 - ✅ **Protection cases:** confirmed Reset can retire Doll records without changing the campaign in tested fixtures; full storage, interrupted writes, and retired-only reclaim are covered by desktop lab tests.
 

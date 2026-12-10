@@ -853,6 +853,17 @@ serial exposed a real collision in the earlier Reborn checkpoint. The
 new tagged species key correctly distinguishes both Dolls in mGBA and
 SkyEmu. Werewolf reaches Reborn at 100 coins without payment; a 99-coin
 control does not select it. Both mGBA reward loops retained 55 XP and
-Magnifier. Four naming replies are localized. The post-reward showcase
-still shows a Hexadragon for both and should be corrected separately.
+Magnifier. Four naming replies are localized. The post-reward showcase issue is fixed in the separate lab below.
 [Replays and compatibility limits](src/roster-doll-ownership/README.md).
+
+
+## Wind Lea post-reward actor and English diary
+
+The native return showcase now draws Griffin and Werewolf rather than
+defaulting to Hexadragon. Verified on two desktop cores. Four diary
+entries were localized. Native campaign bytes, current rewards, and
+Doll ownership stayed intact. The game randomly generated different
+next-trip settings during some matched syncs; the output is not
+byte-identical outside the campaign bank. mGBA cold reopen of each
+fixed result preserved the exact new Doll checkpoint and reward.
+[Native screenshots, replays and scope](src/wind-lea-return-actor/README.md).

@@ -25,6 +25,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Wind Lea showcase and diary | Griffin and Werewolf show their own animations in both desktop cores. Four diary entries are English; matched campaign and rewards were preserved. [QA](src/wind-lea-return-actor/README.md). |
 | Griffin/Werewolf checkpoint binding | Reproduced a real old-key collision and bound checkpoints to saved species. Both desktop cores selected the right Doll; Werewolf passes 100 coins without spending them. [QA](src/roster-doll-ownership/README.md). |
 | Skeleton ownership and localization | Exact Skeleton record selected over Hexadragon in two cores. A full desktop wind-quest cycle kept 55 XP and a Magnifier. Six pages localized. [Replay](src/skeleton-doll-cycle/README.md). |
 | Retired Reborn storage reuse | Reborn reclaims verified Reset tombstones only, then boots and departs normally. [Results](src/reborn-retired-reclaim/README.md). |
@@ -97,7 +98,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Fix the wrong post-quest showcase sprite and develop verified migration for the earlier untagged Doll records. Then check more profiles and diary branches.
+Develop a copy-only migration for earlier untagged Reborn Doll records. Verify the exact creature before upgrading a save and reject ambiguous matches. Then revisit the separate Auto-Quest entrance and more roster profiles.
 
 ## Updating this tracker
 
