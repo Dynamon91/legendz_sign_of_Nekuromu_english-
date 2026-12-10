@@ -28,6 +28,8 @@ Finish the game first. Keep the current public preview unchanged while translati
 
 ## Verified work inside open milestones
 
+- ✅ **Ancient City boss fights:** Greedo and Muspel defeated without the adapter; one Flame Card retained on cold Continue. The next Nezad temple handoff and eastbound gate remain open.
+
 - ✅ **Ancient City fire gate:** verified the native gate blocks entry without the Wind Pendant, opens with it, and stays open on a cold Continue. Muspel’s field nameplate is now English.
 
 - ✅ **Gray Cave and Wind Pendant:** Gorgon defeated on native controls without the adapter; the Stone Cure chest caption is readable and the matched saves are unchanged by the text fix. The fire gate was tested separately.

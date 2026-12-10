@@ -27,6 +27,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Ancient City boss victories | Native wins over Greedo and Muspel with a level-23 Ally and no adapter. The Flame Card survived cold Continue, and the story pointed to Nezad. Localized the reward ticker and six elemental cues. [Replays and captures](src/muspel-victory-checkpoint/README.md). |
 | Ancient City fire gate | The Wind Pendant put out the flames; cold Continue reopened the room beyond. Muspel’s field nameplate now reads in English. [Replays and captures](src/muspel-fire-gate/README.md). |
 | Gray Cave Gorgon and Wind Pendant | A native level-16 battle without the adapter awarded a Fire Crystal and the Wind Pendant. Fixed the Stone Cure chest caption without changing the saved reward. [Replays and captures](src/gray-cave-wind-pendant/README.md). |
 | Wisp victory and Gray Cave | Ally beat Wisp without the adapter, kept the Fire Crystal after restart, and reached Gray Cave on a continuous native route. Cleaned the Gray Cave banner and cold-continued with both rewards. [Replays and captures](src/wisp-gray-cave-checkpoint/README.md). |
@@ -124,7 +125,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Beat Muspel without the adapter, verify the reward and next story gate, then continue toward the Nezad handoff.
+Return to Nezad from the post-Muspel save, verify the temple handoff, and test the eastbound gate.
 
 ## Updating this tracker
 
