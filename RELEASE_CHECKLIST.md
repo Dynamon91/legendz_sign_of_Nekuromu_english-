@@ -66,5 +66,7 @@ Finish the game first. Keep the current public preview unchanged while translati
 - ✅ **Undersea Path and Dragon's Den:** native traversal, Cure crystal, Den cold Continue, and both banner cleanups verified. [Evidence](src/undersea-dragons-den/README.md).
 - ⬜ **Dragon's Den boss:** verify the fight, reward, and next story gate.
 
+- ✅ **Dragon’s Den chests:** English HP Essence and Fire Crystal captions, cold inventory checks, and matched save exports. [Evidence](src/dragons-den-chests/README.md).
+
 See [progress and the next step](PROGRESS.md) and [QA results](QA.md).
 This lab does not replace the current public preview.

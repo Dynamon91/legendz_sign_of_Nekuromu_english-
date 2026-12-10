@@ -1,0 +1,32 @@
+battery @BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot hp-reopen.png
+run 7 3
+run 160
+run 7 5
+run 60
+run 7 8
+run 210
+run 7 5
+run 24
+run 7 5
+run 24
+run 7 5
+run 24
+run 7 5
+run 24
+run 7 5
+run 24
+run 7 5
+run 24
+run 7 5
+run 24
+run 7 5
+run 24
+shot inventory.png

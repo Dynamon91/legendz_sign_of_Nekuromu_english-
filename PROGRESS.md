@@ -147,6 +147,10 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - ✅ Removed two duplicate Japanese subtitles; verified that both native English banners and surrounding art were unchanged. [Screenshots and replays](src/undersea-dragons-den/README.md).
 - ⬜ Den boss and reward still need a native replay.
 
+## Dragon’s Den lava passage
+
+- ✅ Verified adapter-free traversal into the lower lava passage. Localized the HP Essence and Fire Crystal chest captions and checked both rewards in inventory after a cold Continue. Parent and modified save exports matched for each replay. [Screenshots and controller replays](src/dragons-den-chests/README.md).
+
 ## Next milestone step
 
 Clear Dragon's Den without the adapter and verify its story reward after a cold Continue.
