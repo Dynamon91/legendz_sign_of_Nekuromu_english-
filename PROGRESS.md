@@ -124,9 +124,15 @@ This counts verified milestones, not the percentage of translation or gameplay c
 | Lindblum fix | Corrected arrival matches the Japanese original pixel for pixel in mGBA. |
 | Move Catalog | All 210 named move records translated. Combat record parameters unchanged. |
 
+## Rooth Area and Lakeside House
+
+- ✅ Crossed Celeqiurs Woods into Rooth Area and reached Lakeside House without the adapter in mGBA. Triton’s English dialogue and Lakeside House cold Continue passed; Ally was level 23 with 100 coins after restart.
+- ✅ Removed two duplicate Japanese arrival labels, keeping the native English banner art. [Screenshots and replay](src/rooth-lakeside/README.md).
+- ⬜ Dermaiden’s handoff and battle-banner spacing are still open.
+
 ## Next milestone step
 
-Cross Celeqiurs Woods toward Dermaiden, then verify the town handoff and the road to Golem Forest.
+Find the route from Rooth Area to Dermaiden and verify the village chief’s handoff.
 
 ## Updating this tracker
 

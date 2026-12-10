@@ -58,5 +58,8 @@ Finish the game first. Keep the current public preview unchanged while translati
 - ⬜ **Other older saves:** migration still needs independently verifiable ownership evidence.
 - ✅ **Protection cases:** confirmed Reset can retire Doll records without changing the campaign in tested fixtures; full storage, interrupted writes, and retired-only reclaim are covered by desktop lab tests.
 
+- ✅ **Rooth Area and Lakeside House:** verified the adapter-free woodland crossing, cleaned both arrival banners, and cold-continued at the Lakeside House. [Evidence](src/rooth-lakeside/README.md).
+- ⬜ **Dermaiden:** still need the native town arrival and chief’s handoff.
+
 See [progress and the next step](PROGRESS.md) and [QA results](QA.md).
 This lab does not replace the current public preview.
