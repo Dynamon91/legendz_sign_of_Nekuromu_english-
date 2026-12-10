@@ -1,0 +1,196 @@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot start.png
+run 190 5,7
+run 28 4,7
+shot exit-alignment.png
+run 28 7
+run 240
+shot across0.png
+run 190 5,7
+run 190 7
+run 190 4,7
+run 190 5
+run 190 5,7
+run 190 5
+run 165 5,6
+run 190 5
+run 190 5,7
+run 600
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 480
+run 75 6
+run 190 5
+run 24 6
+run 125 5
+run 190 4,7
+run 190 7
+run 190 5,7
+run 190 5
+run 190 5,7
+run 190 7
+run 430
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 480
+state east-before.state
+run 190 5,7
+shot q36.png
+run 190 7
+run 190 5
+run 190 5
+shot e1.png
+run 190 5,6
+run 190 6
+run 580
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 480
+run 420
+shot e5.png
+run 110 5,7
+run 125
+run 65
+run 71 5
+state mine-before.state
+run 125 7
+shot mine4.png
+run 95
+run 190 4
+run 190 4,7
+run 190 4
+shot m3.png
+run 190 6
+run 190 4,6
+run 190 6
+run 580
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 480
+run 250
+run 40 4,6
+run 190
+run 145 7
+run 140 4,7
+run 190 4
+run 190 4,7
+run 190 7
+run 185 6
+run 190 4,6
+run 145 4
+run 470
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 710
+run 68 4,6
+run 190 4
+run 190 4,7
+run 190 6
+run 190 4,6
+run 190 4
+shot m23.png
+run 190 4,7
+run 190 7
+run 190 4,7
+run 190 5,7
+run 190 7
+run 190 5
+run 190 7
+run 125
+run 190 5,7
+run 190 7
+run 840
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 710
+run 190 5,7
+run 97 4,7
+run 125
+run 150 7
+run 150 4,7
+run 43 5
+run 190 7
+run 190 4,7
+run 190 4
+run 125
+shot m44.png
+run 185 4,6
+run 110
+run 190 7
+run 190 4,7
+run 190 4
+run 30 5,7
+run 13 7
+run 7 8
+run 170
+run 210
+run 7 8
+run 125
+run 7 0
+run 125
+run 7 3
+run 180
+shot area-menu.png
+run 7 8
+run 125
+run 7 0
+run 125
+run 7 3
+run 180
+shot area-menu2.png
+run 7 5
+run 50
+run 7 8
+run 175
+run 7 5
+run 34
+run 7 5
+run 34
+run 7 5
+run 34
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot healed.png
+run 7 0
+run 70
+run 7 0
+run 70
+run 7 5
+run 50
+run 7 8
+run 180
+shot save-confirm.png
+run 7 8
+run 775
+shot saved.png
+savebattery result.sav
