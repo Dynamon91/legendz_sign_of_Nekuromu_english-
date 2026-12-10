@@ -27,6 +27,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Nezad temple handoff and eastbound gate | Returned from Muspel’s room and heard Leila’s Dragon Kings clue. Without that conversation, the forest entrance stayed closed; after it, Celeqiurs Woods opened and cold-continued. Fixed the duplicate subtitle and matched the short location name. [Replays and captures](src/nezad-temple-woods/README.md). |
 | Ancient City boss victories | Native wins over Greedo and Muspel with a level-23 Ally and no adapter. The Flame Card survived cold Continue, and the story pointed to Nezad. Localized the reward ticker and six elemental cues. [Replays and captures](src/muspel-victory-checkpoint/README.md). |
 | Ancient City fire gate | The Wind Pendant put out the flames; cold Continue reopened the room beyond. Muspel’s field nameplate now reads in English. [Replays and captures](src/muspel-fire-gate/README.md). |
 | Gray Cave Gorgon and Wind Pendant | A native level-16 battle without the adapter awarded a Fire Crystal and the Wind Pendant. Fixed the Stone Cure chest caption without changing the saved reward. [Replays and captures](src/gray-cave-wind-pendant/README.md). |
@@ -125,7 +126,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Return to Nezad from the post-Muspel save, verify the temple handoff, and test the eastbound gate.
+Cross Celeqiurs Woods toward Dermaiden, then verify the town handoff and the road to Golem Forest.
 
 ## Updating this tracker
 

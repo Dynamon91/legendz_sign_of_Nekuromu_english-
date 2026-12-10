@@ -28,7 +28,9 @@ Finish the game first. Keep the current public preview unchanged while translati
 
 ## Verified work inside open milestones
 
-- ✅ **Ancient City boss fights:** Greedo and Muspel defeated without the adapter; one Flame Card retained on cold Continue. The next Nezad temple handoff and eastbound gate remain open.
+- ✅ **Nezad and Celeqiurs Woods:** the temple conversation opens the native eastbound gate. The no-handoff replay remains blocked, and cold Continue reopens the woods after the handoff.
+
+- ✅ **Ancient City boss fights:** Greedo and Muspel defeated without the adapter; one Flame Card retained on cold Continue. The next Nezad temple handoff and eastbound gate are verified separately.
 
 - ✅ **Ancient City fire gate:** verified the native gate blocks entry without the Wind Pendant, opens with it, and stays open on a cold Continue. Muspel’s field nameplate is now English.
 

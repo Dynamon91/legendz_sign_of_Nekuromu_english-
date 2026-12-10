@@ -1,0 +1,110 @@
+battery @BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+run 90 5,7
+run 350
+run 185 5,7
+run 350
+run 550
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 220 5,7
+run 350
+run 98 5
+run 480
+run 225 5,7
+run 500
+run 260 5,6
+run 350
+run 550
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 290 6
+run 390
+run 270 4,6
+run 380
+run 250 4
+run 350
+run 550
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 290 5,6
+run 350
+run 65 6
+run 330
+run 170 4,6
+run 350
+run 120 4,6
+run 350
+run 550
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 130 4,6
+run 320
+run 110 4
+run 330
+run 240 6
+run 350
+run 110 4,6
+run 350
+run 250 4,6
+run 350
+run 550
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 250 4
+run 350
+run 153 4,7
+run 350
+run 110 4
+run 330
+shot arrived.png
+run 80 4,6
+run 200
+run 130 5,7
+run 350
+run 150 7
+run 350
+run 160 4
+run 350
+run 550
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 90 4
+run 350
+run 30 4
+run 65
+run 120 7
+run 350
+run 120 7
+run 360
+shot blocked.png
