@@ -822,3 +822,14 @@ reopened the old save. An exact full-key partial write resumed; a torn
 tag and conflicting valid Doll did not. New blank saves and the ordinary
 Wind Lea return matched the unguarded version byte-for-byte.
 [Replay and remaining work](src/reborn-save-guard/README.md).
+
+
+## Retired Reborn storage reuse
+
+Seven mGBA fixtures verify preferred append, one-sector reclaim,
+preservation of active starter and return records, and safe refusal.
+A SkyEmu interruption just after the reclaim operation still reopened
+the previous 2,921-XP campaign, and repeating Reborn used the already-freed
+slot. Retrying under a distinct nickname retained the older staged record
+and loaded the new one. Unknown, corrupt or live data is never
+eligible for erase. [Tests and limits](src/reborn-retired-reclaim/README.md).

@@ -23,6 +23,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Retired Reborn storage reuse | Reborn reclaims verified Reset tombstones only, then boots and departs normally. [Results](src/reborn-retired-reclaim/README.md). |
 | Guarded Reborn save | Full storage preserves the whole save; five SkyEmu cut points still load the previous campaign. Exact partial body can resume. [Results](src/reborn-save-guard/README.md). |
 | Starter Doll persistence | Native Reborn now survives the first cold launch and Wind Lea reward in mGBA. SkyEmu Reborn, Reset and cross-core departure checked. [Results](src/starter-doll-persistence/README.md). |
 | First Auto-Quest after Reborn | Found a missing starter Doll record on cold boot. Controlled native Wind Lea run kept 55 XP and Magnifier; four diary pages translated. [Results](src/first-auto-quest-from-reborn/README.md). |
@@ -92,7 +93,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Make safe room when the starter journal is full and handle a retried hatch with a changed result without reusing stale Doll data. Then verify more starters in both desktop cores.
+Validate more starter species without weakening the ownership check. An automatic retry under the same nickname still needs a safe way to distinguish the new Doll from a live record.
 
 ## Updating this tracker
 
