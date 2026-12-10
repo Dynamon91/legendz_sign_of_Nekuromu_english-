@@ -25,6 +25,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Mia, Rockwall Cave and the Spirit Dew chest | Verified the temple assignment and cave entrance, corrected two arrival banners and Mia’s nameplate, and fixed the chest reward without changing the saved reward or battle display. [Replay, screenshot, and next milestone](src/marinova-temple-rockwall/README.md). |
 | Leila and the Marinova ferry | Played from Seaside Path to Marinova Harbor. Verified Yes/No, cold-reopened the harbor save, and cleaned two arrival banners. [Replay, screenshot, and next milestone](src/marinova-ferry-checkpoint/README.md). |
 | Seaside Path checkpoint and four coastal banners | Removed duplicate Japanese from Prairies, Cave, Seventh Shrine, and Seaside Path. Native Wisp encounter cleared; saved and cold-reopened at Seaside Path. Localized [Silver Stone and Antidote reward labels](src/coastal-banner-cleanup/BATTLE_DROPS.md); Antidote’s natural drop is not yet replayed. [Tests and next step](src/coastal-banner-cleanup/README.md). |
 | Gold Pit, Middlesouth and wider identity checks | Five Gold Pit diary pages translated, attack tickers verified, fresh campaign saved/reopened in Middlesouth, and two wrong-Doll restores blocked. [Campaign/checkpoint tests](src/gold-pit-coast-checkpoint/README.md). |
