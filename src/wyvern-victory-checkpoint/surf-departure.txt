@@ -1,0 +1,70 @@
+battery @BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot cold-arena.png
+run 7 3
+run 180
+run 7 5
+run 35
+run 7 5
+run 35
+run 7 5
+run 35
+run 7 5
+run 35
+run 7 8
+run 260
+run 7 8
+run 260
+run 7 8
+run 260
+run 7 8
+run 260
+run 7 8
+run 260
+run 500
+shot next.png
+run 7 8
+run 190
+shot sites.png
+run 14 4,7
+run 190
+shot surf-card.png
+run 7 8
+run 230
+shot surf-1.png
+run 7 8
+run 230
+shot surf-2.png
+run 7 8
+run 230
+shot surf-3.png
+run 7 8
+run 230
+shot surf-4.png
+run 7 8
+run 230
+shot surf-5.png
+run 7 8
+run 230
+shot surf-6.png
+run 7 8
+run 190
+shot surf-tip-menu.png
+run 7 5
+run 50
+run 7 7
+run 50
+shot surf-xp-tip.png
+run 7 8
+run 190
+run 7 8
+run 1000
+run 1400
+shot surf-departed.png
+savebattery departure.sav

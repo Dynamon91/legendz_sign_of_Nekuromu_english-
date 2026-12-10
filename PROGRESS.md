@@ -27,6 +27,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Wyvern victory and native reward | Ally advanced to level 10 through two Surf Tor expeditions, won the native fight, and retained one Magic Stone after a cold Continue. Fixed that ticker and two Wind Lea diary entries; both matched save comparisons passed. [Replays and captures](src/wyvern-victory-checkpoint/README.md). |
 | Wyvern shift message and Wind Lea training | Localized the seven Shift Element messages and live-verified `Wind shift!` in Wyvern’s fight. The adapter-free Wind Lea round trip awarded 55 XP and a Magnifier; Ally reopened in the arena at level 7. [Replays and captures](src/wyvern-wind-shift-training/README.md). |
 | Lower mine and Wyvern | Verified the lower doorway, deeper cavern, three summit ropes and Wyvern’s arena. Cold Continue reopened the arena without the adapter; dialogue, battle entry and defeat/return worked. Victory and reward remain open. [Route and captures](src/dwarf-mine-wyvern-checkpoint/README.md). |
 | Aroma Dew and Ward Stone chests | Localized both pickup captions in Dwarf’s Mine. Both rewards survived cold Continue without an adapter; baseline and localized battery files matched byte-for-byte. [Matched replays and screenshots](src/dwarf-mine-chest-localization/README.md). |
@@ -119,7 +120,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Build up Ally from the level-7 arena checkpoint, win the Wyvern fight, and verify the reward and next story gate.
+Follow the Dwarf back toward Nezad, verify the food handoff, and check the next story gate.
 
 ## Updating this tracker
 

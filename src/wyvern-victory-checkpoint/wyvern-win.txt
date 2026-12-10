@@ -1,0 +1,273 @@
+battery @BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot cold-arena.png
+run 150 4,6
+run 420
+run 33 7
+run 35
+run 7 8
+run 210
+shot boss-intro.png
+run 7 8
+run 220
+shot boss-01.png
+run 7 8
+run 220
+shot boss-02.png
+run 7 8
+run 220
+shot boss-03.png
+run 7 8
+run 220
+shot boss-04.png
+run 7 8
+run 220
+shot boss-05.png
+run 7 8
+run 220
+shot boss-06.png
+run 7 8
+run 220
+shot boss-07.png
+run 7 8
+run 220
+shot boss-08.png
+run 7 8
+run 220
+shot boss-09.png
+run 7 8
+run 220
+shot boss-10.png
+run 7 5
+run 70
+run 7 8
+run 160
+run 7 7
+run 70
+run 7 5
+run 70
+shot choose-power.png
+run 7 8
+run 190
+shot use-power.png
+run 7 8
+run 220
+run 600
+shot next-power.png
+run 7 8
+run 215
+shot p-00.png
+run 7 8
+run 215
+shot p-01.png
+run 7 8
+run 215
+shot p-02.png
+run 7 8
+run 215
+shot p-03.png
+run 7 8
+run 215
+shot p-04.png
+run 7 8
+run 215
+shot p-05.png
+run 7 8
+run 215
+shot p-06.png
+run 7 8
+run 215
+shot p-07.png
+run 7 8
+run 215
+shot p-08.png
+run 7 8
+run 215
+shot p-09.png
+run 7 8
+run 215
+shot p-10.png
+run 7 8
+run 215
+shot p-11.png
+run 7 8
+run 215
+shot p-12.png
+run 7 8
+run 215
+shot p-13.png
+run 7 8
+run 215
+shot p-14.png
+run 7 8
+run 215
+shot p-15.png
+run 7 8
+run 215
+shot p-16.png
+run 7 8
+run 215
+shot p-17.png
+run 7 8
+run 215
+shot p-18.png
+run 7 8
+run 215
+shot p-19.png
+run 7 8
+run 215
+shot p-20.png
+run 7 8
+run 215
+shot p-21.png
+run 7 8
+run 215
+shot p-22.png
+run 7 8
+run 215
+shot p-23.png
+run 7 8
+run 215
+shot p-24.png
+run 7 8
+run 215
+shot p-25.png
+run 7 8
+run 215
+shot p-26.png
+run 7 8
+run 215
+shot p-27.png
+run 7 8
+run 215
+shot p-28.png
+run 7 8
+run 215
+shot p-29.png
+run 7 8
+run 215
+shot p-30.png
+run 7 8
+run 215
+shot p-31.png
+run 7 8
+run 215
+shot p-32.png
+run 7 8
+run 215
+shot p-33.png
+run 7 8
+run 215
+shot p-34.png
+run 7 8
+run 215
+shot p-35.png
+run 7 8
+run 215
+shot p-36.png
+run 7 8
+run 215
+shot p-37.png
+run 7 8
+run 215
+shot p-38.png
+run 7 8
+run 215
+shot p-39.png
+run 7 8
+run 215
+shot p-40.png
+run 7 8
+run 215
+shot p-41.png
+run 7 8
+run 215
+shot p-42.png
+run 7 8
+run 220
+shot p-43.png
+run 7 8
+run 220
+shot p-44.png
+run 7 8
+run 220
+shot p-45.png
+run 7 8
+run 220
+shot p-46.png
+run 7 8
+run 220
+shot p-47.png
+run 7 8
+run 220
+shot p-48.png
+run 7 8
+run 220
+shot p-49.png
+run 7 8
+run 220
+shot p-50.png
+run 7 8
+run 220
+shot p-51.png
+run 7 8
+run 220
+shot p-52.png
+run 7 8
+run 220
+shot p-53.png
+run 7 8
+run 220
+shot p-54.png
+run 7 8
+run 220
+shot p-55.png
+run 7 8
+run 220
+shot p-56.png
+run 7 8
+run 220
+shot p-57.png
+run 7 8
+run 220
+shot p-58.png
+run 7 8
+run 220
+shot p-59.png
+run 7 8
+run 220
+shot p-60.png
+run 7 8
+run 220
+shot p-61.png
+run 7 8
+run 220
+shot p-62.png
+run 7 8
+run 220
+shot p-63.png
+run 7 3
+run 180
+shot field-menu.png
+run 7 5
+run 65
+run 7 8
+run 170
+shot inventory.png
+run 7 0
+run 100
+run 7 5
+run 50
+run 7 8
+run 190
+shot save-confirm.png
+run 7 8
+run 775
+shot saved.png
+savebattery result.sav

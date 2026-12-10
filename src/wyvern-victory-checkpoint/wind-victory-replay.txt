@@ -1,0 +1,142 @@
+battery @BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot q-return0.png
+run 7 8
+run 220
+shot q-return1.png
+run 7 8
+run 220
+shot q-return2.png
+run 7 8
+run 220
+shot q-return3.png
+run 7 8
+run 220
+shot q-return4.png
+run 7 8
+run 220
+shot q-return5.png
+run 7 8
+run 220
+shot q-return6.png
+run 7 8
+run 220
+shot q-return7.png
+run 7 8
+run 220
+shot q-return8.png
+run 7 8
+run 220
+shot q-return9.png
+run 7 8
+run 220
+shot q-return10.png
+run 7 8
+run 220
+shot q-return11.png
+run 7 8
+run 220
+shot q-return12.png
+run 7 8
+run 220
+shot q-return13.png
+run 7 8
+run 220
+shot q-return14.png
+run 7 8
+run 220
+shot q-return15.png
+run 7 8
+run 220
+shot q-return16.png
+run 7 8
+run 220
+shot q-return17.png
+run 7 8
+run 220
+shot q-return18.png
+run 7 8
+run 220
+shot q-return19.png
+run 7 8
+run 220
+shot q-return20.png
+run 7 8
+run 220
+shot q-return21.png
+run 7 8
+run 220
+shot q-return22.png
+run 7 8
+run 220
+shot q-return23.png
+run 7 8
+run 220
+shot q-return24.png
+run 7 8
+run 220
+shot q-return25.png
+run 7 8
+run 220
+shot q-return26.png
+run 7 8
+run 220
+shot q-return27.png
+run 7 8
+run 220
+shot q-return28.png
+run 7 8
+run 220
+shot q-return29.png
+run 7 8
+run 220
+shot q-return30.png
+run 7 8
+run 220
+shot q-return31.png
+run 7 8
+run 220
+shot q-return32.png
+run 7 8
+run 220
+shot q-return33.png
+run 7 8
+run 220
+shot q-return34.png
+run 7 8
+run 220
+shot q-return35.png
+run 7 8
+run 220
+shot q-return36.png
+run 7 8
+run 220
+shot q-return37.png
+run 7 8
+run 220
+shot q-return38.png
+run 7 8
+run 220
+shot q-return39.png
+run 7 8
+run 220
+shot q-return40.png
+run 7 8
+run 220
+shot q-return41.png
+run 7 8
+run 220
+shot q-return42.png
+run 7 8
+run 220
+shot q-return43.png
+run 7 8
+run 220
+shot q-return44.png
+savebattery claimed.sav
