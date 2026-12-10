@@ -1,0 +1,34 @@
+# Legendz release checklist
+
+**[████░░░░░░] 4/10 milestones verified**
+
+✅ means the whole listed milestone has passed. ⬜ means the milestone
+is still open, even when individual parts work in the lab. This bar is
+not the percentage of Japanese text translated.
+
+## Verified milestones
+
+- ✅ **ROM mapping and patch workflow.** Build from the clean Japanese BLVJ revision 0 cartridge dump and verify the patch.
+- ✅ **First summon and battle without a physical Soul Doll.** The opening Hexadragon summon and Giant Crab fight work in desktop mGBA.
+- ✅ **English title screen and artwork.** Title and prompt render in the live game.
+- ✅ **English naming and playable opening.** Mixed case, digits and punctuation work within the native name limit.
+
+## Still to do
+
+- ⬜ **Main campaign translation and review.** Play every chapter through the ending, checking dialogue, gates, names and line fit in the game. Ending dialogue is already translated; that is not a full-route verification.
+- ⬜ **Gameplay text and menus.** Check remaining menu, item, skill, card, effect, battle and system text for untranslated Japanese, clipped lines and text that's too small to read.
+- ⬜ **Optional text, graphics and credits.** Finish side dialogue, alternate Auto-Quest diary branches, remaining graphic labels and staff-name romanization.
+- ⬜ **Full virtual Doll roster and unlocks.** Verify every intended species and form, native story requirements, coin thresholds without coin deductions, and that each Doll keeps its own data.
+- ⬜ **Save, reset and compatibility.** Complete independent campaign/slot tests, same-nickname interrupted retries and supported legacy migration; test cold saves and Reset on mobile and check real hardware separately.
+- ⬜ **Release candidate.** Complete a full, adapter-free New Game-to-credits playthrough, then rebuild and retest a clean-ROM BPS package. Do not bundle the ROM or private saves.
+
+## Verified work inside open milestones
+
+- ✅ **Hexadragon and Skeleton:** desktop mGBA saved their own native Doll data and restored it on a cold boot. Both completed a Wind Lea cycle without a physical adapter.
+- ✅ **Skeleton reward:** 55 XP and a Magnifier in the tested run, retained across another restart without a duplicate reward.
+- ✅ **Doll separation:** with Skeleton and Hexadragon records in the same test battery, cold Skeleton campaigns restored their exact record, not Hexadragon's, in mGBA and SkyEmu.
+- ✅ **Skeleton text:** two nickname pages and the four tested Wind Lea boss/ending diary pages are now English in the lab.
+- ✅ **Protection cases:** confirmed Reset can retire Doll records without changing the campaign in tested fixtures; full storage, interrupted writes, and retired-only reclaim are covered by desktop lab tests.
+
+See [progress and the next step](PROGRESS.md) and [QA results](QA.md).
+This lab does not replace the current public preview.

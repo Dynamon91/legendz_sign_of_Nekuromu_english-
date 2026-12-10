@@ -4,6 +4,8 @@
 
 This counts verified milestones, not the percentage of translation or gameplay completed.
 
+[Release checklist: verified and still to do](RELEASE_CHECKLIST.md).
+
 - [x] ROM mapping and working patch workflow.
 - [x] First summon and first battle without the physical Soul Doll Adapter in mGBA.
 - [x] English title screen and artwork.
@@ -23,6 +25,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Skeleton ownership and localization | Exact Skeleton record selected over Hexadragon in two cores. A full desktop wind-quest cycle kept 55 XP and a Magnifier. Six pages localized. [Replay](src/skeleton-doll-cycle/README.md). |
 | Retired Reborn storage reuse | Reborn reclaims verified Reset tombstones only, then boots and departs normally. [Results](src/reborn-retired-reclaim/README.md). |
 | Guarded Reborn save | Full storage preserves the whole save; five SkyEmu cut points still load the previous campaign. Exact partial body can resume. [Results](src/reborn-save-guard/README.md). |
 | Starter Doll persistence | Native Reborn now survives the first cold launch and Wind Lea reward in mGBA. SkyEmu Reborn, Reset and cross-core departure checked. [Results](src/starter-doll-persistence/README.md). |
@@ -93,7 +96,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Validate more starter species without weakening the ownership check. An automatic retry under the same nickname still needs a safe way to distinguish the new Doll from a live record.
+Run Griffin and a coin-gated Doll through the same restart and ownership checks. Also continue the uncovered diary branches. Same-nickname retry remains open.
 
 ## Updating this tracker
 

@@ -833,3 +833,14 @@ the previous 2,921-XP campaign, and repeating Reborn used the already-freed
 slot. Retrying under a distinct nickname retained the older staged record
 and loaded the new one. Unknown, corrupt or live data is never
 eligible for erase. [Tests and limits](src/reborn-retired-reclaim/README.md).
+
+
+## Skeleton: cold ownership and Wind Lea
+
+The pinned native Skeleton Reborn replay writes its own first-slot
+record. Both desktop cores picked it from a battery containing a valid
+Hexadragon record. mGBA completed Wind Lea and preserved the 55 XP,
+Magnifier and updated Doll across another restart. Two nickname pages
+and four tested diary records now render in English. Earlier Japanese
+diary variants remain open. No campaign or reward mechanics were changed.
+[Evidence](src/skeleton-doll-cycle/README.md).
