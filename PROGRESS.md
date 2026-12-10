@@ -27,6 +27,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Aroma Dew and Ward Stone chests | Localized both pickup captions in Dwarf’s Mine. Both rewards survived cold Continue without an adapter; baseline and localized battery files matched byte-for-byte. [Matched replays and screenshots](src/dwarf-mine-chest-localization/README.md). |
 | Mystic Vial chest in Dwarf’s Mine | Localized the pickup, retained the Vial after cold Continue, and checked that native item use heals Ally and consumes the Vial. The mine boss remains unverified. [Replays and screenshots](src/mystic-vial-checkpoint/README.md). |
 | Kalahari East and Dwarf’s Mine | Crossed Desert Path and cold-continued inside the mine without the adapter. Learned Blow at the crystal and reopened that checkpoint. Cleaned both arrival banners. [Routes and screenshots](src/dwarf-mine-checkpoint/README.md). |
 | Desert Path Element Orb and defeat text | Opened the ledge chest, retained one Element Orb after cold Continue, and translated the defeat ticker. Matched saves from the chest route were byte-identical. The cavern exit was verified in the later mine checkpoint. [Replays and screenshots](src/desert-cavern-checkpoint/README.md). |
@@ -116,7 +117,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Reach the lower doorway from the Mystic Vial checkpoint and verify the Dwarf’s Mine boss and story reward.
+Find the route to the doorway below the Aroma Dew ledge, then verify the Dwarf’s Mine boss and native story reward.
 
 ## Updating this tracker
 

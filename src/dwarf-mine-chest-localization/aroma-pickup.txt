@@ -1,0 +1,46 @@
+battery @BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot vial.png
+state vial.state
+run 35 4
+run 35 4
+run 35 4
+run 35 4,6
+run 35 5,6
+run 29 6
+run 14 5,6
+shot aroma-before.png
+run 7 8
+run 220
+shot aroma-caption.png
+run 7 8
+run 180
+run 7 3
+run 190
+shot menu-after.png
+run 7 5
+run 50
+run 7 8
+run 175
+shot item-list.png
+run 7 0
+run 90
+shot after-b.png
+run 7 3
+run 180
+shot reopened-menu.png
+run 7 5
+run 50
+run 7 8
+run 190
+shot save-confirm.png
+run 7 8
+run 775
+shot saved.png
+savebattery result.sav
