@@ -65,7 +65,8 @@ Finish the game first. Keep the current public preview unchanged while translati
 
 - ✅ **Undersea Path and Dragon's Den:** native traversal, Cure crystal, Den cold Continue, and both banner cleanups verified. [Evidence](src/undersea-dragons-den/README.md).
 - ✅ **Dragon's Den boss:** Phoenix victory, award scene, Dino’s ferry handoff, and cold clearance verified. [Evidence](src/volcano-counter/README.md).
-- ⬜ **Next campaign route:** take the Delmaiden ferry to Marinova.
+- ✅ **Delmaiden ferry:** No and Yes verified, with cold Continue in Marinova. [Evidence](src/delmaiden-ferry/README.md).
+- ⬜ **Next campaign route:** verify Leila’s temple handoff and the Island Cave gate.
 
 - ✅ **Dragon’s Den chests:** English HP Essence and Fire Crystal captions, cold inventory checks, and matched save exports. [Evidence](src/dragons-den-chests/README.md).
 

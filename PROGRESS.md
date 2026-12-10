@@ -157,9 +157,13 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - ✅ Replaced the Japanese retaliation ticker with the existing English Counter caption. [Screenshots and controller replays](src/volcano-counter/README.md).
 - ⬜ The ferry crossing and the additional Dragon King door Reborn branch remain open.
 
+## Delmaiden ferry to Marinova
+
+- ✅ Verified the full adapter-free walk back from Volcano’s chamber, both ferry choices, Dino’s temple handoff, and cold Continue in the Marinova market. [Screenshots and controller replays](src/delmaiden-ferry/README.md).
+
 ## Next milestone step
 
-Return to Delmaiden and verify the ferry to Marinova after the Fire Command trial.
+Meet Leila at the Marinova temple and verify the Island Cave gate.
 
 ## Updating this tracker
 
