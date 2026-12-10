@@ -1,0 +1,83 @@
+battery @BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot cold-arena.png
+run 7 3
+run 180
+run 7 5
+run 35
+run 7 5
+run 35
+run 7 5
+run 35
+run 7 5
+run 35
+run 7 8
+run 260
+run 7 8
+run 260
+run 7 8
+run 260
+run 7 8
+run 260
+run 7 8
+run 260
+run 500
+shot next.png
+run 7 8
+run 190
+shot sites.png
+run 7 8
+run 230
+shot step1.png
+run 7 8
+run 230
+shot step2.png
+run 7 8
+run 230
+shot step3.png
+run 7 8
+run 230
+shot step4.png
+run 7 8
+run 230
+shot step5.png
+run 7 8
+run 230
+shot step6.png
+run 7 7
+run 70
+shot pack-no.png
+run 7 8
+run 410
+shot depart1.png
+run 7 8
+run 350
+shot depart2.png
+run 7 8
+run 700
+shot depart3.png
+run 7 0
+run 190
+shot pack-back.png
+run 7 8
+run 190
+shot tips.png
+run 7 8
+run 190
+shot tip-chosen.png
+run 7 8
+run 300
+shot leave-yes.png
+run 7 8
+run 480
+shot leave-result.png
+run 1300
+shot departed.png
+savebattery departure.sav
+
