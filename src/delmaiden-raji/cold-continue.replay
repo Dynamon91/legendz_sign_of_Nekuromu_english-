@@ -1,0 +1,12 @@
+battery <delmaiden-checkpoint.sav>
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot reopen.png
+run 7 3
+run 350
+shot status.png

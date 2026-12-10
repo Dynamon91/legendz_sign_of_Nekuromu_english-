@@ -59,7 +59,8 @@ Finish the game first. Keep the current public preview unchanged while translati
 - ✅ **Protection cases:** confirmed Reset can retire Doll records without changing the campaign in tested fixtures; full storage, interrupted writes, and retired-only reclaim are covered by desktop lab tests.
 
 - ✅ **Rooth Area and Lakeside House:** verified the adapter-free woodland crossing, cleaned both arrival banners, and cold-continued at the Lakeside House. [Evidence](src/rooth-lakeside/README.md).
-- ⬜ **Dermaiden:** still need the native town arrival and chief’s handoff.
+- ✅ **Delmaiden and Raji:** the adapter-free town arrival, Raji’s full initial request and cold Continue at the manor passed. The English nameplate and paired native save outputs were checked. [Evidence](src/delmaiden-raji/README.md).
+- ⬜ **Golem Forest:** verify entry, the guard encounter, and native quest rewards.
 
 See [progress and the next step](PROGRESS.md) and [QA results](QA.md).
 This lab does not replace the current public preview.

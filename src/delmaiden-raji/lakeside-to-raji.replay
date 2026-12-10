@@ -1,0 +1,164 @@
+battery <lakeside-checkpoint.sav>
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+run 150 6
+run 120 5
+run 160
+run 220
+run 23 5
+run 23 5
+run 23 5
+run 23 5
+run 23 5
+run 23 5
+run 23 5
+run 23 5,7
+run 23 7
+run 23 7
+run 23 7
+run 23 5
+run 23 5
+run 23 5
+run 23 5
+run 23 5
+run 23 5
+run 23 5
+run 23 5
+run 23 5,7
+run 23 7
+run 23 4,7
+run 23 7
+run 23 7
+run 8 7
+run 8 6
+run 200 7
+run 550
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 220 4
+run 200 4
+run 550
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 210 6
+run 220 4
+run 190 6
+run 220 4
+run 180 4,7
+shot overworld.png
+run 120 6
+run 550
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 105 6
+shot arrival.png
+run 180 4
+run 152 4,7
+run 155 6
+shot delmaiden.png
+run 290
+run 7 3
+run 150
+shot field-name.png
+run 7 0
+run 80
+run 180 6
+run 200 4
+run 220
+shot bazaar.png
+run 170 6
+run 130 4
+run 180 4,7
+run 140 4
+run 80 7
+run 165 4
+run 80 7
+run 330
+run 95 7
+run 100 4
+run 7 8
+run 210
+run 16 5
+run 7 8
+run 210
+shot raji.png
+run 7 8
+run 210
+run 130 7
+run 36 5
+run 57 7
+run 100 4
+run 330
+run 95 7
+run 100 4
+run 30 5
+run 7 8
+run 210
+shot chief-01.png
+run 7 8
+run 165
+shot chief-02.png
+run 7 8
+run 165
+shot chief-03.png
+run 7 8
+run 165
+shot chief-04.png
+run 7 8
+run 165
+shot chief-05.png
+run 7 8
+run 165
+shot chief-06.png
+run 7 8
+run 165
+shot chief-07.png
+run 7 8
+run 165
+shot chief-08.png
+run 7 8
+run 165
+shot chief-09.png
+run 7 8
+run 165
+shot chief-10.png
+run 7 8
+run 165
+shot chief-11.png
+run 7 8
+run 165
+shot chief-12.png
+run 7 8
+run 165
+shot chief-13.png
+run 120
+run 7 3
+run 180
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+shot save-confirm.png
+run 7 8
+run 775
+shot saved.png
+savebattery native.sav

@@ -128,11 +128,17 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 - ✅ Crossed Celeqiurs Woods into Rooth Area and reached Lakeside House without the adapter in mGBA. Triton’s English dialogue and Lakeside House cold Continue passed; Ally was level 23 with 100 coins after restart.
 - ✅ Removed two duplicate Japanese arrival labels, keeping the native English banner art. [Screenshots and replay](src/rooth-lakeside/README.md).
-- ⬜ Dermaiden’s handoff and battle-banner spacing are still open.
+- ⬜ Battle-banner spacing is still open; see the Delmaiden checkpoint below for the handoff.
+
+## Delmaiden Town
+
+- ✅ Verified the native route through Rooth Area into Delmaiden, Raji’s quest request, and a cold Continue in the manor. The paired mGBA battery exports were identical.
+- ✅ Cleaned the arrival banner and matched the field label to Delmaiden; translated Raji’s nameplate. [Screenshots and replay](src/delmaiden-raji/README.md).
+- ⬜ Golem Forest’s entrance, guard encounter, and quest reward remain open.
 
 ## Next milestone step
 
-Find the route from Rooth Area to Dermaiden and verify the village chief’s handoff.
+Verify the Golem Forest entrance and its guard encounter, then continue toward Undersea Way.
 
 ## Updating this tracker
 
