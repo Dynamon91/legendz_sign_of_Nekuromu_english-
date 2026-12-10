@@ -27,6 +27,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Agadia rescued, Chimera and the Fire Crystal | Cleared three Hellhounds and Chimera, verified 38 XP and the Fire Crystal, and cold-reopened at the Chief’s house. Corrected stat captions, the water header, and the Chief and loot labels. [Replays and screenshots](src/agadia-rescue-checkpoint/README.md). |
 | Mia’s hand-in, the Agadia road and battle Help | Verified the closed and open road, reached and cold-reopened at Agadia, and localized battle item Help, healing captions, and Doll Polish. [Replays, screenshot, and next milestone](src/marinova-agadia-road/README.md). |
 | Centaur, the Proof of the Saga and battle text | Defeated Centaur, verified the Centaur Arrow, and cold-reopened at the Lighthouse. Localized 59 battle item names, 16 battle messages, and Odo’s name. [Replay, screenshot, and next milestone](src/rockwall-centaur-victory/README.md). |
 | Mia, Rockwall Cave and the Spirit Dew chest | Verified the temple assignment and cave entrance, corrected two arrival banners and Mia’s nameplate, and fixed the chest reward without changing the saved reward or battle display. [Replay, screenshot, and next milestone](src/marinova-temple-rockwall/README.md). |
@@ -109,7 +110,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Continue from the cold-verified Agadia Village save. Clear the in-town encounters, verify the boss and its story reward, and check that the next quest gate opens in normal gameplay.
+Return to Mia from the Chief’s house, verify the eastern volcano gate, and follow the Chief’s lead on Muspel.
 
 ## Updating this tracker
 
