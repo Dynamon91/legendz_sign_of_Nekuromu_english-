@@ -1,0 +1,73 @@
+battery @BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot cleared-cold.png
+run 98 5
+run 480
+run 225 5,7
+run 500
+shot city-exit.png
+run 210 7
+run 500
+run 230 4
+run 500
+run 218 4,6
+run 500
+shot hellhound1.png
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 1500
+run 210 4,6
+run 500
+run 175 4
+run 500
+shot river-east.png
+run 75 4,6
+run 500
+shot river-crossed.png
+run 220 4
+run 530
+shot hellhound2.png
+run 190 4
+run 510
+shot second-hellhound.png
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 1500
+run 100 6
+run 500
+run 80 4,6
+run 500
+run 37 7
+run 45
+shot cave-approach.png
+run 56 4
+run 110
+shot banner.png
+run 310
+shot gray-field.png
+run 7 3
+run 180
+shot gray-menu.png
+run 7 5
+run 50
+run 7 5
+run 50
+run 7 8
+run 190
+shot save-confirm.png
+run 7 8
+run 775
+shot saved.png
+savebattery result.sav

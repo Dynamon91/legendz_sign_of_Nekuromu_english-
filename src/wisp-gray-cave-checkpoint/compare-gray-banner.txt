@@ -1,0 +1,23 @@
+load ../cave7.state
+run 47 4
+shot gate0.png
+run 55
+shot banner55.png
+run 80
+shot banner135.png
+run 310
+shot field.png
+run 7 3
+run 180
+shot gray-menu.png
+run 7 5
+run 50
+run 7 5
+run 50
+run 7 8
+run 190
+shot save-confirm.png
+run 7 8
+run 775
+shot saved.png
+savebattery result.sav
