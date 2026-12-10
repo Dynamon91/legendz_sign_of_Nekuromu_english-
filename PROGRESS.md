@@ -25,6 +25,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Copy-only Reborn migration | Five exact campaign/Doll pairs tested; eleven unsafe or unsupported inputs refused. Upgraded Griffin retained its first Wind Lea reward after restarting. [Scope and tool](src/verified-reborn-migration/README.md). |
 | Wind Lea showcase and diary | Griffin and Werewolf show their own animations in both desktop cores. Four diary entries are English; matched campaign and rewards were preserved. [QA](src/wind-lea-return-actor/README.md). |
 | Griffin/Werewolf checkpoint binding | Reproduced a real old-key collision and bound checkpoints to saved species. Both desktop cores selected the right Doll; Werewolf passes 100 coins without spending them. [QA](src/roster-doll-ownership/README.md). |
 | Skeleton ownership and localization | Exact Skeleton record selected over Hexadragon in two cores. A full desktop wind-quest cycle kept 55 XP and a Magnifier. Six pages localized. [Replay](src/skeleton-doll-cycle/README.md). |
@@ -98,7 +99,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Develop a copy-only migration for earlier untagged Reborn Doll records. Verify the exact creature before upgrading a save and reject ambiguous matches. Then revisit the separate Auto-Quest entrance and more roster profiles.
+Fix the separate Auto-Quest entrance animation, then verify more roster profiles. Migration for older saves outside the five known pairs still requires independent evidence.
 
 ## Updating this tracker
 

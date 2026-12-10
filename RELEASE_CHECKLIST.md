@@ -33,7 +33,8 @@ not the percentage of Japanese text translated.
 - ✅ **Post-reward showcase:** Griffin and Werewolf now show their own sprites after Wind Lea in both desktop cores. Matched campaign and earned rewards were preserved.
 - ✅ **Wind Lea diary:** four Griffin and Werewolf victory/return entries now render in English.
 - ⬜ **Separate report entrance animation and other Doll profiles:** still need verification.
-- ⬜ **Earlier Reborn records:** migrate only when the original species can be verified; the new species key deliberately refuses ambiguous untagged records.
+- ✅ **Known earlier Reborn records:** five exact pairs passed copy-only migration; eleven unsafe or unsupported inputs were refused.
+- ⬜ **Other older saves:** migration still needs independently verifiable ownership evidence.
 - ✅ **Protection cases:** confirmed Reset can retire Doll records without changing the campaign in tested fixtures; full storage, interrupted writes, and retired-only reclaim are covered by desktop lab tests.
 
 See [progress and the next step](PROGRESS.md) and [QA results](QA.md).

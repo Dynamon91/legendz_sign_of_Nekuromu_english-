@@ -867,3 +867,15 @@ next-trip settings during some matched syncs; the output is not
 byte-identical outside the campaign bank. mGBA cold reopen of each
 fixed result preserved the exact new Doll checkpoint and reward.
 [Native screenshots, replays and scope](src/wind-lea-return-actor/README.md).
+
+
+## Copy-only migration for known Reborn records
+
+Five verified native bank/payload pairs upgrade without touching the old
+file. Only the species tag and journal checksum change in each new
+copy. Eleven negative fixtures refused. Skeleton, Griffin and Werewolf
+restored the exact Doll in both desktop cores; two early Hexadragon
+campaigns reached and departed on their first quest in mGBA. Migrated
+Griffin kept 55 XP and a Magnifier across a cold restart. Other older
+saves are not guessed or rewritten.
+[Tool, replay details and screenshot](src/verified-reborn-migration/README.md).
