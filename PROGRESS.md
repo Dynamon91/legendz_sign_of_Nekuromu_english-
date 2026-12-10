@@ -134,11 +134,16 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 - ✅ Verified the native route through Rooth Area into Delmaiden, Raji’s quest request, and a cold Continue in the manor. The paired mGBA battery exports were identical.
 - ✅ Cleaned the arrival banner and matched the field label to Delmaiden; translated Raji’s nameplate. [Screenshots and replay](src/delmaiden-raji/README.md).
-- ⬜ Golem Forest’s entrance, guard encounter, and quest reward remain open.
+- ⬜ Raji’s optional quest reward remains open; see the verified forest crossing below.
+
+## Golem Forest and Galeria
+
+- ✅ Verified the native, adapter-free forest route into Galeria and a cold Continue at the entrance. The optional Golem story encounter and battle started separately; the shaved-ice kit is not yet recovered.
+- ✅ Removed two duplicate Japanese subtitles and matched Galeria’s field-menu spelling to the native banner. [Screenshots and replays](src/golem-galeria/README.md).
 
 ## Next milestone step
 
-Verify the Golem Forest entrance and its guard encounter, then continue toward Undersea Way.
+Reach the Undersea Path from Galeria and verify the route into Fire Den.
 
 ## Updating this tracker
 

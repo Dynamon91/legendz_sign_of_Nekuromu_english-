@@ -1,0 +1,77 @@
+battery <raji-checkpoint.sav>
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+run 100 5
+run 160 6
+run 270
+run 190 5,6
+run 270
+run 185 5
+run 180 7
+run 140 5
+run 200 7
+run 60 4
+run 160 7
+run 165 5
+run 210
+run 190 4,7
+run 180 4
+run 200 6
+run 195 4
+run 110 4,6
+run 550
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 125 6
+shot forest.png
+run 230
+run 300 4,6
+run 250
+run 230 4,6
+shot junction.png
+run 180 4,7
+run 550
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 175 7
+run 150 4
+run 165 7
+run 100 4
+run 165 7
+shot random-troll.png
+run 7 8
+run 800
+run 165 7
+run 150 4
+run 165 7
+run 100 4
+run 165 7
+shot galeria.png
+run 260
+run 7 3
+run 180
+shot field-name.png
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+shot save-confirm.png
+run 7 8
+run 775
+shot saved.png
+savebattery native.sav
