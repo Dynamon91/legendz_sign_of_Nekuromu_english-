@@ -27,6 +27,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Ancient City fire gate | The Wind Pendant put out the flames; cold Continue reopened the room beyond. Muspel’s field nameplate now reads in English. [Replays and captures](src/muspel-fire-gate/README.md). |
 | Gray Cave Gorgon and Wind Pendant | A native level-16 battle without the adapter awarded a Fire Crystal and the Wind Pendant. Fixed the Stone Cure chest caption without changing the saved reward. [Replays and captures](src/gray-cave-wind-pendant/README.md). |
 | Wisp victory and Gray Cave | Ally beat Wisp without the adapter, kept the Fire Crystal after restart, and reached Gray Cave on a continuous native route. Cleaned the Gray Cave banner and cold-continued with both rewards. [Replays and captures](src/wisp-gray-cave-checkpoint/README.md). |
 | Ancient City arrival | Verified the continuous return from Wyvern’s arena through Kalahari East to Ancient City and cold Continue with Magic Stone. Corrected the arrival banner and reached the native Wisp encounter. The Wisp win and Nezad handoff remain open. [Replay and captures](src/ancient-city-arrival/README.md). |
@@ -123,7 +124,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Use the verified Wind Pendant to test Muspel’s flames in Ancient City, then save and cold-continue past the gate.
+Beat Muspel without the adapter, verify the reward and next story gate, then continue toward the Nezad handoff.
 
 ## Updating this tracker
 

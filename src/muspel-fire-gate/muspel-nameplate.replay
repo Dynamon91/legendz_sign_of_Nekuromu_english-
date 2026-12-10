@@ -1,0 +1,15 @@
+battery @BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot beyond-cold.png
+run 24 4,6
+run 80
+run 7 8
+run 210
+shot name.png
+savebattery end.sav

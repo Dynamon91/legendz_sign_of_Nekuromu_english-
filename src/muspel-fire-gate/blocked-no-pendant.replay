@@ -1,0 +1,19 @@
+battery @BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+run 55 5
+run 250
+run 150 4
+run 300
+shot no-pendant.png
+run 7 8
+run 200
+shot no-pendant-next.png
+run 7 8
+run 210
+shot no-pendant-field.png

@@ -28,7 +28,9 @@ Finish the game first. Keep the current public preview unchanged while translati
 
 ## Verified work inside open milestones
 
-- ✅ **Gray Cave and Wind Pendant:** Gorgon defeated on native controls without the adapter; the Stone Cure chest caption is readable and the matched saves are unchanged by the text fix. Muspel’s flames still need live verification.
+- ✅ **Ancient City fire gate:** verified the native gate blocks entry without the Wind Pendant, opens with it, and stays open on a cold Continue. Muspel’s field nameplate is now English.
+
+- ✅ **Gray Cave and Wind Pendant:** Gorgon defeated on native controls without the adapter; the Stone Cure chest caption is readable and the matched saves are unchanged by the text fix. The fire gate was tested separately.
 
 - ✅ **Hexadragon and Skeleton:** desktop mGBA saved their own native Doll data and restored it on a cold boot. Both completed a Wind Lea cycle without a physical adapter.
 - ✅ **Skeleton reward:** 55 XP and a Magnifier in the tested run, retained across another restart without a duplicate reward.
