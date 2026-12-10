@@ -879,3 +879,17 @@ campaigns reached and departed on their first quest in mGBA. Migrated
 Griffin kept 55 XP and a Magnifier across a cold restart. Other older
 saves are not guessed or rewritten.
 [Tool, replay details and screenshot](src/verified-reborn-migration/README.md).
+
+
+## Parallel Wind Lea localization and gameplay pass
+
+Corrected the entrance actor and removed the separate incorrect
+Hexadragon face fallback in the verified report dialogue. Thirty
+additional diary records were localized, preserving breaks and
+palette pointers; checked at native size. Found and fixed a real
+Harpy/Mermaid record collision unrelated to the display bug.
+Harpy unlocked at 150 coins and Mermaid at 200 with no payment,
+and both kept their native rewards through restart. Mixed and
+wrong-only checkpoints were tested separately. The public BPS was
+not changed.
+[Replays and preview](src/wind-lea-parallel-qa/README.md).

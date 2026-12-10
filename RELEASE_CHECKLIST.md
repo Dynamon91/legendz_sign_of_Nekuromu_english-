@@ -32,7 +32,9 @@ not the percentage of Japanese text translated.
 - ✅ **Griffin/Werewolf nickname responses:** four more English pages.
 - ✅ **Post-reward showcase:** Griffin and Werewolf now show their own sprites after Wind Lea in both desktop cores. Matched campaign and earned rewards were preserved.
 - ✅ **Wind Lea diary:** four Griffin and Werewolf victory/return entries now render in English.
-- ⬜ **Separate report entrance animation and other Doll profiles:** still need verification.
+- ✅ **Wind Lea entrance and dialogue:** correct entrance actors for Griffin and Werewolf; mismatched fallback portraits removed. Thirty additional diary records passed native control and line-fit checks.
+- ✅ **Harpy and Mermaid ownership:** shared-class collision fixed; tested coin thresholds, two desktop cold opens, and mGBA rewards.
+- ⬜ **Other Doll profiles and report branches:** still need individual native checks.
 - ✅ **Known earlier Reborn records:** five exact pairs passed copy-only migration; eleven unsafe or unsupported inputs were refused.
 - ⬜ **Other older saves:** migration still needs independently verifiable ownership evidence.
 - ✅ **Protection cases:** confirmed Reset can retire Doll records without changing the campaign in tested fixtures; full storage, interrupted writes, and retired-only reclaim are covered by desktop lab tests.
