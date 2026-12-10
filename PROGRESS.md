@@ -23,6 +23,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| First Auto-Quest after Reborn | Found a missing starter Doll record on cold boot. Controlled native Wind Lea run kept 55 XP and Magnifier; four diary pages translated. [Results](src/first-auto-quest-from-reborn/README.md). |
 | English Reset and fresh Reborn | Old campaign preserved by Reset; a new Hexadragon named Ally survived a cold Continue. English details and greeting checked. [Screenshots and replay](src/reset-reborn-english/README.md). |
 | Legacy Doll migration lab | Two verified legacy saves retain exact Doll data and XP in SkyEmu and mGBA; Reset leaves campaign data untouched. [Results](src/legacy-doll-migration/README.md). |
 | Blocked Doll save recovery | Clear warning and confirm/restart verified in SkyEmu and mGBA. Both loaded the previous campaign and preserved all save bytes. [Replay](src/doll-recovery-screen/README.md). |
@@ -89,7 +90,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Follow a fresh 64 KiB mGBA Reborn save into the first Auto-Quest and verify that its Doll journal survives saving and restarting. General migration remains blocked when an older save cannot prove which Doll record belongs to its return.
+Save the native starter Doll at Reborn, then verify its first Auto-Quest from a plain cold boot without any diagnostic snapshot. General migration remains blocked when an older save cannot prove which Doll record belongs to its return.
 
 ## Updating this tracker
 

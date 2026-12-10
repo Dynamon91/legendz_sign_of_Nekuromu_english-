@@ -787,3 +787,15 @@ Reset card and native Reborn species labels are now English in the lab.
 The mGBA export was 64 KiB after New Game while SkyEmu exported 128 KiB.
 Fresh Auto-Quest journal persistence still needs testing.
 [Evidence](src/reset-reborn-english/README.md).
+
+
+## Ally's first Auto-Quest after Reborn
+
+The 64 KiB cold boot kept the campaign and Ally nickname but did not
+restore the accessory's separate record; the first Auto-Quest rejected
+it without changing the save. Restoring only the authentic Doll in a
+test snapshot isolated the failure. mGBA expanded to 128 KiB on Wind Lea
+departure. The next two battery-only boots kept the 55 XP and Magnifier
+and did not duplicate the reward. Four newly traced diary entries are
+English and the retranslated replay produces the identical save.
+[Reproduction and remaining work](src/first-auto-quest-from-reborn/README.md).
