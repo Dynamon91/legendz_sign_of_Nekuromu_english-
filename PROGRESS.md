@@ -151,9 +151,15 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 - ✅ Verified adapter-free traversal into the lower lava passage. Localized the HP Essence and Fire Crystal chest captions and checked both rewards in inventory after a cold Continue. Parent and modified save exports matched for each replay. [Screenshots and controller replays](src/dragons-den-chests/README.md).
 
+## Volcano and the Trial of Fire
+
+- ✅ Defeated Phoenix without the adapter. Volcano awarded the Fire Command Emblem and introduced V Drive; Dino directed the party to Delmaiden’s ferry. Cold Continue preserved the cleared trial and Ally’s level 24.
+- ✅ Replaced the Japanese retaliation ticker with the existing English Counter caption. [Screenshots and controller replays](src/volcano-counter/README.md).
+- ⬜ The ferry crossing and the additional Dragon King door Reborn branch remain open.
+
 ## Next milestone step
 
-Clear Dragon's Den without the adapter and verify its story reward after a cold Continue.
+Return to Delmaiden and verify the ferry to Marinova after the Fire Command trial.
 
 ## Updating this tracker
 

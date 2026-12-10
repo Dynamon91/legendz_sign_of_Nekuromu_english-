@@ -64,7 +64,8 @@ Finish the game first. Keep the current public preview unchanged while translati
 - ⬜ **Golem Forest side quest:** recover Raji’s kit and verify the reward.
 
 - ✅ **Undersea Path and Dragon's Den:** native traversal, Cure crystal, Den cold Continue, and both banner cleanups verified. [Evidence](src/undersea-dragons-den/README.md).
-- ⬜ **Dragon's Den boss:** verify the fight, reward, and next story gate.
+- ✅ **Dragon's Den boss:** Phoenix victory, award scene, Dino’s ferry handoff, and cold clearance verified. [Evidence](src/volcano-counter/README.md).
+- ⬜ **Next campaign route:** take the Delmaiden ferry to Marinova.
 
 - ✅ **Dragon’s Den chests:** English HP Essence and Fire Crystal captions, cold inventory checks, and matched save exports. [Evidence](src/dragons-den-chests/README.md).
 
