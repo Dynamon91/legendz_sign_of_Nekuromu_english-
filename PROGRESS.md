@@ -27,6 +27,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Lower mine and Wyvern | Verified the lower doorway, deeper cavern, three summit ropes and Wyvern’s arena. Cold Continue reopened the arena without the adapter; dialogue, battle entry and defeat/return worked. Victory and reward remain open. [Route and captures](src/dwarf-mine-wyvern-checkpoint/README.md). |
 | Aroma Dew and Ward Stone chests | Localized both pickup captions in Dwarf’s Mine. Both rewards survived cold Continue without an adapter; baseline and localized battery files matched byte-for-byte. [Matched replays and screenshots](src/dwarf-mine-chest-localization/README.md). |
 | Mystic Vial chest in Dwarf’s Mine | Localized the pickup, retained the Vial after cold Continue, and checked that native item use heals Ally and consumes the Vial. The mine boss remains unverified. [Replays and screenshots](src/mystic-vial-checkpoint/README.md). |
 | Kalahari East and Dwarf’s Mine | Crossed Desert Path and cold-continued inside the mine without the adapter. Learned Blow at the crystal and reopened that checkpoint. Cleaned both arrival banners. [Routes and screenshots](src/dwarf-mine-checkpoint/README.md). |
@@ -117,7 +118,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Find the route to the doorway below the Aroma Dew ledge, then verify the Dwarf’s Mine boss and native story reward.
+Win the Wyvern fight with a normally prepared party, verify the native story reward, and cold-continue after the next gate.
 
 ## Updating this tracker
 
