@@ -25,6 +25,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 | Checkpoint | Evidence |
 | --- | --- |
+| Gold Pit, Middlesouth and wider identity checks | Five Gold Pit diary pages translated, attack tickers verified, fresh campaign saved/reopened in Middlesouth, and two wrong-Doll restores blocked. [Campaign/checkpoint tests](src/gold-pit-coast-checkpoint/README.md). |
 | Gargoyle, native report portraits and older saves | Verified the seventh selectable Doll; added 44 Wind Lea diary records. One copy-only tool covers ten verified pairs across two earlier formats. [Reports](src/other-doll-reports/README.md) · [Saves](src/unified-old-doll-upgrade/README.md). |
 | Parallel Wind Lea and roster fixes | Fixed entrance and wrong fallback portraits, localized 30 diary records, and separated Harpy/Mermaid saves. [Combined lab](src/wind-lea-parallel-qa/README.md). |
 | Copy-only Reborn migration | Five exact campaign/Doll pairs tested; eleven unsafe or unsupported inputs refused. Upgraded Griffin retained its first Wind Lea reward after restarting. [Scope and tool](src/verified-reborn-migration/README.md). |
@@ -101,7 +102,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Continue in parallel: check other regions and randomized report branches in-game, audit more creature forms for save collisions, and replay the campaign continuously. Other older saves need their original patch and verified Doll/return evidence.
+Continue from the verified Middlesouth save to the Marinova boat and temple; check untranslated terrain and battle-loot captions and more regional reports. Only expand virtual forms when the native identity can be established safely.
 
 ## Updating this tracker
 

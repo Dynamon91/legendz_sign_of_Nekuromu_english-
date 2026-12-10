@@ -910,3 +910,15 @@ format with exact provenance, and two legacy settled returns on the
 current lab. It never writes an input file. Unknown data still requires
 proof. [Report QA](src/other-doll-reports/README.md) ·
 [Save verification](src/unified-old-doll-upgrade/README.md).
+
+
+## Middlesouth campaign checkpoint, Gold Pit and wider roster protection
+
+A fresh desktop mGBA campaign reached native Reborn without the
+accessory, ran to the Middlesouth field, saved through the game menu,
+and reopened from the battery. The separate matched Giant Crab battle
+now has English attack tickers and still awards 21 XP. The actual Gold
+Pit failed report is English and retained its byte-identical save and
+360 XP. The expanded stock audit found two more wrong-payload
+restores; both are now refused, and seven known tags remain valid.
+[Native replay evidence](src/gold-pit-coast-checkpoint/README.md).

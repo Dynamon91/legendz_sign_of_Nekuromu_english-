@@ -36,6 +36,9 @@ not the percentage of Japanese text translated.
 - ✅ **Harpy and Mermaid ownership:** shared-class collision fixed; tested coin thresholds, two desktop cold opens, and mGBA rewards.
 - ✅ **Seven selectable virtual-Doll profiles:** Gargoyle joined the six prior checks, including the 300-coin boundary, eligibility control and cold reward retention.
 - ✅ **Wind Lea reports for Harpy, Mermaid and Gargoyle:** 44 diary records through 52 references, and the correct arrival portraits for all seven tested profiles.
+- ✅ **Middlesouth opening checkpoint:** fresh native Reborn, opening and field Save/Continue tested without the adapter.
+- ✅ **Attack tickers and Gold Pit failure:** native desktop replay checked English display and unchanged current rewards.
+- ✅ **Wider identity guard:** both reproduced class-4/class-7 wrong-Doll restores now refuse while seven verified profiles still load.
 - ⬜ **Other regions, randomized report branches and creature forms:** still need individual native checks.
 - ✅ **Known earlier saves:** ten pairs supported by one copy-only upgrader across older first-slot and settled quest formats. Ambiguous, damaged and unsupported inputs refuse safely.
 - ⬜ **Other older saves:** migration still needs independently verifiable ownership evidence.
