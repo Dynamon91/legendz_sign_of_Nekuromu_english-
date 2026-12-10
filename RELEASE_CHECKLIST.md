@@ -6,6 +6,10 @@
 is still open, even when individual parts work in the lab. This bar is
 not the percentage of Japanese text translated.
 
+## Full release gate
+
+Finish the game first. Keep the current public preview unchanged while translation, virtual Doll support, and compatibility are still being verified. Once the remaining project work is complete, test the integrated build from New Game through the credits without an adapter. Then build one clean-ROM BPS package and retest that package before publishing it. Keep progress and test screenshots current without counting a partial checkpoint as a finished milestone.
+
 ## Verified milestones
 
 - ✅ **ROM mapping and patch workflow.** Build from the clean Japanese BLVJ revision 0 cartridge dump and verify the patch.
@@ -38,6 +42,8 @@ not the percentage of Japanese text translated.
 - ✅ **Wind Lea reports for Harpy, Mermaid and Gargoyle:** 44 diary records through 52 references, and the correct arrival portraits for all seven tested profiles.
 - ✅ **Middlesouth opening checkpoint:** fresh native Reborn, opening and field Save/Continue tested without the adapter.
 - ✅ **Attack tickers and Gold Pit failure:** native desktop replay checked English display and unchanged current rewards.
+- ✅ **Marinova and Agadia campaign checkpoints:** full native ferry choice, Mia’s temple audience, Centaur and the Proof of the Saga, and the closed/open road to Agadia. The native Agadia entrance save cold-reopens in desktop mGBA. Agadia’s in-town encounters and boss are still open. [Replay and screenshots](src/marinova-agadia-road/README.md).
+- ✅ **Battle item Help and rewards:** 59 regular Help descriptions localized, with native Spirit Dew and Antidote display checks. The native Spirit Dew healing amount and Centaur’s Doll Polish reward were verified. Not all battle text or recovery variants have passed native checks.
 - ✅ **Wider identity guard:** both reproduced class-4/class-7 wrong-Doll restores now refuse while seven verified profiles still load.
 - ⬜ **Other regions, randomized report branches and creature forms:** still need individual native checks.
 - ✅ **Known earlier saves:** ten pairs supported by one copy-only upgrader across older first-slot and settled quest formats. Ambiguous, damaged and unsupported inputs refuse safely.

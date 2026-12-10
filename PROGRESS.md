@@ -6,6 +6,8 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 [Release checklist: verified and still to do](RELEASE_CHECKLIST.md).
 
+**Full release on hold until completion.** Development builds are for testing. Keep the existing public preview unchanged. Finish the open work and verify the integrated game before packaging a full patch.
+
 - [x] ROM mapping and working patch workflow.
 - [x] First summon and first battle without the physical Soul Doll Adapter in mGBA.
 - [x] English title screen and artwork.
@@ -107,8 +109,8 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Continue from the verified Middlesouth save to the Marinova boat and temple; check untranslated terrain and battle-loot captions and more regional reports. Only expand virtual forms when the native identity can be established safely.
+Continue from the cold-verified Agadia Village save. Clear the in-town encounters, verify the boss and its story reward, and check that the next quest gate opens in normal gameplay.
 
 ## Updating this tracker
 
-Record each published patch, its test evidence, and what remains unverified. Only check off a milestone when its full scope has been tested. Refresh the README and preview if the latest release changes.
+Record verified development checkpoints and screenshot evidence even when no new patch is published. Keep partial checks under their open milestone. Only check off a top-level milestone when its full scope has passed; rebuild and publish the full patch after the release checklist passes.
