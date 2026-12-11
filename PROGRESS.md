@@ -188,9 +188,15 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - ✅ Verified Leila and Dino’s temple arrival and the illness investigation without the adapter.
 - ✅ Verified the closed quarantine, Leila’s questioning, the General’s clearance and cold Continue outside town. Localized three Japanese nameplates. [Screenshots and controller replays](src/mydous-illness/README.md).
 
+## Riverside Hut and the Twin Peaks pursuit
+
+- ✅ Verified Shu’s bedside clue and followed Harpy from Mydous to Twin Peaks without the adapter.
+- ✅ Preserved the English arrival title, removed the duplicate Japanese subtitle, and verified the already-English Spirit Dew chest.
+- ✅ Verified climbing three ropes and cold Continue on the upper ridge. [Screenshots and controller replays](src/riverside-twin-peaks/README.md).
+
 ## Next milestone step
 
-Return to Riverside Hut, check on Shu, and verify where the next lead takes the party.
+Follow Harpy across the upper ridge, verify the encounter and its reward, then confirm the return to Mydous.
 
 ## Updating this tracker
 

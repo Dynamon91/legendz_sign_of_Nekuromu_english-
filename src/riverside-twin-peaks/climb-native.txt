@@ -1,0 +1,49 @@
+battery @BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+run 200 7
+run 100 4
+shot first-rope.png
+run 180 4,7
+run 100 4
+run 120 4,6
+shot second-rope.png
+run 200 4,6
+run 120 4
+shot third-rope.png
+run 130 4
+run 120
+shot higher-ridge.png
+run 300
+run 550
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 130 4,6
+run 120 4
+shot rope-three-cleared.png
+run 130 4
+run 120
+shot upper-map.png
+run 300
+run 7 3
+run 180
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+shot confirm.png
+run 7 8
+run 775
+shot saved.png
+savebattery result.sav

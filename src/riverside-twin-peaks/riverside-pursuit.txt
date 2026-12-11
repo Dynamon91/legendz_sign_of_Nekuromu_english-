@@ -1,0 +1,149 @@
+battery @BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+run 160 5,7
+run 70 5
+run 60 7
+run 120
+shot hut.png
+run 200 7
+run 14 4,7
+run 8 8
+run 210
+shot wolfin.png
+run 8 8
+run 230
+run 8 8
+run 230
+run 90 4,6
+run 8 8
+run 210
+run 24 4
+run 8 8
+run 210
+run 38 4,7
+run 8 8
+run 210
+run 39 5,7
+run 15
+run 20 4,7
+run 8 8
+run 210
+shot shu-intro.png
+run 8 8
+run 230
+run 8 8
+run 230
+shot shus-clue.png
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+shot dino-bb.png
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 100 4,6
+run 75 5
+run 100 5,6
+run 130
+run 220 4,6
+run 120 4
+run 200 6
+run 180
+run 150 4,6
+shot harpy.png
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+shot follow-her.png
+run 8 8
+run 230
+run 8 8
+run 230
+run 150 5,7
+run 150
+shot ridge.png
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 220 5,6
+run 550
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 260 5
+run 140 5,7
+run 180 5
+run 230 6
+run 125 5
+run 130 5,7
+run 65 4
+run 150
+run 550
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 150 7
+run 105
+shot ridge-approach.png
+run 265
+shot south-ridge.png
+run 300
+run 7 3
+run 180
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+shot confirm.png
+run 7 8
+run 775
+shot saved.png
+savebattery result.sav
