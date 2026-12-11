@@ -1,0 +1,158 @@
+battery @MINE_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot field.png
+run 95
+run 190 4
+shot p01.png
+run 190 4,7
+shot p02.png
+run 190 4
+shot p03.png
+shot m3.png
+run 190 6
+shot p04.png
+run 610
+shot menu.png
+run 7 5
+run 60
+run 7 7
+run 75
+shot flee.png
+run 7 8
+run 510
+shot field.png
+run 190 4,6
+shot p05.png
+run 190 6
+shot p06.png
+run 250
+run 40 4,6
+shot p07.png
+run 190
+run 145 7
+shot p08.png
+run 140 4,7
+shot p09.png
+run 190 4
+shot p10.png
+run 190 4,7
+shot p11.png
+run 190 7
+shot p12.png
+run 185 6
+shot p13.png
+run 190 4,6
+shot p14.png
+run 145 4
+shot p15.png
+run 470
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 710
+run 68 4,6
+shot p16.png
+run 190 4
+shot p17.png
+run 190 4,7
+shot p18.png
+run 190 6
+shot p19.png
+run 190 4,6
+shot p20.png
+run 190 4
+shot p21.png
+shot m23.png
+run 190 4,7
+shot p22.png
+run 190 7
+shot p23.png
+run 190 4,7
+shot p24.png
+run 190 5,7
+shot p25.png
+run 190 7
+shot p26.png
+run 190 5
+shot p27.png
+run 190 7
+shot p28.png
+run 125
+run 190 5,7
+shot p29.png
+run 190 7
+shot p30.png
+run 840
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 710
+run 190 5,7
+shot p31.png
+run 97 4,7
+shot p32.png
+run 125
+run 150 7
+shot p33.png
+run 150 4,7
+shot p34.png
+run 43 5
+shot p35.png
+run 190 7
+shot p36.png
+run 190 4,7
+shot p37.png
+run 190 4
+shot p38.png
+run 125
+shot m44.png
+run 185 4,6
+shot p39.png
+run 110
+run 190 7
+shot p40.png
+run 190 4,7
+shot p41.png
+run 190 4
+shot p42.png
+run 30 5,7
+shot p43.png
+run 13 7
+run 7 8
+run 170
+run 210
+run 7 8
+run 125
+run 7 0
+run 125
+run 7 3
+run 180
+shot area-menu.png
+run 7 8
+run 125
+run 7 0
+run 125
+run 7 3
+run 180
+shot area-menu2.png
+run 7 5
+run 50
+run 7 5
+run 50
+run 7 8
+run 180
+shot prompt.png
+run 7 8
+run 775
+shot saved.png
+savebattery result.sav

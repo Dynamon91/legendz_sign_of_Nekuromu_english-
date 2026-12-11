@@ -254,9 +254,14 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - Defeated Humbaba without the adapter, earned 36 XP, picked up the Element Orb and crossed Kalahari East to Dwarf's Mine. Cold Continue preserved the mine location and Orb.
 - Restored the English Orb label and cleaned duplicate arrival subtitles. [Replays and screenshots](src/desert-mine-recovery/README.md).
 
+## Recovered Blow crystal and mine chests
+
+- Learned Blow without the adapter and verified it in the move list after restarting mGBA.
+- Restored the Aroma Dew and Mystic Vial chest captions. Both rewards persisted across restarts; paired checks confirmed the caption edits did not change the saves. [Replays and screenshots](src/mine-blow-recovery/README.md).
+
 ## Next milestone step
 
-Follow the mine ropes, learn Blow at the crystal, and verify that it survives a restart.
+Check the Ward Stone chest and take the lower mine exit toward Wyvern.
 
 ## Updating this tracker
 

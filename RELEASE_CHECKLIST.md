@@ -83,7 +83,8 @@ Finish the game first. Keep the current public preview unchanged while translati
 - ✅ **Recovered Nezad:** cave crossing, English arrival and Elder nameplate, fleeing Dwarf sighting, and native cold Continue verified. Wind follow-up was checked in a separate live encounter. [Evidence](src/nezad-recovery/README.md).
 - ✅ **Recovered Dwarf victory and Desert Path:** adapter-free victory, four English reward captions, six readable level-up labels, and native cold Continue verified. [Evidence](src/desert-path-recovery/README.md).
 - ✅ **Recovered Desert Path cavern and Dwarf's Mine:** adapter-free Humbaba victory, readable Orb pickup, English arrival captions, and cold Continue verified. [Evidence](src/desert-mine-recovery/README.md).
-- ⬜ **Next recovered route:** learn Blow at the mine crystal and verify it after restart.
+- ✅ **Recovered Blow crystal and mine chests:** Blow, Aroma Dew, and Mystic Vial survived cold Continue; both pickups and the Vial use test passed. [Evidence](src/mine-blow-recovery/README.md).
+- ⬜ **Next recovered route:** check the Ward Stone chest and reach Wyvern via the lower mine exit.
 - ⬜ **Next campaign route:** restore the exact late development build and native Twin Peaks battery, clear both phases, verify the reward and confirm the post-victory return.
 
 - ✅ **Dragon’s Den chests:** English HP Essence and Fire Crystal captions, cold inventory checks, and matched save exports. [Evidence](src/dragons-den-chests/README.md).

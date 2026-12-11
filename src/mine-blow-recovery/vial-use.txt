@@ -1,0 +1,50 @@
+battery @VIAL_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot reopen.png
+run 7 3
+run 180
+shot location.png
+run 7 5
+run 50
+run 7 8
+run 180
+shot items.png
+run 7 5
+run 70
+run 7 5
+run 70
+run 7 5
+run 70
+run 7 5
+run 70
+run 7 5
+run 70
+run 7 5
+run 70
+run 7 5
+run 70
+shot selected.png
+run 7 8
+run 170
+shot use1.png
+run 7 8
+run 170
+shot use2.png
+run 7 8
+run 170
+shot use3.png
+run 7 8
+run 170
+shot use4.png
+run 7 8
+run 170
+shot use5.png
+run 7 0
+run 180
+shot after-menu.png
