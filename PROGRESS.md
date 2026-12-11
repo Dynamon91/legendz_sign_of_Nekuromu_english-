@@ -274,9 +274,14 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - Left the mine, crossed Kalahari East and cold-continued inside Ancient City with the Fire Crystal retained. The corrected arrival banner matches the map.
 - Replayed the fire scene and started Wisp without the adapter. Removed duplicate Japanese from the Fortress and Lava battle banners. [Replays and screenshots](src/ancient-city-recovery/README.md).
 
+## Recovered Wisp victory and Gray Cave
+
+- Equipped Flood through native Skills, defeated level-12 Wisp without the adapter, earned a Magic Stone, and reached level 8. Wisp’s Wind Pendant clue leads to Gray Cave.
+- Restored the new-move and Magic Stone tickers, translated the Reborn hint, and removed the duplicate Japanese Gray Cave subtitle. Native cold Continue retained the Magic Stone in Gray Cave. [Replays and screenshots](src/wisp-gray-cave-recovery/README.md).
+
 ## Next milestone step
 
-Defeat Wisp and follow its clue toward Gray Cave.
+Defeat Gorgon, verify the Wind Pendant after a restart, and test the flame gate without the adapter.
 
 ## Updating this tracker
 

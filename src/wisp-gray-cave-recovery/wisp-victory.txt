@@ -1,0 +1,168 @@
+battery @FLOOD_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot reopen.png
+run 230 4
+run 120
+shot step.png
+run 730
+shot skeleton-menu.png
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 1150
+shot stairs.png
+run 130 4
+run 120
+shot fire.png
+run 7 8
+run 210
+shot wisp-01.png
+run 7 8
+run 210
+shot wisp-02.png
+run 7 8
+run 210
+shot wisp-03.png
+run 7 8
+run 210
+shot wisp-04.png
+run 7 8
+run 210
+shot wisp-05.png
+run 7 8
+run 210
+shot wisp-06.png
+run 7 8
+run 210
+shot wisp-07.png
+shot start.png
+run 7 8
+run 127
+shot move-1.png
+run 7 8
+run 660
+run 7 8
+run 127
+shot move-2.png
+run 7 8
+run 1590
+run 7 5
+run 90
+run 7 8
+run 150
+run 7 7
+run 90
+shot dew-selected.png
+run 7 8
+run 150
+shot dew-target.png
+run 7 8
+run 1110
+run 7 8
+run 127
+shot move-4.png
+run 7 8
+run 420
+run 7 8
+run 127
+shot move-5.png
+run 7 8
+run 2250
+shot won.png
+run 1
+run 7 8
+run 150
+shot after-01.png
+run 7 8
+run 150
+shot after-02.png
+run 7 8
+run 150
+shot after-03.png
+run 7 8
+run 150
+shot after-04.png
+run 7 8
+run 150
+shot after-05.png
+run 7 8
+run 150
+shot after-06.png
+run 7 8
+run 150
+shot after-07.png
+run 7 8
+run 150
+shot after-08.png
+run 7 8
+run 150
+shot after-09.png
+run 7 8
+run 150
+shot after-10.png
+run 7 8
+run 150
+shot after-11.png
+run 7 8
+run 150
+shot after-12.png
+run 7 8
+run 150
+shot after-13.png
+run 7 8
+run 150
+shot after-14.png
+run 7 8
+run 150
+shot after-15.png
+run 7 8
+run 150
+shot after-16.png
+run 7 8
+run 150
+shot after-17.png
+run 7 8
+run 150
+shot after-18.png
+run 7 8
+run 150
+shot after-19.png
+run 7 8
+run 150
+shot after-20.png
+run 7 3
+run 180
+shot menu.png
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+shot save-confirm.png
+run 7 8
+run 775
+shot saved.png
+run 7 3
+run 205
+shot real-menu.png
+run 7 5
+run 55
+run 7 5
+run 55
+shot real-save-selection.png
+run 7 8
+run 190
+shot real-save-confirm.png
+run 7 8
+run 775
+shot real-saved.png
+savebattery actual.sav

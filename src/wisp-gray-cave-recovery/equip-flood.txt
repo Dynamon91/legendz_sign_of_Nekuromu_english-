@@ -1,0 +1,86 @@
+battery @CITY_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot reopen.png
+run 7 3
+run 180
+shot menu.png
+run 7 5
+run 50
+run 7 8
+run 180
+shot items.png
+run 7 5
+run 90
+run 7 5
+run 90
+run 7 5
+run 90
+run 7 5
+run 90
+shot element-orb.png
+run 7 0
+run 90
+run 7 4
+run 90
+run 7 8
+run 150
+shot talisman.png
+run 7 8
+run 150
+shot talisman-a.png
+run 7 5
+run 90
+run 7 8
+run 150
+shot skills.png
+run 7 5
+run 55
+run 7 8
+run 210
+run 7 8
+run 210
+shot first-a.png
+run 7 2
+run 210
+shot select.png
+run 7 8
+run 210
+shot first-equipped.png
+run 7 5
+run 55
+run 7 8
+run 150
+shot slot2-select.png
+run 7 8
+run 150
+shot slot2-menu.png
+run 7 0
+run 120
+shot back-1.png
+run 7 0
+run 120
+shot back-2.png
+run 7 0
+run 120
+shot back-3.png
+run 7 0
+run 120
+shot back-4.png
+run 7 5
+run 55
+run 7 5
+run 55
+shot save-selected.png
+run 7 8
+run 190
+shot confirm.png
+run 7 8
+run 775
+shot saved.png
+savebattery loadout.sav
