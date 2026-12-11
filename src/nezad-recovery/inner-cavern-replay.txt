@@ -1,0 +1,776 @@
+battery @VOLCANIC_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot start.png
+run 100 7
+run 95 4,7
+run 100 7
+shot a3.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 90 4,7
+run 125 4
+run 100
+run 170 7
+run 190 4,7
+run 190 4
+run 7 8
+run 125
+run 105 5,7
+run 150 7
+run 100 5
+run 125 7
+shot a13.png
+run 170 5,7
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 0
+run 125
+run 135 6
+run 125 5
+run 175 7
+run 150 7
+run 125 5,7
+run 160 7
+run 80 5,6
+run 125 5
+run 170 7
+run 140 5,7
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 100 4,6
+run 125
+run 155 5
+run 190 5
+run 190 5
+run 190 5,7
+shot a29.png
+run 170 5
+run 190 5,7
+run 190 5,6
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 190 5,7
+run 190 5
+run 34 7
+run 100 5
+run 125
+shot a38.png
+run 190 5,7
+run 190 5,7
+run 190 7
+run 175 4
+run 190 7
+run 170 4
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 190 5,7
+run 190 5
+run 180 5,7
+run 190 5,7
+run 190 5,7
+run 190 5
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 190 5,7
+shot a53.png
+run 190 5,6
+shot p21.png
+run 65 4,6
+run 35 4
+run 95
+run 22 4,7
+run 70
+shot n4.png
+run 32
+shot n5.png
+run 130
+shot n6.png
+run 125
+run 190 4,6
+run 190 4,6
+run 190 4
+run 7 8
+run 190
+shot villager.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot np6.png
+run 7 8
+run 125
+run 7 8
+run 125
+shot np8.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot nq0.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 190 5
+run 190 5,7
+run 120
+run 118 7
+run 70 4
+run 7 8
+run 155
+run 7 8
+run 125
+run 70 4,7
+run 90 4,7
+run 7 8
+run 165
+run 80 4,7
+run 70 4,7
+run 70 4
+run 105 7
+run 95 4,7
+run 75 5
+run 125 7
+run 120 4,7
+run 75 4,6
+run 125 4
+run 180 7
+run 7 8
+run 155
+shot n30.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot ns2.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot ns7.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 3
+run 180
+run 7 5
+run 48
+run 7 5
+run 50
+run 7 8
+run 180
+run 7 8
+run 775
+shot saved.png
+savebattery result.sav

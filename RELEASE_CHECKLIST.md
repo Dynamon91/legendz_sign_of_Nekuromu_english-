@@ -80,6 +80,7 @@ Finish the game first. Keep the current public preview unchanged while translati
 - ✅ **Recovered Centaur and Triton's gate:** Centaur victory, the Proof after restart, Mia's hand-in, closed/open gate, and a cold road save passed. Agadia Village arrival remains open. [Evidence](src/centaur-recovery/README.md).
 - ✅ **Recovered Agadia and Chimera:** verified three Hellhounds, Chimera, the Chief's clue and cold Continue. Restored battle Help and verified the Flame Card ticker in a separate encounter replay. [Evidence](src/agadia-recovery/README.md).
 - ✅ **Recovered Volcanic Path:** verified Mia's assignment, Triton's handoff, Salamander, the English-only arrival, and native cold Continue inside the cavern. [Evidence](src/volcano-recovery/README.md).
+- ✅ **Recovered Nezad:** cave crossing, English arrival and Elder nameplate, fleeing Dwarf sighting, and native cold Continue verified. Wind follow-up was checked in a separate live encounter. [Evidence](src/nezad-recovery/README.md).
 - ⬜ **Next campaign route:** restore the exact late development build and native Twin Peaks battery, clear both phases, verify the reward and confirm the post-victory return.
 
 - ✅ **Dragon’s Den chests:** English HP Essence and Fire Crystal captions, cold inventory checks, and matched save exports. [Evidence](src/dragons-den-chests/README.md).
