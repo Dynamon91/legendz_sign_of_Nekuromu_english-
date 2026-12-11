@@ -220,9 +220,14 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - Crossed the remaining Seaside Path rooms, reached Midden Village, and followed Feel and Leila's handoff. No stayed at the dock and Yes reached Marinova Harbor. The two boarding runs wrote identical native saves and the final build cold-continued at the harbor.
 - Restored the existing English-only arrival banners on this recovered test build. [Replays and screenshots](src/marinova-recovery/README.md).
 
+## Recovered Rockwall Cave route
+
+- Verified Mia's temple audience and Proof of the Saga assignment, restored Mia's nameplate and the Rockwall arrival banner, and cold-continued inside the cave.
+- Replayed a natural Undine fight and opened the Spirit Dew chest. The English field reward displayed correctly and the matched chest replays produced identical saves. The item stayed in inventory after restart. The recovery build can now be recreated with one checked command. [Source, screenshots and replays](src/rockwall-recovery/README.md).
+
 ## Next milestone step
 
-Reach the Marinova temple, verify Mia's handoff and reopen the Rockwall Cave route on the recovered campaign.
+Reach Centaur, verify the Proof of the Saga reward, and check Mia's hand-in and the road to Agadia.
 
 ## Updating this tracker
 
