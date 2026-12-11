@@ -1,0 +1,487 @@
+load @SCOUT_STATE@
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 1
+shot t070-00.png
+run 1
+run 1
+shot t070-02.png
+run 1
+run 1
+shot t070-04.png
+run 1
+run 1
+shot t070-06.png
+run 1
+run 1
+shot t070-08.png
+run 1
+run 1
+shot t070-10.png
+run 1
+run 1
+shot t070-12.png
+run 1
+run 1
+shot t070-14.png
+run 1
+run 1
+shot t070-16.png
+run 1
+run 1
+shot t070-18.png
+run 1
+run 1
+shot t070-20.png
+run 1
+run 1
+shot t070-22.png
+run 1
+run 1
+shot t070-24.png
+run 1
+run 1
+shot t070-26.png
+run 1
+run 1
+shot t070-28.png
+run 1
+run 1
+shot t070-30.png
+run 1
+run 1
+shot t070-32.png
+run 1
+run 1
+shot t070-34.png
+run 1
+run 1
+shot t070-36.png
+run 1
+run 1
+shot t070-38.png
+run 1
+run 1
+shot t070-40.png
+run 1
+run 1
+shot t070-42.png
+run 1
+run 1
+shot t070-44.png
+run 1
+run 1
+shot t070-46.png
+run 1
+run 1
+shot t070-48.png
+run 1
+run 1
+shot t070-50.png
+run 1
+run 1
+shot t070-52.png
+run 1
+run 1
+shot t070-54.png
+run 1
+run 1
+shot t070-56.png
+run 1
+run 1
+shot t070-58.png
+run 1
+run 1
+shot t070-60.png
+run 1
+run 1
+shot t070-62.png
+run 1
+run 1
+shot t070-64.png
+run 1
+run 1
+shot t070-66.png
+run 1
+run 1
+shot t070-68.png
+run 1
+run 1
+shot t070-70.png
+run 1
+run 1
+shot t070-72.png
+run 1
+run 1
+shot t070-74.png
+run 1
+run 1
+shot t070-76.png
+run 1
+run 1
+shot t070-78.png
+run 1
+run 1
+shot t070-80.png
+run 1
+run 1
+shot t070-82.png
+run 1
+run 1
+shot t070-84.png
+run 1
+run 1
+shot t070-86.png
+run 1
+run 1
+shot t070-88.png
+run 1
+run 1
+shot t070-90.png
+run 1
+run 1
+shot t070-92.png
+run 1
+run 1
+shot t070-94.png
+run 1
+run 1
+shot t070-96.png
+run 1
+run 1
+shot t070-98.png
+run 1
+run 1
+shot t070-100.png
+run 1
+run 1
+shot t070-102.png
+run 1
+run 1
+shot t070-104.png
+run 1
+run 1
+shot t070-106.png
+run 1
+run 1
+shot t070-108.png
+run 1
+run 1
+shot t070-110.png
+run 1
+run 38
+run 7 8
+run 150
+run 7 8
+run 1
+shot t072-00.png
+run 1
+run 1
+shot t072-02.png
+run 1
+run 1
+shot t072-04.png
+run 1
+run 1
+shot t072-06.png
+run 1
+run 1
+shot t072-08.png
+run 1
+run 1
+shot t072-10.png
+run 1
+run 1
+shot t072-12.png
+run 1
+run 1
+shot t072-14.png
+run 1
+run 1
+shot t072-16.png
+run 1
+run 1
+shot t072-18.png
+run 1
+run 1
+shot t072-20.png
+run 1
+run 1
+shot t072-22.png
+run 1
+run 1
+shot t072-24.png
+run 1
+run 1
+shot t072-26.png
+run 1
+run 1
+shot t072-28.png
+run 1
+run 1
+shot t072-30.png
+run 1
+run 1
+shot t072-32.png
+run 1
+run 1
+shot t072-34.png
+run 1
+run 1
+shot t072-36.png
+run 1
+run 1
+shot t072-38.png
+run 1
+run 1
+shot t072-40.png
+run 1
+run 1
+shot t072-42.png
+run 1
+run 1
+shot t072-44.png
+run 1
+run 1
+shot t072-46.png
+run 1
+run 1
+shot t072-48.png
+run 1
+run 1
+shot t072-50.png
+run 1
+run 1
+shot t072-52.png
+run 1
+run 1
+shot t072-54.png
+run 1
+run 1
+shot t072-56.png
+run 1
+run 1
+shot t072-58.png
+run 1
+run 1
+shot t072-60.png
+run 1
+run 1
+shot t072-62.png
+run 1
+run 1
+shot t072-64.png
+run 1
+run 1
+shot t072-66.png
+run 1
+run 1
+shot t072-68.png
+run 1
+run 1
+shot t072-70.png
+run 1
+run 1
+shot t072-72.png
+run 1
+run 1
+shot t072-74.png
+run 1
+run 1
+shot t072-76.png
+run 1
+run 1
+shot t072-78.png
+run 1
+run 1
+shot t072-80.png
+run 1
+run 1
+shot t072-82.png
+run 1
+run 1
+shot t072-84.png
+run 1
+run 1
+shot t072-86.png
+run 1
+run 1
+shot t072-88.png
+run 1
+run 1
+shot t072-90.png
+run 1
+run 1
+shot t072-92.png
+run 1
+run 1
+shot t072-94.png
+run 1
+run 1
+shot t072-96.png
+run 1
+run 1
+shot t072-98.png
+run 1
+run 1
+shot t072-100.png
+run 1
+run 1
+shot t072-102.png
+run 1
+run 1
+shot t072-104.png
+run 1
+run 1
+shot t072-106.png
+run 1
+run 1
+shot t072-108.png
+run 1
+run 1
+shot t072-110.png
+run 1
+run 38
+run 7 8
+run 150
+run 7 8
+run 150

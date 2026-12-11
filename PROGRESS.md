@@ -205,9 +205,14 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - Staged English text for both actor variants of the Japanese no-usable-move message. Both records passed byte-scope tests; 16 native mGBA opening frames matched the unmodified public preview. The battle scene itself still needs live proof. [Source and test notes](src/no-move-caption/README.md).
 - The clean ROM and public preview were recovered. The exact late development build and upper-ridge battery are still needed to resume the Twin Peaks replay. The public preview is unchanged.
 
+## No move: battle display and recovery replay
+
+- Both names and the narrower English suffix were captured in a native mGBA renderer fixture. The real depleted-move trigger still needs a gameplay test. [Screenshots and test source](src/no-move-battle-qa/README.md).
+- Rebuilt the adapter-free opening from power-on through Giant Crab to a native Middlesouth save. The unmodified preview and spacing candidate matched on the native save and cold Continue. The fitted caption also passed the continued opening segment. Twin Peaks is not yet recovered.
+
 ## Next milestone step
 
-Restore the exact Twin Peaks test inputs, verify the caption live, clear both fight phases, and confirm the reward and story handoff.
+Restore the late Twin Peaks build and save, verify the actual depleted-move trigger there, then clear both fights and confirm the reward and story handoff.
 
 ## Updating this tracker
 
