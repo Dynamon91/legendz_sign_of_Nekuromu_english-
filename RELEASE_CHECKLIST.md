@@ -67,7 +67,8 @@ Finish the game first. Keep the current public preview unchanged while translati
 - ✅ **Dragon's Den boss:** Phoenix victory, award scene, Dino’s ferry handoff, and cold clearance verified. [Evidence](src/volcano-counter/README.md).
 - ✅ **Delmaiden ferry:** No and Yes verified, with cold Continue in Marinova. [Evidence](src/delmaiden-ferry/README.md).
 - ✅ **Island Cave and Jogjaga Islands:** temple handoff, native cave passage, both banner cleanups, and cold Continue verified. [Evidence](src/island-cave-jogjaga/README.md).
-- ⬜ **Next campaign route:** reach Fisha and verify entry to Small Cave.
+- ✅ **Fisha Village and Small Shrine:** Elder clue, adapter-free entry, English banners, and cold Continue verified. [Evidence](src/fisha-small-shrine/README.md).
+- ⬜ **Next campaign route:** clear the Small Shrine encounter and verify the ferry handoff to Daraos.
 
 - ✅ **Dragon’s Den chests:** English HP Essence and Fire Crystal captions, cold inventory checks, and matched save exports. [Evidence](src/dragons-den-chests/README.md).
 

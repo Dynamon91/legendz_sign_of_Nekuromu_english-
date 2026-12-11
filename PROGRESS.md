@@ -166,9 +166,14 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - ✅ Verified Mia and Leila’s Wind Dragon King handoff, the native Island Cave passage, and adapter-free cold Continue on the Jogjaga shore.
 - ✅ Cleaned both arrival subtitles, preserving the existing English. [Screenshots and controller replays](src/island-cave-jogjaga/README.md).
 
+## Fisha Village and Small Shrine
+
+- ✅ Verified the adapter-free walk from Jogjaga to Fisha, the Elder’s clue, and entry and cold Continue at Small Shrine.
+- ✅ Aligned both English arrival titles with the script and removed duplicate Japanese subtitles. [Native screenshots and controller replays](src/fisha-small-shrine/README.md).
+
 ## Next milestone step
 
-Reach Fisha Village and verify the route into Small Cave.
+Clear the Small Shrine encounter without the adapter and verify the ferry handoff to Daraos.
 
 ## Updating this tracker
 
