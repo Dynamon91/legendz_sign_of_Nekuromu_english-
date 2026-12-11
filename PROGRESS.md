@@ -235,9 +235,13 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - Cold-continued at Agadia's entrance, defeated three Hellhounds and Chimera with ordinary controls, and cold-continued at the Chief's house on the final recovery build.
 - Restored the Chief's English nameplate and battle item Help. A separate live Chimera replay verified the English Flame Card caption and reward persistence. Drops vary across runs. [Replays and screenshots](src/agadia-recovery/README.md).
 
+## Recovered Volcanic Path route
+
+- Returned from Agadia to Mia, verified the assignment and Triton's handoff, cleared Salamander, and cold-continued inside Volcanic Path. Reapplied the two-byte duplicate subtitle cleanup. [Replays and screenshots](src/volcano-recovery/README.md).
+
 ## Next milestone step
 
-Report to Mia, verify Triton's eastern-volcano handoff, and save at the volcanic passage.
+Cross the inner cavern and verify Nezad's arrival and the Elder's conversation.
 
 ## Updating this tracker
 
