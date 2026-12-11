@@ -215,9 +215,14 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - Crossed the shallows on the rebuilt campaign and cold-continued inside Seaside Path. Matched saves verified the clean English arrival banner does not change progress.
 - Restored the English attack notice in a real Wisp battle. Both builds earned 16 XP and wrote identical saved games. The new checkpoint still does not verify the actual depleted-move trigger. [Replays and screenshots](src/seaside-recovery/README.md).
 
+## Recovered Marinova ferry route
+
+- Crossed the remaining Seaside Path rooms, reached Midden Village, and followed Feel and Leila's handoff. No stayed at the dock and Yes reached Marinova Harbor. The two boarding runs wrote identical native saves and the final build cold-continued at the harbor.
+- Restored the existing English-only arrival banners on this recovered test build. [Replays and screenshots](src/marinova-recovery/README.md).
+
 ## Next milestone step
 
-Cross the remaining cave rooms to the village and ferry on the recovered campaign, while rebuilding the Twin Peaks test inputs.
+Reach the Marinova temple, verify Mia's handoff and reopen the Rockwall Cave route on the recovered campaign.
 
 ## Updating this tracker
 

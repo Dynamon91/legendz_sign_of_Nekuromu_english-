@@ -75,6 +75,7 @@ Finish the game first. Keep the current public preview unchanged while translati
 - ✅ **Twin Peaks encounter and retry:** Harpy summons Shiron without the adapter; defeat cold-continues in Mydous. The element chart and V Drive caption are in English. [Evidence](src/shiron-harpy/README.md).
 - ⬜ **Depleted-move caption:** both native actor variants captured in a separate renderer test; genuine depleted-move trigger and late-build integration remain open. [Test notes and screenshots](src/no-move-battle-qa/README.md).
 - ✅ **Recovered Seaside Path:** verified the native shallows route, clean arrival, matched saves, and Wisp's 16 XP with the restored English attack notice. [Evidence](src/seaside-recovery/README.md).
+- ✅ **Recovered Marinova ferry:** cleared the cave route, tested both ferry choices, restored two arrival banners and cold-continued at Marinova Harbor. [Evidence](src/marinova-recovery/README.md).
 - ⬜ **Next campaign route:** restore the exact late development build and native Twin Peaks battery, clear both phases, verify the reward and confirm the post-victory return.
 
 - ✅ **Dragon’s Den chests:** English HP Essence and Fire Crystal captions, cold inventory checks, and matched save exports. [Evidence](src/dragons-den-chests/README.md).

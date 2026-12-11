@@ -1,0 +1,511 @@
+battery @SEASIDE_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot cold-cave.png
+run 190 6
+run 190 5
+run 60 6
+run 5 4
+run 15 6
+run 5 4
+run 15 6
+run 130
+run 125
+run 150 5,6
+run 125 5,7
+run 190
+run 125 5
+run 120
+shot cave-crab.png
+run 650
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 293
+shot cleared.png
+run 125 5
+run 255
+run 165 5
+run 140
+run 190 6
+run 130
+shot side-room.png
+run 37 5,6
+run 9
+run 37 5,6
+run 9
+run 37 5,7
+run 9
+run 37 5
+run 9
+run 40 4
+run 120
+run 95 5
+run 100
+shot outside-cave.png
+run 500
+run 48 5
+run 7
+run 48 5
+run 7
+run 48 5
+run 7
+run 48 5,6
+run 7
+run 48 4
+run 7
+run 48 5,6
+run 7
+run 550
+shot encounter.png
+run 7 8
+run 125
+shot fight-00.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot fight-05.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot fight-09.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot fight-13.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot fight-19.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot fight-25.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot fight-30.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot fight-40.png
+shot cliff-victory.png
+run 48 5,6
+run 7
+run 48 6
+run 7
+run 48 5,6
+run 7
+run 48 4,6
+run 7
+run 55 5
+run 100
+shot village-banner.png
+run 500
+shot village-field.png
+run 160 4,6
+run 20 4
+run 5
+run 7 8
+run 75
+shot first.png
+run 80 4
+run 15 6
+run 5
+run 7 8
+run 155
+shot feel.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 125 4,6
+run 130
+run 22 4,6
+run 5
+run 7 8
+run 160
+run 7 8
+run 140
+run 7 8
+run 140
+run 7 8
+run 125
+shot leila-0.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot leila-38.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot leila-45.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 140 5,7
+run 122
+run 170 5
+run 95 6
+run 23 5,6
+run 5
+run 7 8
+run 150
+shot ferry.png
+run 7 8
+run 160
+run 7 6
+run 15
+run 7 8
+run 160
+shot ferry-choice.png
+run 7 6
+run 30
+shot ferry-yes-cursor.png
+run 7 8
+run 170
+shot ferry-accepted.png
+run 7 8
+run 125
+run 780
+shot harbor-banner.png
+run 270
+run 125
+run 7 8
+run 125
+shot harbor-0.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot harbor-5.png
+run 7 8
+run 125
+run 7 8
+run 125
+shot harbor-field.png
+run 190
+run 7 3
+run 155
+run 220
+run 7 3
+run 180
+shot harbor-menu.png
+run 7 5
+run 48
+run 7 5
+run 50
+run 7 8
+run 180
+shot save-prompt.png
+run 7 8
+run 775
+shot game-saved.png
+savebattery harbor.sav
