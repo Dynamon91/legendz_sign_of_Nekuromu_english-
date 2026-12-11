@@ -244,9 +244,14 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - Crossed the remaining cavern, reached Nezad, heard the Elder's account, and verified the fleeing Dwarf sighting. The final save cold-continued beside the eastern house. Restored the English arrival, Elder nameplate, and Geyser subtitle cleanup.
 - Checked the English Wind follow-up caption in a natural Harpy battle. [Replays and screenshots](src/nezad-recovery/README.md).
 
+## Recovered Dwarf victory and Desert Path
+
+- Defeated the Dwarf without the adapter, earned 28 XP, reached level 7 and cold-continued at Desert Path.
+- Checked all four observed Dwarf drops and six restored English level-up labels at native resolution. Cleaned duplicate route and battle subtitles. [Replays and screenshots](src/desert-path-recovery/README.md).
+
 ## Next milestone step
 
-Pursue the Dwarf, verify the victory reward, and save at Desert Path.
+Cross Desert Path, verify the cavern encounter, and reach Dwarf's Mine.
 
 ## Updating this tracker
 

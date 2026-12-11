@@ -1,0 +1,56 @@
+load @BATTLE_QA_STATE@
+run 1
+run 7 8
+run 130
+run 7 8
+run 1450
+shot r-001.png
+load @BATTLE_QA_STATE@
+run 4
+run 7 8
+run 130
+run 7 8
+run 1450
+shot r-004.png
+load @BATTLE_QA_STATE@
+run 9
+run 7 8
+run 130
+run 7 8
+run 1450
+shot r-009.png
+load @BATTLE_QA_STATE@
+run 17
+run 7 8
+run 130
+run 7 8
+run 1450
+shot r-017.png
+load @BATTLE_QA_STATE@
+run 26
+run 7 8
+run 130
+run 7 8
+run 1450
+shot r-026.png
+load @BATTLE_QA_STATE@
+run 40
+run 7 8
+run 130
+run 7 8
+run 1450
+shot r-040.png
+load @BATTLE_QA_STATE@
+run 77
+run 7 8
+run 130
+run 7 8
+run 1450
+shot r-077.png
+load @BATTLE_QA_STATE@
+run 103
+run 7 8
+run 130
+run 7 8
+run 1450
+shot r-103.png

@@ -1,0 +1,436 @@
+battery @NEZAD_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+run 7 3
+run 180
+shot hp-before.png
+run 7 5
+run 52
+run 7 8
+run 190
+shot inventory.png
+run 7 8
+run 160
+shot use.png
+run 7 8
+run 160
+shot target.png
+run 7 8
+run 160
+shot after.png
+run 7 0
+run 90
+run 7 0
+run 130
+shot healed-field.png
+run 175 5,7
+run 140
+run 110 5
+run 125
+run 120 5,7
+run 125
+run 190 5
+run 190 5
+run 70 6
+run 90 5
+run 30 7
+run 18 5,7
+run 7 8
+run 170
+shot short-ask.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot battle.png
+run 220
+shot ready.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p-02.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p-04.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p-06.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p-08.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p-10.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p-12.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p-14.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p-16.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p-18.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p-20.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p-22.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p-24.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p-26.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p-28.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p-30.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p-32.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p-34.png
+run 12
+shot r-01.png
+run 12
+shot r-02.png
+run 12
+shot r-03.png
+run 12
+shot r-04.png
+run 12
+shot r-05.png
+run 12
+shot r-06.png
+run 12
+shot r-07.png
+run 12
+shot r-08.png
+run 12
+shot r-09.png
+run 12
+shot r-10.png
+run 12
+shot r-11.png
+run 12
+shot r-12.png
+run 12
+shot r-13.png
+run 12
+shot r-14.png
+run 12
+shot r-15.png
+run 12
+shot r-16.png
+run 12
+shot r-17.png
+run 12
+shot r-18.png
+run 12
+shot r-19.png
+run 12
+shot r-20.png
+run 12
+shot r-21.png
+run 12
+shot r-22.png
+run 12
+shot r-23.png
+run 12
+shot r-24.png
+run 12
+shot r-25.png
+run 12
+shot r-26.png
+run 12
+shot r-27.png
+run 12
+shot r-28.png
+run 12
+shot r-29.png
+run 12
+shot r-30.png
+run 12
+shot r-31.png
+run 12
+shot r-32.png
+run 12
+shot r-33.png
+run 12
+shot r-34.png
+run 12
+shot r-35.png
+run 12
+shot r-36.png
+run 12
+shot r-37.png
+run 12
+shot r-38.png
+run 12
+shot r-39.png
+run 12
+shot r-40.png
+run 12
+shot r-41.png
+run 12
+shot r-42.png
+run 12
+shot r-43.png
+run 12
+shot r-44.png
+run 12
+shot r-45.png
+run 12
+shot r-46.png
+run 12
+shot r-47.png
+run 12
+shot r-48.png
+run 12
+shot r-49.png
+run 12
+shot r-50.png
+run 12
+shot r-51.png
+run 12
+shot r-52.png
+run 12
+shot r-53.png
+run 12
+shot r-54.png
+run 12
+shot r-55.png
+run 12
+shot r-56.png
+run 12
+shot r-57.png
+run 12
+shot r-58.png
+run 12
+shot r-59.png
+run 12
+shot r-60.png
+run 12
+shot r-61.png
+run 12
+shot r-62.png
+run 12
+shot r-63.png
+run 12
+shot r-64.png
+run 12
+shot r-65.png
+run 12
+shot r-66.png
+run 12
+shot r-67.png
+run 12
+shot r-68.png
+run 14
+shot r-01.png
+run 14
+shot r-02.png
+run 14
+shot r-03.png
+run 14
+shot r-04.png
+run 14
+shot r-05.png
+run 14
+shot r-06.png
+run 14
+shot r-07.png
+run 14
+shot r-08.png
+run 14
+shot r-09.png
+run 14
+shot r-10.png
+run 14
+shot r-11.png
+run 14
+shot r-12.png
+run 14
+shot r-13.png
+run 14
+shot r-14.png
+run 14
+shot r-15.png
+run 14
+shot r-16.png
+run 14
+shot r-17.png
+run 14
+shot r-18.png
+run 14
+shot r-19.png
+run 14
+shot r-20.png
+run 14
+shot r-21.png
+run 14
+shot r-22.png
+run 14
+shot r-23.png
+run 14
+shot r-24.png
+run 14
+shot r-25.png
+run 14
+shot r-26.png
+run 14
+shot r-27.png
+run 14
+shot r-28.png
+run 14
+shot r-29.png
+run 14
+shot r-30.png
+run 14
+shot r-31.png
+run 14
+shot r-32.png
+run 14
+shot r-33.png
+run 14
+shot r-34.png
+run 7 8
+run 130
+shot s-01.png
+run 7 8
+run 130
+shot s-02.png
+run 7 8
+run 130
+shot s-03.png
+run 7 8
+run 130
+shot s-04.png
+run 7 8
+run 130
+shot s-05.png
+run 7 8
+run 130
+shot s-06.png
+run 7 8
+run 130
+shot s-07.png
+run 7 8
+run 130
+shot s-08.png
+run 7 8
+run 130
+shot s-09.png
+run 7 8
+run 130
+shot s-10.png
+run 7 8
+run 130
+shot s-11.png
+run 7 8
+run 130
+shot s-12.png
+run 7 8
+run 130
+shot s-13.png
+run 7 8
+run 130
+shot s-14.png
+run 7 8
+run 130
+shot s-15.png
+run 7 8
+run 130
+shot s-16.png
+run 7 8
+run 130
+shot s-17.png
+run 7 8
+run 130
+shot s-18.png
+run 7 8
+run 130
+shot s-19.png
+run 7 8
+run 130
+shot s-20.png
+run 7 8
+run 130
+shot s-21.png
+run 7 8
+run 130
+shot s-22.png
+run 85 7
+run 125
+shot path.png
+run 340
+shot field.png
+run 7 3
+run 180
+shot menu.png
+run 7 5
+run 50
+run 7 8
+run 175
+shot items.png
+run 7 0
+run 125
+run 7 5
+run 50
+run 7 8
+run 180
+run 7 8
+run 775
+shot saved.png
+savebattery result.sav

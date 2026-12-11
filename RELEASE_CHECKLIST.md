@@ -81,6 +81,8 @@ Finish the game first. Keep the current public preview unchanged while translati
 - ✅ **Recovered Agadia and Chimera:** verified three Hellhounds, Chimera, the Chief's clue and cold Continue. Restored battle Help and verified the Flame Card ticker in a separate encounter replay. [Evidence](src/agadia-recovery/README.md).
 - ✅ **Recovered Volcanic Path:** verified Mia's assignment, Triton's handoff, Salamander, the English-only arrival, and native cold Continue inside the cavern. [Evidence](src/volcano-recovery/README.md).
 - ✅ **Recovered Nezad:** cave crossing, English arrival and Elder nameplate, fleeing Dwarf sighting, and native cold Continue verified. Wind follow-up was checked in a separate live encounter. [Evidence](src/nezad-recovery/README.md).
+- ✅ **Recovered Dwarf victory and Desert Path:** adapter-free victory, four English reward captions, six readable level-up labels, and native cold Continue verified. [Evidence](src/desert-path-recovery/README.md).
+- ⬜ **Next recovered route:** cross Desert Path, verify the cavern encounter, and reach Dwarf's Mine.
 - ⬜ **Next campaign route:** restore the exact late development build and native Twin Peaks battery, clear both phases, verify the reward and confirm the post-victory return.
 
 - ✅ **Dragon’s Den chests:** English HP Essence and Fire Crystal captions, cold inventory checks, and matched save exports. [Evidence](src/dragons-den-chests/README.md).
