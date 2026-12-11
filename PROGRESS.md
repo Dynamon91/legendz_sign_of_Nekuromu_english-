@@ -269,9 +269,14 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - Defeated Wyvern with level-7 Ally using Earth Core, healing items, and Claw. Earned 44 XP and a Fire Crystal. The Dwarf agreed to return the food; the reward survived cold Continue and the exit to the tan cavern was verified.
 - Restored Fire Crystal and Shift Element captions and the native defeat message. [Replays and screenshots](src/wyvern-victory-recovery/README.md).
 
+## Recovered Ancient City arrival and fire scene
+
+- Left the mine, crossed Kalahari East and cold-continued inside Ancient City with the Fire Crystal retained. The corrected arrival banner matches the map.
+- Replayed the fire scene and started Wisp without the adapter. Removed duplicate Japanese from the Fortress and Lava battle banners. [Replays and screenshots](src/ancient-city-recovery/README.md).
+
 ## Next milestone step
 
-Leave the mine, enter Ancient City, and verify its arrival banner and the fire scene.
+Defeat Wisp and follow its clue toward Gray Cave.
 
 ## Updating this tracker
 

@@ -1,0 +1,263 @@
+battery @WYVERN_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot reopen.png
+run 260 5,7
+run 120
+shot pivot.png
+run 610
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 590
+run 610
+shot flee-1.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 760
+shot flee-2.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 760
+shot flee-3.png
+run 150 5
+run 120
+shot onward.png
+run 75 5,7
+run 475
+shot t1.png
+run 95 5
+run 475
+shot t2.png
+run 73 6
+run 45
+shot r3a.png
+run 25 5
+run 535
+shot r3b.png
+run 128 5,6
+run 440
+shot r2a.png
+run 25 7
+run 490
+shot r2b.png
+run 145 5,6
+run 120
+run 25 5
+run 120
+run 170 5,7
+run 120
+run 720
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 1150
+run 150 5,7
+run 120
+run 110 4,7
+run 120
+run 150 4
+run 120
+run 35 4,7
+run 120
+shot back3.png
+run 57 4
+run 212 4,6
+run 450
+shot b32.png
+run 20 5
+run 45
+shot b33.png
+run 85 6
+run 500
+shot b34.png
+run 16 7
+run 30 4
+run 500
+shot turn2.png
+run 21 6
+run 525
+shot b2goal.png
+run 49 4,7
+run 510
+shot ropeback.png
+run 80 4
+run 510
+shot ropeback2.png
+run 89 5,6
+run 21 5
+run 525
+shot wardgoal.png
+run 190 5
+run 480
+shot ward-south.png
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 1500
+shot ward-fled.png
+run 160 4
+run 120
+run 160 5,6
+run 120
+shot wardgoal.png
+run 190 5
+run 480
+shot ward-south.png
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 1500
+shot ward-fled.png
+run 155 5
+run 520
+shot ward-end.png
+run 7 7
+run 525
+shot startmine2.png
+run 85 5,7
+run 130 7
+run 85 4,7
+run 160 7
+run 490
+shot topmine.png
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 1350
+run 190 4,7
+run 120
+shot g-flee.png
+run 15 5,7
+run 500
+shot g-ropa.png
+run 30 7
+run 525
+shot g-7.png
+run 140 5
+run 500
+shot n1.png
+run 165 5,6
+run 500
+shot n2.png
+run 500
+shot east.png
+run 120 4,6
+run 500
+shot east2.png
+run 220 4
+run 500
+shot east3.png
+run 220 7
+run 450
+shot out-7.png
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 1500
+shot out-flee.png
+run 190 4,7
+run 500
+shot out4.png
+run 130 4,6
+run 500
+shot outturn-4,6.png
+run 220 7
+run 480
+shot outsand.png
+run 220 5,7
+run 520
+shot outsand2.png
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 1500
+shot sandf.png
+run 220 7
+run 520
+shot day1.png
+run 180 5,7
+run 520
+shot day2.png
+run 75 4
+shot gate.png
+run 55
+run 65
+shot arrival.png
+run 300
+shot field.png
+run 180 4,7
+run 120
+run 180 6
+run 120
+run 160 4
+run 120
+run 230 7
+run 120
+run 720
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 920
+run 230 5,7
+run 120
+run 230 7
+run 120
+run 135 5,7
+run 120
+run 48 5
+run 120
+run 14 7
+run 60
+shot outside-monument.png
+run 75 4
+run 120
+shot city-banner.png
+run 300
+shot city-field.png
+run 7 3
+run 185
+shot location.png
+run 7 5
+run 50
+run 7 8
+run 175
+shot inventory.png
+run 7 0
+run 125
+run 7 5
+run 50
+run 7 8
+run 190
+shot save-confirm.png
+run 7 8
+run 775
+shot saved.png
+savebattery result.sav
