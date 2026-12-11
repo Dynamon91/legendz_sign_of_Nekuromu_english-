@@ -161,9 +161,14 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 - ✅ Verified the full adapter-free walk back from Volcano’s chamber, both ferry choices, Dino’s temple handoff, and cold Continue in the Marinova market. [Screenshots and controller replays](src/delmaiden-ferry/README.md).
 
+## Island Cave and Jogjaga Islands
+
+- ✅ Verified Mia and Leila’s Wind Dragon King handoff, the native Island Cave passage, and adapter-free cold Continue on the Jogjaga shore.
+- ✅ Cleaned both arrival subtitles, preserving the existing English. [Screenshots and controller replays](src/island-cave-jogjaga/README.md).
+
 ## Next milestone step
 
-Meet Leila at the Marinova temple and verify the Island Cave gate.
+Reach Fisha Village and verify the route into Small Cave.
 
 ## Updating this tracker
 

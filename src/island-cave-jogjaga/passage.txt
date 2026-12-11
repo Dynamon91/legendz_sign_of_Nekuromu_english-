@@ -1,0 +1,183 @@
+battery @BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot seed.png
+run 180 4
+run 150 4,6
+run 120 4
+run 100 4
+run 180 4,6
+run 220
+run 150 4
+run 100 5,6
+run 75 4
+run 7 8
+run 240
+shot mia.png
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+shot wind-king.png
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+shot mydous.png
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+shot fisha.png
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+run 7 8
+run 235
+run 240 5,7
+run 200 5,7
+run 180
+run 200 5,7
+run 130 5
+run 180
+run 180 5,7
+run 130 5
+run 200
+run 230 5
+run 220 5
+run 320 5,6
+shot swamp.png
+run 480
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 270 5,6
+run 42 7
+run 8
+run 42 4,6
+run 8
+run 44 4,6
+run 8
+run 42 5
+run 8
+run 44 5
+run 8
+run 42 5,7
+run 8
+run 44 5,7
+run 8
+run 42 5
+run 8
+run 44 5
+run 8
+run 42 5
+run 8
+run 44 5
+run 8
+run 220 6
+run 220 5
+run 450
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 240 5
+run 42 6
+run 120 5
+run 160 5,7
+shot shore.png
+run 100 7
+shot cave-fade.png
+run 70
+shot cave.png
+run 150
+run 180 7
+run 7 8
+run 210
+run 100 7
+run 7 8
+run 210
+shot guard.png
+run 7 8
+run 235
+shot fisha-guard.png
+run 7 8
+run 235
+shot guard-cleared.png
+run 120 7
+run 40
+shot jogjaga.png
+run 380
+run 7 3
+run 180
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+run 7 8
+run 775
+shot saved.png
+savebattery jogjaga.sav
