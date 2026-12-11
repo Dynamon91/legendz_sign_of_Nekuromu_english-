@@ -1,0 +1,22 @@
+battery @LIGHTHOUSE_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot cold.png
+run 7 3
+run 180
+run 7 5
+run 55
+run 7 8
+run 200
+run 7 7
+run 195
+run 7 5
+run 55
+run 7 5
+run 55
+shot cold-proof.png

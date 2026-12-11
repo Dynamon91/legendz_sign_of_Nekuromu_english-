@@ -1,0 +1,928 @@
+battery @ROCKWALL_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot cave-entry.png
+run 190 6
+run 120
+run 190 5
+run 120
+run 190 5,7
+run 120
+shot fight-one.png
+run 650
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 293
+run 190 5,7
+run 120
+run 190 5,6
+run 120
+run 190 5,7
+run 120
+run 190 5
+run 120
+shot fight-two.png
+run 650
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 293
+run 125 5,7
+run 120
+run 190 5
+run 120
+run 190 5,7
+run 120
+run 190 5,6
+run 120
+run 190 6
+run 120
+shot fight-three.png
+run 650
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 118
+run 7 8
+run 293
+run 190 5,6
+run 120
+run 190 5
+run 120
+run 190 5,7
+run 120
+run 125 6
+run 130
+run 125
+run 7 3
+run 180
+run 7 5
+run 48
+run 7 8
+run 180
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 0
+run 180
+run 7 0
+run 130
+run 12 6
+run 5
+run 7 8
+run 155
+shot centaur-ready.png
+run 7 0
+run 210
+shot back.png
+run 7 4
+run 60
+shot cursor.png
+run 7 8
+run 180
+shot item.png
+run 7 8
+run 550
+shot summary.png
+run 500
+shot menu.png
+run 7 8
+run 127
+run 7 8
+run 127
+run 7 8
+run 127
+run 7 8
+run 127
+shot step-4.png
+run 7 8
+run 127
+run 7 8
+run 127
+run 7 8
+run 127
+run 7 8
+run 127
+shot step-8.png
+run 7 8
+run 127
+run 7 8
+run 127
+run 7 8
+run 127
+run 7 8
+run 127
+shot step-12.png
+run 7 8
+run 127
+run 7 8
+run 127
+run 7 8
+run 127
+run 7 8
+run 127
+shot step-16.png
+run 7 8
+run 127
+run 7 8
+run 127
+run 7 8
+run 127
+run 7 8
+run 127
+shot step-20.png
+run 7 8
+run 127
+run 7 8
+run 127
+run 7 8
+run 127
+run 7 8
+run 127
+shot step-24.png
+run 7 8
+run 127
+run 7 8
+run 127
+run 7 8
+run 127
+run 7 8
+run 127
+shot step-28.png
+run 7 8
+run 127
+run 7 8
+run 127
+run 7 8
+run 127
+run 7 8
+run 127
+shot step-32.png
+run 7 8
+run 127
+run 7 8
+run 127
+run 7 8
+run 127
+run 7 8
+run 127
+shot step-36.png
+run 190 5,6
+run 120
+shot a.png
+run 190 5
+run 120
+shot b.png
+run 190 5,7
+run 120
+shot c.png
+run 125 6
+run 130
+shot d.png
+run 75 5
+run 180
+shot deep-cave.png
+run 145 6
+run 615
+shot intro.png
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+shot step-6.png
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+shot step-12.png
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+shot step-18.png
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+shot step-24.png
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+shot step-30.png
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+run 7 8
+run 135
+shot step-36.png
+run 43 5,6
+run 9
+run 43 5
+run 9
+run 43 5
+run 9
+run 43 5
+run 9
+run 43 7
+run 9
+run 35 5
+run 120
+run 145 5,7
+run 15
+run 70 6
+run 25
+shot centaur-approach.png
+run 12 6
+run 20
+run 7 8
+run 155
+shot intro.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot centaur-turn-10.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot centaur-turn-18.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot centaur-turn-32.png
+run 7 8
+run 130
+shot p00.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p02.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p04.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p06.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p08.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p10.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p12.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p14.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p16.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p18.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p20.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p22.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p24.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p26.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p28.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p30.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p32.png
+run 7 8
+run 130
+run 7 8
+run 130
+shot p34.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 7
+run 65
+shot decline.png
+run 7 8
+run 160
+run 7 8
+run 130
+shot t-01.png
+run 7 8
+run 130
+shot t-02.png
+run 7 8
+run 130
+shot t-03.png
+run 7 8
+run 130
+shot t-04.png
+run 7 8
+run 130
+shot t-05.png
+run 7 8
+run 130
+shot t-06.png
+run 7 8
+run 130
+shot t-07.png
+run 7 8
+run 130
+shot t-08.png
+run 7 8
+run 130
+shot t-09.png
+run 7 6
+run 50
+shot yes-cursor.png
+run 7 8
+run 170
+shot accepted.png
+run 7 8
+run 170
+shot after-0.png
+run 7 8
+run 170
+run 7 8
+run 170
+run 7 8
+run 170
+shot after-3.png
+run 7 8
+run 170
+run 7 8
+run 170
+run 7 8
+run 170
+shot after-6.png
+run 350
+run 7 3
+run 190
+shot menu.png
+run 7 5
+run 50
+run 7 8
+run 190
+shot bag.png
+run 7 7
+run 200
+shot key-list.png
+run 7 5
+run 50
+run 7 5
+run 50
+shot proof-item.png
+run 7 0
+run 180
+run 7 0
+run 180
+run 7 3
+run 180
+run 7 5
+run 48
+run 7 5
+run 50
+run 7 8
+run 180
+shot save-prompt.png
+run 7 8
+run 775
+shot saved.png
+savebattery lighthouse.sav

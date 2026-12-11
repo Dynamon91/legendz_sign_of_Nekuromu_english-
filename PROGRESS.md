@@ -225,9 +225,14 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - Verified Mia's temple audience and Proof of the Saga assignment, restored Mia's nameplate and the Rockwall arrival banner, and cold-continued inside the cave.
 - Replayed a natural Undine fight and opened the Spirit Dew chest. The English field reward displayed correctly and the matched chest replays produced identical saves. The item stayed in inventory after restart. The recovery build can now be recreated with one checked command. [Source, screenshots and replays](src/rockwall-recovery/README.md).
 
+## Recovered Centaur and Triton route
+
+- Defeated Centaur without the adapter. The Centaur Arrow remained in Key Items as Proof of the Saga after a full Lighthouse restart.
+- Mia accepted the Proof; Triton blocked the road beforehand and let the party through afterward. A native save just past Triton cold-continued. The battle Items list, Odo and Messenger received scoped English corrections. [Replays and screenshots](src/centaur-recovery/README.md).
+
 ## Next milestone step
 
-Reach Centaur, verify the Proof of the Saga reward, and check Mia's hand-in and the road to Agadia.
+Finish the Agadia approach and cold-continue in the village on the recovered campaign.
 
 ## Updating this tracker
 

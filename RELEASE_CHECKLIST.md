@@ -77,6 +77,7 @@ Finish the game first. Keep the current public preview unchanged while translati
 - ✅ **Recovered Seaside Path:** verified the native shallows route, clean arrival, matched saves, and Wisp's 16 XP with the restored English attack notice. [Evidence](src/seaside-recovery/README.md).
 - ✅ **Recovered Marinova ferry:** cleared the cave route, tested both ferry choices, restored two arrival banners and cold-continued at Marinova Harbor. [Evidence](src/marinova-recovery/README.md).
 - ✅ **Recovered Rockwall Cave:** verified Mia's audience, adapter-free cave entry, the English Spirit Dew chest, and cold Continue. [Evidence](src/rockwall-recovery/README.md).
+- ✅ **Recovered Centaur and Triton's gate:** Centaur victory, the Proof after restart, Mia's hand-in, closed/open gate, and a cold road save passed. Agadia Village arrival remains open. [Evidence](src/centaur-recovery/README.md).
 - ⬜ **Next campaign route:** restore the exact late development build and native Twin Peaks battery, clear both phases, verify the reward and confirm the post-victory return.
 
 - ✅ **Dragon’s Den chests:** English HP Essence and Fire Crystal captions, cold inventory checks, and matched save exports. [Evidence](src/dragons-den-chests/README.md).
