@@ -1,0 +1,139 @@
+battery @BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+run 8 3
+run 180
+run 8 8
+run 210
+run 8 5
+run 45
+run 8 5
+run 45
+run 8 8
+run 210
+run 8 5
+run 55
+run 8 8
+run 210
+run 8 8
+run 210
+run 8 2
+run 210
+run 8 8
+run 210
+shot equipped.png
+run 8 0
+run 80
+run 8 0
+run 80
+run 8 0
+run 80
+run 8 0
+run 240
+run 8 0
+run 160
+run 180 4
+run 180 4,7
+run 160 4,7
+run 8 4,7
+run 8 8
+run 210
+shot harpy-intro.png
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+shot calls-shiron.png
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+shot enters-battle.png
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 180
+run 8 5
+run 60
+run 8 8
+run 210
+run 8 7
+run 60
+run 8 8
+run 1050
+run 8 8
+run 210
+shot v-drive-selected.png
+run 8 8
+run 210
+shot v-drive-cast.png
+run 440
+run 250
+run 8 5
+run 60
+run 8 8
+run 210
+run 8 7
+run 60
+run 8 8
+run 1050
+run 8 8
+run 210
+run 8 8
+run 650
+run 250
+shot shiron-remaining.png
+run 8 5
+run 60
+run 8 8
+run 210
+run 8 7
+run 60
+run 8 8
+run 1050
+run 8 8
+run 210
+run 8 8
+run 650
+run 250
+shot harpy-phase.png

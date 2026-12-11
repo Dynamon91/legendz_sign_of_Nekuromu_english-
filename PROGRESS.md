@@ -194,9 +194,15 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - ✅ Preserved the English arrival title, removed the duplicate Japanese subtitle, and verified the already-English Spirit Dew chest.
 - ✅ Verified climbing three ropes and cold Continue on the upper ridge. [Screenshots and controller replays](src/riverside-twin-peaks/README.md).
 
+## Shiron and Harpy at Twin Peaks
+
+- ✅ Verified the Harpy encounter starts without the adapter. V Drive cleared Shiron on the chart build and reached Harpy’s second phase.
+- ✅ Verified defeat returns to Mydous and cold Continue works. Translated the element chart and V Drive announcement. [Screenshots and controller replays](src/shiron-harpy/README.md).
+- ⬜ Harpy victory, the reward and the post-victory story handoff remain open.
+
 ## Next milestone step
 
-Follow Harpy across the upper ridge, verify the encounter and its reward, then confirm the return to Mydous.
+Resupply or verify a sustainable skill loadout, clear both phases, and confirm the post-victory handoff.
 
 ## Updating this tracker
 

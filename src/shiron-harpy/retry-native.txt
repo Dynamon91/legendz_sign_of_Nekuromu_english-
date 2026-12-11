@@ -1,0 +1,153 @@
+battery @BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+run 180 4
+run 180 4,7
+run 160 4,7
+run 8 4,7
+run 8 8
+run 210
+shot harpy-intro.png
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+shot calls-shiron.png
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+shot enters-battle.png
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+shot shiron-attack.png
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+shot returned.png
+run 8 8
+run 250
+shot retry-ready.png
+run 7 3
+run 180
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+shot confirm.png
+run 7 8
+run 775
+shot saved.png
+savebattery result.sav

@@ -72,7 +72,8 @@ Finish the game first. Keep the current public preview unchanged while translati
 - ✅ **Mydous Entry Pass:** no-pass refusal, Riverside Hut handoff, positive gate and cold Continue inside town verified. Three arrival titles and both battle-caption fixes were checked. [Evidence](src/mydous-entry/README.md).
 - ✅ **Mydous illness and quarantine:** temple handoff, the General’s clearance and cold Continue outside town verified. Three nameplates passed native-size checks. [Evidence](src/mydous-illness/README.md).
 - ✅ **Riverside Hut and Twin Peaks:** Shu’s clue, Harpy pursuit, clean arrival banner, Spirit Dew persistence and upper-ridge cold Continue verified. [Evidence](src/riverside-twin-peaks/README.md).
-- ⬜ **Next campaign route:** follow Harpy, verify the encounter and reward, and confirm the Mydous return.
+- ✅ **Twin Peaks encounter and retry:** Harpy summons Shiron without the adapter; defeat cold-continues in Mydous. The element chart and V Drive caption are in English. [Evidence](src/shiron-harpy/README.md).
+- ⬜ **Next campaign route:** clear both phases on the combined build, verify the reward and confirm the post-victory return.
 
 - ✅ **Dragon’s Den chests:** English HP Essence and Fire Crystal captions, cold inventory checks, and matched save exports. [Evidence](src/dragons-den-chests/README.md).
 
