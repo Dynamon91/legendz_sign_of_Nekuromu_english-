@@ -288,9 +288,14 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 - Level-8 Ally defeated level-15 Gorgon with Flood, with no adapter or emulator state required. A fresh mGBA process reopened the cleared cave with Wind Pendant and the second Fire Crystal. [Replay and screenshots](src/gorgon-victory-recovery/README.md).
 
+## Recovered Ancient City flame gate
+
+- Returned from Gray Cave. The native gate still blocks entry without the Wind Pendant and opens with it. Cold Continue reopened Muspel’s room with the Pendant in Key Items.
+- Localized Muspel’s field nameplate. Both positive route exports match the control and the native Greedo encounter starts. [Replay and screenshots](src/muspel-gate-recovery/README.md).
+
 ## Next milestone step
 
-Return to Ancient City and verify that the Wind Pendant opens Muspel’s flame gate.
+Defeat Greedo and Muspel, then verify the reward and next Nezad story handoff.
 
 ## Updating this tracker
 

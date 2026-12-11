@@ -90,7 +90,8 @@ Finish the game first. Keep the current public preview unchanged while translati
 - ✅ **Recovered Wisp and Gray Cave:** Flood loadout, adapter-free win, English victory captions and Reborn hint, Wind Pendant clue, clean cave arrival, and native cold Continue verified. [Evidence](src/wisp-gray-cave-recovery/README.md).
 - ✅ **Recovered Gray Cave alcove:** native chest pickup, clean battle banner, Troll victory, Gorgon encounter, and flame gate without the Pendant verified. [Evidence](src/gray-cave-alcove-recovery/README.md).
 - ✅ **Recovered Gorgon victory:** adapter-free Flood win, Fire Crystal drop, Wind Pendant, and native cold Continue verified. [Evidence](src/gorgon-victory-recovery/README.md).
-- ⬜ **Next recovered route:** return to Ancient City and test the positive flame-gate crossing with the Wind Pendant.
+- ✅ **Recovered Ancient City flame gate:** no-Pendant refusal, native Pendant crossing, cold Continue, English Muspel nameplate, and Greedo encounter start verified. [Evidence](src/muspel-gate-recovery/README.md).
+- ⬜ **Next recovered route:** defeat Greedo and Muspel, verify the reward and next Nezad handoff.
 - ⬜ **Next campaign route:** restore the exact late development build and native Twin Peaks battery, clear both phases, verify the reward and confirm the post-victory return.
 
 - ✅ **Dragon’s Den chests:** English HP Essence and Fire Crystal captions, cold inventory checks, and matched save exports. [Evidence](src/dragons-den-chests/README.md).
