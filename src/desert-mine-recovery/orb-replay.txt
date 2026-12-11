@@ -1,0 +1,240 @@
+battery @DESERT_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot start.png
+run 135 7
+run 175 4,7
+run 170 7
+run 75 5
+run 190 7
+shot a5.png
+run 170 4,7
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 190 4,7
+run 190 4
+run 190 4,7
+run 190 4,6
+run 125 4,7
+run 125 7
+run 125 4,7
+run 130
+run 7 7
+run 45
+run 7 5
+run 60
+run 7 8
+run 220
+run 7 0
+run 125
+run 7 7
+run 80
+shot fl3.png
+run 7 8
+run 250
+shot fl4.png
+run 100
+run 18 6
+run 7 8
+run 10
+shot reward00.png
+run 10
+shot reward01.png
+run 10
+shot reward02.png
+run 10
+shot reward03.png
+run 10
+shot reward04.png
+run 10
+shot reward05.png
+run 10
+shot reward06.png
+run 10
+shot reward07.png
+run 10
+shot reward08.png
+run 10
+shot reward09.png
+run 10
+shot reward10.png
+run 10
+shot reward11.png
+run 10
+shot reward12.png
+run 10
+shot reward13.png
+run 10
+shot reward14.png
+run 10
+shot reward15.png
+run 10
+shot reward16.png
+run 10
+shot reward17.png
+run 10
+shot reward18.png
+run 5
+shot opened.png
+run 7 8
+run 384
+shot orb-reward.png
+run 7 8
+run 170
+shot field.png
+run 7 3
+run 180
+shot menu.png
+run 7 5
+run 50
+run 7 8
+run 175
+shot items.png
+run 7 0
+run 125
+run 7 5
+run 55
+run 7 8
+run 190
+shot prompt.png
+run 7 8
+run 775
+shot saved.png
+savebattery result.sav

@@ -1,0 +1,142 @@
+battery @DESERT_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot start.png
+run 135 7
+run 175 4,7
+run 170 7
+run 75 5
+run 190 7
+shot a5.png
+run 440
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 25
+shot b-31-1.png
+run 25
+shot b-31-2.png
+run 25
+shot b-31-3.png
+run 25
+shot b-31-4.png
+run 25
+shot b-31-5.png
+run 7 8
+run 25
+shot b-32-1.png
+run 25
+shot b-32-2.png
+run 25
+shot b-32-3.png
+run 25
+shot b-32-4.png
+run 25
+shot b-32-5.png
+run 7 8
+run 25
+shot b-33-1.png
+run 25
+shot b-33-2.png
+run 25
+shot b-33-3.png
+run 25
+shot b-33-4.png
+run 25
+shot b-33-5.png
+run 7 8
+run 25
+shot b-34-1.png
+run 25
+shot b-34-2.png
+run 25
+shot b-34-3.png
+run 25
+shot b-34-4.png
+run 25
+shot b-34-5.png
+run 7 8
+run 25
+shot b-35-1.png
+run 25
+shot b-35-2.png
+run 25
+shot b-35-3.png
+run 25
+shot b-35-4.png
+run 25
+shot b-35-5.png
+run 7 8
+run 25
+shot b-36-1.png
+run 25
+shot b-36-2.png
+run 25
+shot b-36-3.png
+run 25
+shot b-36-4.png
+run 25
+shot b-36-5.png

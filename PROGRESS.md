@@ -249,9 +249,14 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - Defeated the Dwarf without the adapter, earned 28 XP, reached level 7 and cold-continued at Desert Path.
 - Checked all four observed Dwarf drops and six restored English level-up labels at native resolution. Cleaned duplicate route and battle subtitles. [Replays and screenshots](src/desert-path-recovery/README.md).
 
+## Recovered Desert Path cavern and Dwarf's Mine
+
+- Defeated Humbaba without the adapter, earned 36 XP, picked up the Element Orb and crossed Kalahari East to Dwarf's Mine. Cold Continue preserved the mine location and Orb.
+- Restored the English Orb label and cleaned duplicate arrival subtitles. [Replays and screenshots](src/desert-mine-recovery/README.md).
+
 ## Next milestone step
 
-Cross Desert Path, verify the cavern encounter, and reach Dwarf's Mine.
+Follow the mine ropes, learn Blow at the crystal, and verify that it survives a restart.
 
 ## Updating this tracker
 
