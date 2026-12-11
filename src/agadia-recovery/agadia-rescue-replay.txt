@@ -1,0 +1,527 @@
+battery @AGADIA_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot agadia-entrance.png
+run 125 4,6
+run 120
+run 14 5,7
+run 5
+run 7 8
+run 180
+run 4 7
+run 15
+run 7 8
+run 190
+shot first-dog.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot first-p-03.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot first-p-06.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot first-p-09.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot first-p-12.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot first-p-15.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot first-p-18.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot first-p-21.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot first-p-24.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot first-p-27.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot first-p-30.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot first-p-33.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot first-p-36.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot first-p-39.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot first-p-42.png
+run 7 8
+run 130
+run 20 4,7
+run 15
+run 7 8
+run 190
+shot second-intro.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot second-p-06.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot second-p-12.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot second-p-18.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot second-p-24.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot second-p-30.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot second-p-36.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot second-p-42.png
+run 7 8
+run 130
+run 65 4,6
+run 15
+run 7 8
+run 190
+shot third-dog.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot third-p-06.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot third-p-12.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot third-p-18.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot third-p-24.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot third-p-30.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot third-p-36.png
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+shot third-p-42.png
+run 7 8
+run 130
+run 65 4
+run 15
+run 7 8
+run 190
+run 16 4,6
+run 15
+run 7 8
+run 188
+shot chimera-intro.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot chimera-p-03.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot chimera-p-06.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot chimera-p-09.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot chimera-p-12.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot chimera-p-15.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot chimera-p-18.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot chimera-p-21.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot chimera-p-24.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot chimera-p-27.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot chimera-p-30.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot chimera-p-33.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot chimera-p-36.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot chimera-p-39.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot chimera-p-42.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot chimera-p-45.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot chimera-p-48.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot chimera-p-51.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+shot chimera-p-54.png
+run 7 8
+run 125
+shot t-55.png
+run 7 8
+run 125
+shot t-56.png
+run 7 8
+run 125
+shot t-57.png
+run 7 8
+run 125
+shot t-58.png
+run 7 8
+run 125
+shot t-59.png
+run 7 8
+run 125
+shot t-60.png
+run 7 8
+run 125
+shot t-61.png
+run 7 8
+run 125
+shot t-62.png
+run 7 8
+run 125
+shot t-63.png
+run 7 8
+run 125
+shot t-64.png
+run 7 8
+run 125
+shot t-65.png
+run 7 8
+run 125
+shot t-66.png
+run 7 8
+run 125
+shot t-67.png
+run 7 8
+run 125
+shot t-68.png
+run 7 8
+run 125
+shot t-69.png
+run 7 8
+run 125
+shot t-70.png
+run 7 8
+run 125
+shot t-71.png
+run 7 3
+run 180
+shot menu.png
+run 7 5
+run 55
+run 7 8
+run 190
+shot inventory.png
+run 7 0
+run 120
+run 7 0
+run 120
+run 7 3
+run 180
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+shot prompt.png
+run 7 8
+run 775
+shot saved.png
+savebattery chief.sav
