@@ -293,6 +293,10 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - Returned from Gray Cave. The native gate still blocks entry without the Wind Pendant and opens with it. Cold Continue reopened Muspel’s room with the Pendant in Key Items.
 - Localized Muspel’s field nameplate. Both positive route exports match the control and the native Greedo encounter starts. [Replay and screenshots](src/muspel-gate-recovery/README.md).
 
+## Recovered Greedo battle: Magic Stone
+
+- Localized the two-line Magic Stone boost artwork. The native item disappears after use; paired desktop mGBA controls showed matching surrounding frames and byte-identical campaign batteries. [Replay and screenshots](src/greedo-magic-stone-recovery/README.md).
+
 ## Next milestone step
 
 Defeat Greedo and Muspel, then verify the reward and next Nezad story handoff.

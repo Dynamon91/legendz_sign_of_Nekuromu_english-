@@ -91,6 +91,7 @@ Finish the game first. Keep the current public preview unchanged while translati
 - ✅ **Recovered Gray Cave alcove:** native chest pickup, clean battle banner, Troll victory, Gorgon encounter, and flame gate without the Pendant verified. [Evidence](src/gray-cave-alcove-recovery/README.md).
 - ✅ **Recovered Gorgon victory:** adapter-free Flood win, Fire Crystal drop, Wind Pendant, and native cold Continue verified. [Evidence](src/gorgon-victory-recovery/README.md).
 - ✅ **Recovered Ancient City flame gate:** no-Pendant refusal, native Pendant crossing, cold Continue, English Muspel nameplate, and Greedo encounter start verified. [Evidence](src/muspel-gate-recovery/README.md).
+- ✅ **Magic Stone battle graphic:** English boost popup and item consumption verified in native desktop mGBA replays. [Evidence](src/greedo-magic-stone-recovery/README.md).
 - ⬜ **Next recovered route:** defeat Greedo and Muspel, verify the reward and next Nezad handoff.
 - ⬜ **Next campaign route:** restore the exact late development build and native Twin Peaks battery, clear both phases, verify the reward and confirm the post-victory return.
 
