@@ -284,9 +284,13 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - Translated the Stone Cure chest notice, verified its cold inventory, and removed the duplicate Japanese Limestone Cave battle subtitle.
 - Reached Gorgon from the lower path and started the native battle after a full restart. A separate Flood replay defeated Troll and retained its Stone Cure drop. Muspel’s flames still blocked the post-Wisp save without the Pendant. [Replays and screenshots](src/gray-cave-alcove-recovery/README.md).
 
+## Recovered Gorgon victory
+
+- Level-8 Ally defeated level-15 Gorgon with Flood, with no adapter or emulator state required. A fresh mGBA process reopened the cleared cave with Wind Pendant and the second Fire Crystal. [Replay and screenshots](src/gorgon-victory-recovery/README.md).
+
 ## Next milestone step
 
-Defeat Gorgon, verify the Wind Pendant after a restart, and test the positive flame-gate crossing.
+Return to Ancient City and verify that the Wind Pendant opens Muspel’s flame gate.
 
 ## Updating this tracker
 

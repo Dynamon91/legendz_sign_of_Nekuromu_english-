@@ -1,0 +1,163 @@
+battery @GORGON_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot reopened.png
+run 7 8
+run 165
+shot g01.png
+run 7 8
+run 165
+shot g02.png
+run 7 8
+run 165
+shot g03.png
+run 7 8
+run 165
+shot g04.png
+run 7 8
+run 165
+shot g05.png
+run 7 8
+run 165
+shot g06.png
+run 7 8
+run 165
+shot g07.png
+run 7 8
+run 165
+shot g08.png
+run 7 8
+run 165
+shot g09.png
+run 7 8
+run 165
+shot g10.png
+run 7 8
+run 165
+shot g11.png
+run 7 8
+run 165
+shot g12.png
+run 7 8
+run 165
+shot g13.png
+shot ready.png
+run 2
+run 7 8
+run 145
+run 7 8
+run 804
+shot selected-1.png
+run 17
+run 7 8
+run 145
+run 7 8
+run 690
+shot selected-2.png
+run 3
+run 7 8
+run 145
+run 7 8
+run 804
+shot selected-3.png
+run 0
+run 7 8
+run 145
+run 7 8
+run 690
+shot selected-4.png
+run 5
+run 7 8
+run 145
+run 7 8
+run 405
+shot selected-5.png
+run 9
+run 7 8
+run 145
+run 7 8
+run 633
+shot selected-6.png
+run 5
+run 7 8
+run 145
+run 7 8
+run 690
+shot selected-7.png
+run 17
+run 7 8
+run 145
+run 7 8
+run 804
+shot selected-8.png
+run 5
+run 7 8
+run 145
+run 7 8
+run 804
+shot selected-9.png
+run 27
+run 7 8
+run 145
+run 7 8
+run 633
+shot selected-10.png
+run 13
+run 7 8
+run 145
+run 7 8
+run 804
+shot selected-11.png
+run 3
+run 7 8
+run 145
+run 7 8
+run 690
+shot selected-12.png
+shot start.png
+run 7 8
+run 145
+run 7 8
+run 1420
+run 7 8
+run 175
+shot after01.png
+run 7 8
+run 175
+shot after02.png
+run 7 8
+run 175
+shot after03.png
+run 7 8
+run 175
+shot after04.png
+run 7 8
+run 175
+shot after05.png
+run 7 8
+run 175
+shot after06.png
+run 7 8
+run 175
+shot after07.png
+run 7 8
+run 175
+shot after08.png
+run 7 3
+run 180
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+shot confirm.png
+run 7 8
+run 775
+shot saved.png
+savebattery result.sav
