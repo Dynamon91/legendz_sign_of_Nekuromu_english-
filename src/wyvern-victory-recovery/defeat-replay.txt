@@ -1,0 +1,319 @@
+battery @ARENA_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot reopen.png
+run 8 5,6
+run 67
+run 7 8
+run 130
+shot b-01.png
+run 7 8
+run 130
+shot b-02.png
+run 7 8
+run 130
+shot b-03.png
+run 7 8
+run 130
+shot b-04.png
+run 7 8
+run 130
+shot b-05.png
+run 7 8
+run 130
+shot b-06.png
+run 7 8
+run 130
+shot b-07.png
+run 7 8
+run 130
+shot b-08.png
+run 7 8
+run 130
+shot b-09.png
+run 7 8
+run 130
+shot b-10.png
+run 7 8
+run 130
+shot b-11.png
+run 7 8
+run 130
+shot b-12.png
+run 7 8
+run 130
+shot b-13.png
+run 7 8
+run 130
+shot b-14.png
+run 7 8
+run 130
+shot b-15.png
+run 7 8
+run 130
+shot b-16.png
+run 7 8
+run 130
+shot b-17.png
+run 7 8
+run 130
+shot b-18.png
+run 7 8
+run 130
+shot b-19.png
+run 7 8
+run 130
+shot b-20.png
+run 7 8
+run 130
+shot b-21.png
+run 7 8
+run 130
+shot b-22.png
+run 7 8
+run 130
+shot b-23.png
+run 7 8
+run 130
+shot b-24.png
+run 7 8
+run 130
+shot b-25.png
+run 7 8
+run 10
+shot t-000.png
+run 10
+shot t-001.png
+run 10
+shot t-002.png
+run 10
+shot t-003.png
+run 10
+shot t-004.png
+run 10
+shot t-005.png
+run 10
+shot t-006.png
+run 10
+shot t-007.png
+run 10
+shot t-008.png
+run 10
+shot t-009.png
+run 10
+shot t-010.png
+run 10
+shot t-011.png
+run 10
+shot t-012.png
+shot b-26.png
+run 7 8
+run 10
+shot t-013.png
+run 10
+shot t-014.png
+run 10
+shot t-015.png
+run 10
+shot t-016.png
+run 10
+shot t-017.png
+run 10
+shot t-018.png
+run 10
+shot t-019.png
+run 10
+shot t-020.png
+run 10
+shot t-021.png
+run 10
+shot t-022.png
+run 10
+shot t-023.png
+run 10
+shot t-024.png
+run 10
+shot t-025.png
+shot b-27.png
+run 7 8
+run 10
+shot t-026.png
+run 10
+shot t-027.png
+run 10
+shot t-028.png
+run 10
+shot t-029.png
+run 10
+shot t-030.png
+run 10
+shot t-031.png
+run 10
+shot t-032.png
+run 10
+shot t-033.png
+run 10
+shot t-034.png
+run 10
+shot t-035.png
+run 10
+shot t-036.png
+run 10
+shot t-037.png
+run 10
+shot t-038.png
+shot b-28.png
+run 7 8
+run 10
+shot t-039.png
+run 10
+shot t-040.png
+run 10
+shot t-041.png
+run 10
+shot t-042.png
+run 10
+shot t-043.png
+run 10
+shot t-044.png
+run 10
+shot t-045.png
+run 10
+shot t-046.png
+run 10
+shot t-047.png
+run 10
+shot t-048.png
+run 10
+shot t-049.png
+run 10
+shot t-050.png
+run 10
+shot t-051.png
+shot b-29.png
+run 7 8
+run 10
+shot t-052.png
+run 10
+shot t-053.png
+run 10
+shot t-054.png
+run 10
+shot t-055.png
+run 10
+shot t-056.png
+run 10
+shot t-057.png
+run 10
+shot t-058.png
+run 10
+shot t-059.png
+run 10
+shot t-060.png
+run 10
+shot t-061.png
+run 10
+shot t-062.png
+run 10
+shot t-063.png
+run 10
+shot t-064.png
+shot b-30.png
+run 7 8
+run 10
+shot t-065.png
+run 10
+shot t-066.png
+run 10
+shot t-067.png
+run 10
+shot t-068.png
+run 10
+shot t-069.png
+run 10
+shot t-070.png
+run 10
+shot t-071.png
+run 10
+shot t-072.png
+run 10
+shot t-073.png
+run 10
+shot t-074.png
+run 10
+shot t-075.png
+run 10
+shot t-076.png
+run 10
+shot t-077.png
+shot b-31.png
+run 7 8
+run 10
+shot t-078.png
+run 10
+shot t-079.png
+run 10
+shot t-080.png
+run 10
+shot t-081.png
+run 10
+shot t-082.png
+run 10
+shot t-083.png
+run 10
+shot t-084.png
+run 10
+shot t-085.png
+run 10
+shot t-086.png
+run 10
+shot t-087.png
+run 10
+shot t-088.png
+run 10
+shot t-089.png
+run 10
+shot t-090.png
+shot b-32.png
+run 7 8
+run 10
+shot t-091.png
+run 10
+shot t-092.png
+run 10
+shot t-093.png
+run 10
+shot t-094.png
+run 10
+shot t-095.png
+run 10
+shot t-096.png
+run 10
+shot t-097.png
+run 10
+shot t-098.png
+run 10
+shot t-099.png
+run 10
+shot t-100.png
+run 10
+shot t-101.png
+run 10
+shot t-102.png
+run 10
+shot t-103.png
+shot b-33.png
+run 7 8
+run 130
+shot b-34.png
+run 7 8
+run 130
+shot b-35.png
+run 7 8
+run 130
+shot b-36.png

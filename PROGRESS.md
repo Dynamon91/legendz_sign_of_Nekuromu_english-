@@ -264,9 +264,14 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - Verified the Ward Stone's English caption and retention after restart. Followed the lower mine route to Wyvern and cold-continued inside the arena. The level-12 encounter starts without the adapter.
 - Restored ten battle follow-up captions and verified Wyvern's Fire caption in a live fight. [Replays and screenshots](src/mine-ward-wyvern/README.md).
 
+## Recovered Wyvern victory
+
+- Defeated Wyvern with level-7 Ally using Earth Core, healing items, and Claw. Earned 44 XP and a Fire Crystal. The Dwarf agreed to return the food; the reward survived cold Continue and the exit to the tan cavern was verified.
+- Restored Fire Crystal and Shift Element captions and the native defeat message. [Replays and screenshots](src/wyvern-victory-recovery/README.md).
+
 ## Next milestone step
 
-Build a winning Wyvern loadout and verify the victory reward and onward route.
+Leave the mine, enter Ancient City, and verify its arrival banner and the fire scene.
 
 ## Updating this tracker
 

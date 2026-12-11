@@ -1,0 +1,357 @@
+battery @ARENA_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+run 7 3
+run 180
+run 7 5
+run 50
+run 7 8
+run 180
+run 7 8
+run 160
+run 7 8
+run 160
+run 7 8
+run 160
+run 7 0
+run 170
+run 7 0
+run 165
+run 8 5,6
+run 67
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 5
+run 60
+run 7 8
+run 170
+run 7 7
+run 70
+run 7 5
+run 70
+shot select-earth.png
+run 7 8
+run 1320
+shot turn-01.png
+run 7 8
+run 130
+run 7 8
+run 560
+shot turn-02.png
+run 7 8
+run 130
+run 7 8
+run 885
+shot turn-03.png
+run 7 8
+run 130
+run 7 8
+run 560
+shot turn-04.png
+run 7 8
+run 130
+run 7 8
+run 735
+shot turn-05.png
+run 7 5
+run 60
+run 7 8
+run 170
+run 7 8
+run 1050
+shot turn-06.png
+run 7 5
+run 60
+run 7 8
+run 170
+run 7 8
+run 900
+shot turn-07.png
+run 7 8
+run 130
+run 7 8
+run 885
+shot turn-08.png
+run 7 5
+run 60
+run 7 8
+run 170
+run 7 8
+run 900
+shot turn-09.png
+run 7 8
+run 130
+run 7 8
+run 735
+shot turn-10.png
+run 7 5
+run 60
+run 7 8
+run 170
+run 7 8
+run 1050
+shot turn-11.png
+run 7 5
+run 60
+run 7 8
+run 170
+run 7 8
+run 1050
+shot turn-12.png
+run 7 8
+run 130
+run 7 8
+run 735
+shot turn-13.png
+run 7 5
+run 60
+run 7 8
+run 170
+run 7 8
+run 900
+shot turn-14.png
+run 7 8
+run 130
+run 7 8
+run 885
+shot turn-15.png
+run 7 5
+run 60
+run 7 8
+run 170
+run 7 8
+run 875
+shot turn-16.png
+run 7 8
+run 130
+run 7 8
+run 710
+shot turn-17.png
+run 7 5
+run 60
+run 7 8
+run 170
+run 7 8
+run 900
+shot turn-18.png
+run 7 5
+run 60
+run 7 8
+run 170
+run 7 7
+run 75
+run 7 8
+run 750
+shot turn-19.png
+run 7 8
+run 130
+run 7 8
+run 560
+shot turn-20.png
+run 1
+run 7 8
+run 130
+run 7 8
+run 32
+shot win-01.png
+run 32
+shot win-02.png
+run 32
+shot win-03.png
+run 32
+shot win-04.png
+run 32
+shot win-05.png
+run 32
+shot win-06.png
+run 32
+shot win-07.png
+run 32
+shot win-08.png
+run 32
+shot win-09.png
+run 32
+shot win-10.png
+run 32
+shot win-11.png
+run 32
+shot win-12.png
+run 32
+shot win-13.png
+run 32
+shot win-14.png
+run 32
+shot win-15.png
+run 32
+shot win-16.png
+run 32
+shot win-17.png
+run 32
+shot win-18.png
+run 32
+shot win-19.png
+run 32
+shot win-20.png
+run 32
+shot win-21.png
+run 32
+shot win-22.png
+run 32
+shot win-23.png
+run 32
+shot win-24.png
+run 32
+shot win-25.png
+run 32
+shot win-26.png
+run 32
+shot win-27.png
+run 32
+shot win-28.png
+run 32
+shot win-29.png
+run 32
+shot win-30.png
+run 32
+shot win-31.png
+run 32
+shot win-32.png
+run 32
+shot win-33.png
+run 32
+shot win-34.png
+run 32
+shot win-35.png
+run 32
+shot win-36.png
+run 32
+shot win-37.png
+run 32
+shot win-38.png
+run 32
+shot win-39.png
+run 32
+shot win-40.png
+run 20
+run 7 8
+run 170
+shot end-01.png
+run 7 8
+run 170
+shot end-02.png
+run 7 8
+run 170
+shot end-03.png
+run 7 8
+run 170
+shot end-04.png
+run 7 8
+run 170
+shot end-05.png
+run 7 8
+run 170
+shot end-06.png
+run 7 8
+run 170
+shot end-07.png
+run 7 8
+run 170
+shot end-08.png
+run 7 8
+run 170
+shot end-09.png
+run 7 8
+run 170
+shot end-10.png
+run 7 8
+run 170
+shot handoff-01.png
+run 7 8
+run 170
+shot handoff-02.png
+run 7 8
+run 170
+shot handoff-03.png
+run 7 8
+run 170
+shot handoff-04.png
+run 7 8
+run 170
+shot handoff-05.png
+run 7 8
+run 170
+shot handoff-06.png
+run 7 8
+run 170
+shot handoff-07.png
+run 7 8
+run 170
+shot handoff-08.png
+run 7 8
+run 170
+shot handoff-09.png
+run 7 8
+run 170
+shot handoff-10.png
+run 7 8
+run 170
+shot handoff-11.png
+run 7 8
+run 170
+shot handoff-12.png
+run 7 8
+run 170
+shot handoff-13.png
+run 7 8
+run 170
+shot handoff-14.png
+run 7 8
+run 170
+shot handoff-15.png
+run 7 8
+run 170
+shot handoff-16.png
+run 7 3
+run 180
+shot menu.png
+run 7 5
+run 50
+run 7 8
+run 180
+shot items.png
+run 7 0
+run 125
+run 7 5
+run 50
+run 7 8
+run 180
+shot prompt.png
+run 7 8
+run 775
+shot saved.png
+savebattery result.sav

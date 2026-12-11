@@ -1,0 +1,38 @@
+battery @VICTORY_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot reopen.png
+run 260 5,7
+run 120
+shot pivot.png
+run 610
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 590
+run 610
+shot flee-1.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 760
+shot flee-2.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 760
+shot flee-3.png
+run 150 5
+run 120
+shot onward.png

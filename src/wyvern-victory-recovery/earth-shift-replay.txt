@@ -1,0 +1,154 @@
+battery @ARENA_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot reopen.png
+run 7 3
+run 180
+shot menu.png
+run 7 5
+run 50
+run 7 8
+run 180
+shot items.png
+run 7 8
+run 160
+run 7 8
+run 160
+run 7 8
+run 160
+shot qty.png
+run 7 0
+run 170
+shot health.png
+run 7 0
+run 165
+shot field.png
+run 8 5,6
+run 67
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 8
+run 130
+run 7 5
+run 60
+run 7 8
+run 170
+run 7 7
+run 70
+run 7 5
+run 70
+shot selected.png
+run 7 8
+run 15
+shot s-01.png
+run 15
+shot s-02.png
+run 15
+shot s-03.png
+run 15
+shot s-04.png
+run 15
+shot s-05.png
+run 15
+shot s-06.png
+run 15
+shot s-07.png
+run 15
+shot s-08.png
+run 15
+shot s-09.png
+run 15
+shot s-10.png
+run 15
+shot s-11.png
+run 15
+shot s-12.png
+run 15
+shot s-13.png
+run 15
+shot s-14.png
+run 15
+shot s-15.png
+run 15
+shot s-16.png
+run 15
+shot s-17.png
+run 15
+shot s-18.png
+run 15
+shot s-19.png
+run 15
+shot s-20.png
+run 15
+shot s-21.png
+run 15
+shot s-22.png
+run 15
+shot s-23.png
+run 15
+shot s-24.png
+run 15
+shot s-25.png
+run 15
+shot s-26.png
+run 15
+shot s-27.png
+run 15
+shot s-28.png
+run 15
+shot s-29.png
+run 15
+shot s-30.png
+run 15
+shot s-31.png
+run 15
+shot s-32.png
+run 15
+shot s-33.png
+run 15
+shot s-34.png
+run 15
+shot s-35.png
+run 15
+shot s-36.png
