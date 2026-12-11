@@ -171,9 +171,16 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - ✅ Verified the adapter-free walk from Jogjaga to Fisha, the Elder’s clue, and entry and cold Continue at Small Shrine.
 - ✅ Aligned both English arrival titles with the script and removed duplicate Japanese subtitles. [Native screenshots and controller replays](src/fisha-small-shrine/README.md).
 
+## Kraken and the Daraos crossing
+
+- ✅ Defeated Kraken without the adapter and verified the Silver Stone drop, native save and cold Continue.
+- ✅ Verified the Fisha ferry and a cold Continue in Daraos after the illness clue.
+- ✅ Localized two shrine chest labels, two speaker nameplates and the Daraos arrival banner. [Native screenshots and controller replays](src/kraken-daraos/README.md).
+- ⬜ Kraken’s magic-defense buff ticker and Mermaid’s crowded encounter caption still need attention.
+
 ## Next milestone step
 
-Clear the Small Shrine encounter without the adapter and verify the ferry handoff to Daraos.
+Follow the Daraos illness lead toward Mydous and verify the battle-caption fixes.
 
 ## Updating this tracker
 

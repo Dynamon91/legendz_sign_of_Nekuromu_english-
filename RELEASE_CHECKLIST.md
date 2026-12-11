@@ -68,7 +68,8 @@ Finish the game first. Keep the current public preview unchanged while translati
 - ✅ **Delmaiden ferry:** No and Yes verified, with cold Continue in Marinova. [Evidence](src/delmaiden-ferry/README.md).
 - ✅ **Island Cave and Jogjaga Islands:** temple handoff, native cave passage, both banner cleanups, and cold Continue verified. [Evidence](src/island-cave-jogjaga/README.md).
 - ✅ **Fisha Village and Small Shrine:** Elder clue, adapter-free entry, English banners, and cold Continue verified. [Evidence](src/fisha-small-shrine/README.md).
-- ⬜ **Next campaign route:** clear the Small Shrine encounter and verify the ferry handoff to Daraos.
+- ✅ **Kraken and Daraos:** toy-free victory, Silver Stone drop, native ferry crossing, matching QA exports and cold Continue in Daraos. [Evidence](src/kraken-daraos/README.md).
+- ⬜ **Next campaign route:** follow the Daraos illness lead toward Mydous and verify the battle-caption fixes.
 
 - ✅ **Dragon’s Den chests:** English HP Essence and Fire Crystal captions, cold inventory checks, and matched save exports. [Evidence](src/dragons-den-chests/README.md).
 
