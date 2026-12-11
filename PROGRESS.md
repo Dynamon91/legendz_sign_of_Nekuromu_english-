@@ -176,11 +176,16 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - ✅ Defeated Kraken without the adapter and verified the Silver Stone drop, native save and cold Continue.
 - ✅ Verified the Fisha ferry and a cold Continue in Daraos after the illness clue.
 - ✅ Localized two shrine chest labels, two speaker nameplates and the Daraos arrival banner. [Native screenshots and controller replays](src/kraken-daraos/README.md).
-- ⬜ Kraken’s magic-defense buff ticker and Mermaid’s crowded encounter caption still need attention.
+- ✅ Both battle-caption issues were fixed and replayed from native battery data. [Evidence](src/mydous-entry/README.md).
+
+## Daraos illness lead and Mydous entry
+
+- ✅ Verified Mydous rejects entry without the pass. Met Shu at Riverside Hut, received the Entry Pass, and verified the guards let the party through. A fresh mGBA restart reopened inside Mydous.
+- ✅ Cleaned three arrival screens and verified both battle-caption fixes at native size. [Screenshots and controller replays](src/mydous-entry/README.md).
 
 ## Next milestone step
 
-Follow the Daraos illness lead toward Mydous and verify the battle-caption fixes.
+Visit the Mydous temple and verify the illness investigation and next story gate.
 
 ## Updating this tracker
 

@@ -1,0 +1,162 @@
+battery @BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+run 260 4,6
+run 95
+run 140 4
+run 150 7
+run 100 7
+run 330 7
+run 270 4,7
+run 140 4
+run 240 6
+run 150 4
+run 130
+run 45 6
+run 145 4
+run 170 4,6
+shot enter0.png
+run 5
+shot enter01.png
+run 5
+shot enter02.png
+run 5
+shot enter03.png
+run 5
+shot enter04.png
+run 5
+shot enter05.png
+run 5
+shot enter06.png
+run 5
+shot enter07.png
+run 5
+shot enter08.png
+run 5
+shot enter09.png
+run 5
+shot enter10.png
+run 5
+shot enter11.png
+run 5
+shot enter12.png
+run 5
+shot enter13.png
+run 5
+shot enter14.png
+run 5
+shot enter15.png
+run 5
+shot enter16.png
+run 5
+shot enter17.png
+run 5
+shot enter18.png
+run 5
+shot enter19.png
+run 5
+shot enter20.png
+run 5
+shot enter21.png
+run 5
+shot enter22.png
+run 5
+shot enter23.png
+run 5
+shot enter24.png
+run 5
+shot enter25.png
+run 5
+shot enter26.png
+run 5
+shot enter27.png
+run 5
+shot enter28.png
+run 5
+shot enter29.png
+run 5
+shot enter30.png
+run 5
+shot enter31.png
+run 5
+shot enter32.png
+run 390
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 65 4,6
+run 120 4
+run 140 5,6
+run 120
+run 100
+run 120 4
+run 200 6
+run 12 5,7
+run 8 8
+run 210
+run 8 8
+run 210
+shot merchant.png
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 6
+run 60
+shot ferry-choice.png
+run 8 8
+run 270
+shot board.png
+run 8 8
+run 260
+run 720
+shot daraos.png
+run 280
+shot daraos-talk.png
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+shot woman.png
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 7 3
+run 180
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+shot confirm.png
+run 7 8
+run 775
+shot saved.png
+savebattery result.sav
+

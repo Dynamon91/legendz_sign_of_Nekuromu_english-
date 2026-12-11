@@ -1,0 +1,194 @@
+battery @BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+run 100 4,6
+run 120 4
+run 130 4,6
+run 82 5
+run 8 8
+run 210
+run 15 6
+run 8 8
+run 210
+shot father.png
+run 8 8
+run 230
+run 8 8
+run 230
+shot father-2.png
+run 8 8
+run 230
+run 150 7
+run 100 5,7
+run 220 5,7
+run 150
+shot codcolis.png
+run 240 5,7
+run 120 5
+run 200 7
+run 120 5,7
+run 40 5
+run 8 8
+run 210
+run 30 5,7
+run 8 8
+run 210
+run 7 5
+run 8 8
+run 210
+shot leon-intro.png
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+shot leon.png
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+shot hut.png
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+shot shu.png
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+shot pass.png
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 8 8
+run 230
+run 130 6
+run 55 5
+run 110 6
+run 130
+run 220 4,6
+run 550
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 220 4,6
+run 120 4
+run 200 6
+run 60
+run 225 4,6
+run 8 8
+run 210
+run 8 8
+run 230
+run 8 8
+run 230
+shot guard-yes.png
+run 8 8
+run 230
+run 130 4,6
+run 120
+shot inner-town.png
+run 7 3
+run 180
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+shot confirm.png
+run 7 8
+run 775
+shot saved.png
+savebattery result.sav
