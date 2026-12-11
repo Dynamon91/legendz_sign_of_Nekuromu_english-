@@ -1,0 +1,296 @@
+battery @MUSPEL_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+run 7 3
+run 180
+run 7 5
+run 55
+run 7 8
+run 175
+run 7 7
+run 90
+run 7 0
+run 120
+run 7 0
+run 150
+run 45 6
+run 90
+run 10 4
+run 50
+run 7 8
+run 185
+run 7 8
+run 185
+run 7 8
+run 185
+run 7 8
+run 185
+run 7 8
+run 185
+run 7 8
+run 185
+run 7 8
+run 185
+run 7 8
+run 185
+run 7 8
+run 185
+run 7 8
+run 185
+run 7 8
+run 185
+run 7 8
+run 185
+run 7 8
+run 185
+run 7 8
+run 185
+run 600
+shot ready.png
+run 7 5
+run 55
+run 7 8
+run 170
+run 7 7
+run 33
+shot selected.png
+run 7 8
+run 273
+shot bonus.png
+run 639
+shot after.png
+run 7 8
+run 145
+run 7 8
+run 1150
+shot turn1.png
+run 7 8
+run 145
+run 7 8
+run 1150
+shot turn2.png
+run 7 8
+run 145
+run 7 8
+run 1150
+shot turn3.png
+run 7 8
+run 145
+run 7 8
+run 1150
+shot turn4.png
+run 7 8
+run 180
+shot after1.png
+run 7 8
+run 180
+shot after2.png
+run 7 8
+run 180
+shot after3.png
+run 7 8
+run 180
+shot after4.png
+run 7 8
+run 180
+shot after5.png
+run 7 8
+run 180
+shot after6.png
+run 7 8
+run 180
+shot after7.png
+run 7 8
+run 180
+shot after8.png
+run 7 8
+run 180
+shot after9.png
+shot start-oasis.png
+run 125 6
+run 160
+shot west.png
+run 90 5,6
+run 100
+shot sw.png
+run 153 6
+run 100
+shot sw2.png
+run 220 5,6
+run 100
+shot sw3.png
+run 175 7
+run 125 5
+shot d1.png
+run 185 5,7
+run 110
+shot d2.png
+run 190 5
+run 120
+shot d3.png
+run 120
+shot sal-start.png
+run 7 8
+run 145
+run 7 8
+run 1100
+shot sal1.png
+run 7 8
+run 145
+run 7 8
+run 1100
+shot sal2.png
+run 7 8
+run 145
+run 7 8
+run 1200
+shot sal3.png
+run 7 8
+run 145
+run 7 8
+run 1500
+shot sal4.png
+run 7 8
+run 150
+shot sal5.png
+run 7 8
+run 150
+shot sal6.png
+run 7 8
+run 150
+shot sal7.png
+run 140 5
+run 70
+shot m1.png
+run 175 6
+run 100
+shot m2.png
+run 110 5,7
+run 80
+shot m3.png
+run 120 5
+run 80
+shot m4.png
+run 170 4,7
+run 125
+shot m5.png
+run 125 7
+run 80
+shot m6.png
+run 125 5,7
+run 90
+shot m7.png
+run 90 5,6
+run 190 6
+run 70
+shot r1.png
+run 120 5,6
+run 100
+shot r2.png
+run 110 6
+run 90
+shot r3.png
+run 96 5
+run 80
+shot r4.png
+run 7 5
+run 70
+run 7 7
+run 80
+run 7 8
+run 700
+shot cf.png
+run 85 5,6
+run 175
+shot ce1.png
+run 75 5,6
+run 185
+shot ce2.png
+run 95 5,7
+run 110
+shot chest1.png
+run 95 5,6
+run 110
+shot chest2.png
+run 95 5
+run 110
+shot chest3.png
+run 95 5,7
+run 125 5
+run 140
+shot c4.png
+run 75 5,6
+run 135
+shot c5.png
+run 7 8
+run 230
+shot c6.png
+run 7 8
+run 145
+run 7 8
+run 1100
+shot b-1.png
+run 7 8
+run 145
+run 7 8
+run 1100
+shot b-2.png
+run 7 8
+run 145
+run 7 8
+run 410
+shot b-3a.png
+run 160
+shot b-3b.png
+run 160
+shot b-3c.png
+run 160
+shot b-3d.png
+run 160
+shot b-3e.png
+run 170
+shot b-3f.png
+run 7 8
+run 650
+shot flame-field.png
+run 120 5,6
+run 115
+shot n1.png
+run 100 5,6
+run 120
+shot n2.png
+run 120 6
+run 95
+shot n3.png
+run 7 8
+run 190
+shot chest-reward.png
+run 7 8
+run 160
+shot chest-msg2.png
+run 7 3
+run 190
+run 7 5
+run 60
+run 7 8
+run 190
+shot chest-items.png
+run 7 7
+run 95
+shot chest-key.png
+run 7 0
+run 100
+run 7 5
+run 60
+run 7 8
+run 200
+shot save-confirm.png
+run 7 8
+run 820
+shot supplies-saved.png
+savebattery supplies.sav

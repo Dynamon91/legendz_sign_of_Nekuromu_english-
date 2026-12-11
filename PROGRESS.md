@@ -297,9 +297,13 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 - Localized the two-line Magic Stone boost artwork. The native item disappears after use; paired desktop mGBA controls showed matching surrounding frames and byte-identical campaign batteries. [Replay and screenshots](src/greedo-magic-stone-recovery/README.md).
 
+## Recovered Ancient City rematch preparation
+
+- Went back after Greedo’s defeat, won Salamand and Ifrit, and saved at level 9. Verified the Warp Stone pickup and use plus an English Aroma Vial reward after Ifrit. [Screenshots and replays](src/ancient-city-rematch-prep/README.md).
+
 ## Next milestone step
 
-Defeat Greedo and Muspel, then verify the reward and next Nezad story handoff.
+Add HP recovery to the level-9 loadout, defeat Greedo and Muspel, then verify the reward and Nezad handoff.
 
 ## Updating this tracker
 

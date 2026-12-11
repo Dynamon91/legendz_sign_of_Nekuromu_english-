@@ -28,6 +28,8 @@ In the same desktop SkyEmu v4 core, I started a new Windhome quest, fully restar
 
 ## Gameplay preview
 
+[Ancient City rematch preparation and two localized rewards](preview/ancient-city-rematch-prep.png)
+
 [Greedo battle: readable Magic Stone popup](preview/greedo-magic-stone-recovery.png)
 
 ![The Cloud Giant gives the Ruby Crystal at Windhome](preview/ruby-crystal-quest.png)

@@ -1,0 +1,125 @@
+battery @SUPPLIES_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot restart.png
+run 7 3
+run 190
+run 7 5
+run 60
+run 7 8
+run 190
+shot bag.png
+run 7 5
+run 65
+run 7 5
+run 65
+run 7 5
+run 65
+run 7 5
+run 65
+run 7 5
+run 65
+shot warp-info.png
+run 7 8
+run 190
+shot choose.png
+run 7 8
+run 190
+shot use1.png
+run 7 8
+run 190
+shot use2.png
+run 7 8
+run 425
+shot use3.png
+run 170 6
+run 125
+shot w1.png
+run 160 5
+run 135
+shot w2.png
+run 115 5,6
+run 95
+shot w3.png
+run 170 7
+run 125
+shot w4.png
+run 105 5
+run 100
+shot w5.png
+run 115 5,7
+run 105
+shot w6.png
+run 525
+shot ifrit.png
+run 7 8
+run 145
+run 7 8
+run 1050
+shot i1.png
+run 7 8
+run 145
+run 7 8
+run 1050
+shot i2.png
+run 7 8
+run 145
+run 7 8
+run 1050
+shot i3.png
+run 7 8
+run 125
+shot imove.png
+run 7 8
+run 1590
+shot ipost.png
+run 7 8
+run 125
+run 7 8
+run 520
+shot ifr1.png
+run 220
+shot ifr2.png
+run 240
+shot ifr3.png
+run 250
+shot ifr4.png
+run 300
+shot ifr5.png
+run 7 8
+run 650
+shot ifrit-field.png
+run 7 3
+run 185
+run 7 5
+run 55
+run 7 8
+run 190
+shot ifrit-bag.png
+run 7 5
+run 60
+run 7 5
+run 60
+run 7 5
+run 60
+run 7 5
+run 60
+run 7 5
+run 60
+shot ifrit-donor.png
+run 7 0
+run 100
+run 7 5
+run 60
+run 7 8
+run 195
+shot trained-confirm.png
+run 7 8
+run 800
+shot trained-saved.png
+savebattery trained.sav
