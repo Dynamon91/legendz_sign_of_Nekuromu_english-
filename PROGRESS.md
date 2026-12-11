@@ -259,9 +259,14 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - Learned Blow without the adapter and verified it in the move list after restarting mGBA.
 - Restored the Aroma Dew and Mystic Vial chest captions. Both rewards persisted across restarts; paired checks confirmed the caption edits did not change the saves. [Replays and screenshots](src/mine-blow-recovery/README.md).
 
+## Recovered Ward Stone and Wyvern approach
+
+- Verified the Ward Stone's English caption and retention after restart. Followed the lower mine route to Wyvern and cold-continued inside the arena. The level-12 encounter starts without the adapter.
+- Restored ten battle follow-up captions and verified Wyvern's Fire caption in a live fight. [Replays and screenshots](src/mine-ward-wyvern/README.md).
+
 ## Next milestone step
 
-Check the Ward Stone chest and take the lower mine exit toward Wyvern.
+Build a winning Wyvern loadout and verify the victory reward and onward route.
 
 ## Updating this tracker
 

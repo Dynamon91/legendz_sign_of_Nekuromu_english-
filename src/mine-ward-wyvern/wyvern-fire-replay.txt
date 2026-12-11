@@ -1,0 +1,109 @@
+battery @ARENA_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot reopen.png
+run 8 5,6
+run 67
+run 7 8
+run 130
+shot b-01.png
+run 7 8
+run 130
+shot b-02.png
+run 7 8
+run 130
+shot b-03.png
+run 7 8
+run 130
+shot b-04.png
+run 7 8
+run 130
+shot b-05.png
+run 7 8
+run 130
+shot b-06.png
+run 7 8
+run 130
+shot b-07.png
+run 7 8
+run 130
+shot b-08.png
+run 7 8
+run 130
+shot b-09.png
+run 7 8
+run 130
+shot b-10.png
+run 7 8
+run 130
+shot b-11.png
+run 7 8
+run 130
+shot b-12.png
+run 7 8
+run 130
+shot b-13.png
+run 7 8
+run 130
+shot b-14.png
+run 7 8
+run 130
+shot b-15.png
+run 7 8
+run 5
+shot t-00.png
+run 5
+shot t-01.png
+run 5
+shot t-02.png
+run 5
+shot t-03.png
+run 5
+shot t-04.png
+run 5
+shot t-05.png
+run 5
+shot t-06.png
+run 5
+shot t-07.png
+run 5
+shot t-08.png
+run 5
+shot t-09.png
+run 5
+shot t-10.png
+run 5
+shot t-11.png
+run 5
+shot t-12.png
+run 5
+shot t-13.png
+run 5
+shot t-14.png
+run 5
+shot t-15.png
+run 5
+shot t-16.png
+run 5
+shot t-17.png
+run 5
+shot t-18.png
+run 5
+shot t-19.png
+run 5
+shot t-20.png
+run 5
+shot t-21.png
+run 5
+shot t-22.png
+run 5
+shot t-23.png
+run 5
+shot t-24.png
+run 5
+shot t-25.png

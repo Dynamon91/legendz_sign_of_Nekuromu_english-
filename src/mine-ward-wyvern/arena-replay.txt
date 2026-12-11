@@ -1,0 +1,115 @@
+battery @MINE_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot field.png
+run 95
+run 190 4
+shot p01.png
+run 190 4,7
+shot p02.png
+run 190 4
+shot p03.png
+shot m3.png
+run 190 6
+shot p04.png
+run 610
+shot menu.png
+run 7 5
+run 60
+run 7 7
+run 75
+shot flee.png
+run 7 8
+run 510
+shot field.png
+run 190 4,6
+shot p05.png
+run 190 6
+shot p06.png
+run 250
+run 40 4,6
+shot p07.png
+run 190
+run 145 7
+shot p08.png
+run 140 4,7
+shot p09.png
+run 190 4
+shot p10.png
+run 190 4,7
+shot p11.png
+run 190 7
+shot p12.png
+run 185 6
+shot p13.png
+run 190 4,6
+shot p14.png
+run 145 4
+shot p15.png
+run 470
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 710
+shot pivot.png
+run 10 5,7
+run 220 5
+shot lower-rope.png
+run 75 5
+run 230
+shot lower-door.png
+run 75 5,7
+run 105 5,7
+run 120 5
+run 500
+shot deeper.png
+run 150 5
+run 140 5,6
+run 120
+run 110 4
+run 100
+run 140 4
+run 80
+shot wyrm.png
+run 690
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 590
+shot first-rope.png
+run 145 6
+run 60
+run 110 4
+run 120
+shot second-rope.png
+run 145 4,7
+run 120
+run 225 4
+run 120
+shot third-rope.png
+run 230 4
+run 120
+shot arena.png
+run 7 3
+run 195
+shot field-menu.png
+run 7 5
+run 50
+run 7 5
+run 50
+run 7 8
+run 190
+shot prompt.png
+run 7 8
+run 775
+shot saved.png
+savebattery result.sav
