@@ -183,9 +183,14 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - ✅ Verified Mydous rejects entry without the pass. Met Shu at Riverside Hut, received the Entry Pass, and verified the guards let the party through. A fresh mGBA restart reopened inside Mydous.
 - ✅ Cleaned three arrival screens and verified both battle-caption fixes at native size. [Screenshots and controller replays](src/mydous-entry/README.md).
 
+## Mydous temple and the quarantine
+
+- ✅ Verified Leila and Dino’s temple arrival and the illness investigation without the adapter.
+- ✅ Verified the closed quarantine, Leila’s questioning, the General’s clearance and cold Continue outside town. Localized three Japanese nameplates. [Screenshots and controller replays](src/mydous-illness/README.md).
+
 ## Next milestone step
 
-Visit the Mydous temple and verify the illness investigation and next story gate.
+Return to Riverside Hut, check on Shu, and verify where the next lead takes the party.
 
 ## Updating this tracker
 
