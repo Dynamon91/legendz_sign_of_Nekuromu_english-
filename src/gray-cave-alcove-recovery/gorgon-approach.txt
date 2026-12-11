@@ -1,0 +1,59 @@
+battery @ALCOVE_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot p00.png
+run 155 7
+run 75
+shot p01.png
+run 100 7
+run 75
+shot p02.png
+run 100 5
+run 75
+shot p03.png
+run 100 5,7
+run 75
+shot p04.png
+run 100 4
+run 75
+shot p05.png
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 1450
+shot fled.png
+run 85 5
+run 75
+shot route1.png
+run 85 5
+run 75
+shot route2.png
+run 85 5,6
+run 75
+shot route3.png
+run 85 6
+run 75
+shot route4.png
+run 85 4
+run 75
+shot route5.png
+run 7 3
+run 180
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+shot confirm.png
+run 7 8
+run 775
+shot saved.png
+savebattery result.sav

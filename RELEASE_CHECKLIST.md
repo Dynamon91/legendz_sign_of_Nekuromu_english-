@@ -88,7 +88,8 @@ Finish the game first. Keep the current public preview unchanged while translati
 - ✅ **Recovered Wyvern victory:** cleared without the adapter, earned 44 XP and a Fire Crystal, verified cold inventory and the return to the tan cavern. [Evidence](src/wyvern-victory-recovery/README.md).
 - ✅ **Recovered Ancient City:** matched arrival and cold Continue, retained Fire Crystal, fire scene and native Wisp encounter verified. [Evidence](src/ancient-city-recovery/README.md).
 - ✅ **Recovered Wisp and Gray Cave:** Flood loadout, adapter-free win, English victory captions and Reborn hint, Wind Pendant clue, clean cave arrival, and native cold Continue verified. [Evidence](src/wisp-gray-cave-recovery/README.md).
-- ⬜ **Next recovered route:** defeat Gorgon, retain the Wind Pendant across a restart, and test the flame gate without the adapter.
+- ✅ **Recovered Gray Cave alcove:** native chest pickup, clean battle banner, Troll victory, Gorgon encounter, and flame gate without the Pendant verified. [Evidence](src/gray-cave-alcove-recovery/README.md).
+- ⬜ **Next recovered route:** defeat Gorgon, retain the Wind Pendant after restart, and test the positive flame-gate crossing.
 - ⬜ **Next campaign route:** restore the exact late development build and native Twin Peaks battery, clear both phases, verify the reward and confirm the post-victory return.
 
 - ✅ **Dragon’s Den chests:** English HP Essence and Fire Crystal captions, cold inventory checks, and matched save exports. [Evidence](src/dragons-den-chests/README.md).

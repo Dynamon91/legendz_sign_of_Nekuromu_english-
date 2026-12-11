@@ -279,9 +279,14 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - Equipped Flood through native Skills, defeated level-12 Wisp without the adapter, earned a Magic Stone, and reached level 8. Wisp’s Wind Pendant clue leads to Gray Cave.
 - Restored the new-move and Magic Stone tickers, translated the Reborn hint, and removed the duplicate Japanese Gray Cave subtitle. Native cold Continue retained the Magic Stone in Gray Cave. [Replays and screenshots](src/wisp-gray-cave-recovery/README.md).
 
+## Recovered Gray Cave alcove and Gorgon
+
+- Translated the Stone Cure chest notice, verified its cold inventory, and removed the duplicate Japanese Limestone Cave battle subtitle.
+- Reached Gorgon from the lower path and started the native battle after a full restart. A separate Flood replay defeated Troll and retained its Stone Cure drop. Muspel’s flames still blocked the post-Wisp save without the Pendant. [Replays and screenshots](src/gray-cave-alcove-recovery/README.md).
+
 ## Next milestone step
 
-Defeat Gorgon, verify the Wind Pendant after a restart, and test the flame gate without the adapter.
+Defeat Gorgon, verify the Wind Pendant after a restart, and test the positive flame-gate crossing.
 
 ## Updating this tracker
 

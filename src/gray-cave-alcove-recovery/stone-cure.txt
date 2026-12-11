@@ -1,0 +1,37 @@
+battery @GRAY_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot entrance.png
+run 130 4,7
+run 500
+run 16 6
+run 45
+shot chest-pre.png
+run 7 8
+run 230
+shot chest-loot.png
+run 7 8
+run 185
+run 7 3
+run 180
+run 7 5
+run 55
+run 7 8
+run 175
+shot chest-inventory.png
+run 7 0
+run 90
+run 7 5
+run 50
+run 7 8
+run 190
+shot chest-save-confirm.png
+run 7 8
+run 775
+shot chest-saved.png
+savebattery result.sav
