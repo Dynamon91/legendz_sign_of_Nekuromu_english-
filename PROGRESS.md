@@ -200,9 +200,14 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - ✅ Verified defeat returns to Mydous and cold Continue works. Translated the element chart and V Drive announcement. [Screenshots and controller replays](src/shiron-harpy/README.md).
 - ⬜ Harpy victory, the reward and the post-victory story handoff remain open.
 
+## Depleted-move caption and build recovery
+
+- Staged English text for both actor variants of the Japanese no-usable-move message. Both records passed byte-scope tests; 16 native mGBA opening frames matched the unmodified public preview. The battle scene itself still needs live proof. [Source and test notes](src/no-move-caption/README.md).
+- The clean ROM and public preview were recovered. The exact late development build and upper-ridge battery are still needed to resume the Twin Peaks replay. The public preview is unchanged.
+
 ## Next milestone step
 
-Resupply or verify a sustainable skill loadout, clear both phases, and confirm the post-victory handoff.
+Restore the exact Twin Peaks test inputs, verify the caption live, clear both fight phases, and confirm the reward and story handoff.
 
 ## Updating this tracker
 

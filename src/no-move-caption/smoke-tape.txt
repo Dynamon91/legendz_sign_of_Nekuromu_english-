@@ -1,0 +1,325 @@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 5
+run 122
+run 8 8
+run 245
+shot new.png
+run 7 8
+run 150
+shot new-0.png
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+shot new-10.png
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+shot new-20.png
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+shot new-30.png
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+shot new-40.png
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+shot new-50.png
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+shot new-60.png
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+shot new-70.png
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+shot new-80.png
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+shot new-90.png
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+shot new-100.png
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+shot new-110.png
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+shot new-120.png
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+shot new-130.png
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+shot new-140.png
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
+run 7 8
+run 150
