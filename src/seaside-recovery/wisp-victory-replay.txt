@@ -1,0 +1,150 @@
+battery @MIDDLESOUTH_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 432
+run 23 5
+run 5
+run 23 5
+run 5
+run 23 5,6
+run 5
+run 23 5,6
+run 5
+run 23 5
+run 5
+shot shallows.png
+run 145 5
+run 15
+shot island.png
+run 145 5
+run 15
+run 75 4,6
+run 120
+shot rival.png
+run 650
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 8
+run 25
+shot w08-0.png
+run 25
+shot w08-1.png
+run 25
+shot w08-2.png
+run 25
+shot w08-3.png
+run 25
+shot w08-4.png
+run 7 8
+run 25
+shot w09-0.png
+run 25
+shot w09-1.png
+run 25
+shot w09-2.png
+run 25
+shot w09-3.png
+run 25
+shot w09-4.png
+run 7 8
+run 25
+shot w10-0.png
+run 25
+shot w10-1.png
+run 25
+shot w10-2.png
+run 25
+shot w10-3.png
+run 25
+shot w10-4.png
+run 7 8
+run 25
+shot w11-0.png
+run 25
+shot w11-1.png
+run 25
+shot w11-2.png
+run 25
+shot w11-3.png
+run 25
+shot w11-4.png
+run 7 8
+run 25
+shot w12-0.png
+run 25
+shot w12-1.png
+run 25
+shot w12-2.png
+run 25
+shot w12-3.png
+run 25
+shot w12-4.png
+run 7 8
+run 25
+shot w13-0.png
+run 25
+shot w13-1.png
+run 25
+shot w13-2.png
+run 25
+shot w13-3.png
+run 25
+shot w13-4.png
+run 7 8
+run 25
+shot w14-0.png
+run 25
+shot w14-1.png
+run 25
+shot w14-2.png
+run 25
+shot w14-3.png
+run 25
+shot w14-4.png
+run 7 8
+run 25
+shot w15-0.png
+run 25
+shot w15-1.png
+run 25
+shot w15-2.png
+run 25
+shot w15-3.png
+run 25
+shot w15-4.png
+run 7 8
+run 125
+run 7 8
+run 125
+run 7 3
+run 180
+shot summary.png
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+shot confirm.png
+run 7 8
+run 775
+shot saved.png
+savebattery wisp.sav

@@ -210,9 +210,14 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - Both names and the narrower English suffix were captured in a native mGBA renderer fixture. The real depleted-move trigger still needs a gameplay test. [Screenshots and test source](src/no-move-battle-qa/README.md).
 - Rebuilt the adapter-free opening from power-on through Giant Crab to a native Middlesouth save. The unmodified preview and spacing candidate matched on the native save and cold Continue. The fitted caption also passed the continued opening segment. Twin Peaks is not yet recovered.
 
+## Recovered Seaside Path route
+
+- Crossed the shallows on the rebuilt campaign and cold-continued inside Seaside Path. Matched saves verified the clean English arrival banner does not change progress.
+- Restored the English attack notice in a real Wisp battle. Both builds earned 16 XP and wrote identical saved games. The new checkpoint still does not verify the actual depleted-move trigger. [Replays and screenshots](src/seaside-recovery/README.md).
+
 ## Next milestone step
 
-Restore the late Twin Peaks build and save, verify the actual depleted-move trigger there, then clear both fights and confirm the reward and story handoff.
+Cross the remaining cave rooms to the village and ferry on the recovered campaign, while rebuilding the Twin Peaks test inputs.
 
 ## Updating this tracker
 
