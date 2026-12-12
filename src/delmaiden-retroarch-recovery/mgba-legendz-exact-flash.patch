@@ -1,0 +1,21 @@
+diff --git a/src/gba/overrides.c b/src/gba/overrides.c
+index 21d387b..e6323ef 100644
+--- a/src/gba/overrides.c
++++ b/src/gba/overrides.c
+@@ -427,6 +427,16 @@ void GBAOverrideApplyDefaults(struct GBA* gba, const struct Configuration* overr
+ 			override.vbaBugCompat = true;
+ 			GBAOverrideApply(gba, &override);
+ 		} else if (GBAOverrideFind(overrides, &override)) {
++			/* Legendz Windows/Linux experiment: enable a complete load only
++			 * for the verified ROM built with durable Virtual Doll storage.
++			 * Keep retail BLVJ, user special overrides, RTC, and other carts intact. */
++			if (override.savetype == SAVEDATA_FLASH512 &&
++			    !memcmp(override.id, "BLVJ", 4) &&
++			    (gba->romCrc32 == 0x6DECB0C5u || gba->romCrc32 == 0x2F1A23DAu || gba->romCrc32 == 0x95755F7Bu) &&
++			    gba->memory.romSize == 0x02000000 &&
++			    !memcmp((const uint8_t*) gba->memory.rom + 0xFC6840, "FLASH1M_V103", 12)) {
++				override.savetype = SAVEDATA_FLASH1M;
++			}
+ 			GBAOverrideApply(gba, &override);
+ 		}
+ 	}

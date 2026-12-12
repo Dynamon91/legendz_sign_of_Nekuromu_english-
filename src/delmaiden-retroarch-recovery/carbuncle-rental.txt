@@ -1,0 +1,83 @@
+battery @NEZAD_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+run 210 4,6
+run 125
+run 120 4,7
+run 125
+run 110 4,6
+run 125
+run 75 4,6
+run 125
+run 7 8
+run 190
+run 31 4,6
+run 125
+run 7 8
+run 210
+run 10 4
+run 70
+run 7 8
+run 210
+run 7 8
+run 190
+run 7 8
+run 190
+run 7 8
+run 190
+run 7 8
+run 190
+run 7 8
+run 190
+run 7 8
+run 190
+run 7 8
+run 190
+run 7 8
+run 190
+run 7 8
+run 190
+run 7 8
+run 190
+run 7 8
+run 190
+run 7 8
+run 190
+run 7 8
+run 190
+run 7 8
+run 190
+run 7 8
+run 190
+run 7 8
+run 190
+run 7 0
+run 125
+run 7 7
+run 70
+run 7 8
+run 185
+run 7 8
+run 185
+run 0 4,7
+run 103
+run 7 8
+run 263
+run 7 8
+run 263
+run 7 8
+run 293
+shot carbuncle-7840.png
+run 190
+run 7 8
+run 213
+shot carbuncle-8250.png
+run 60
+run 7 8
+run 193
+shot carbuncle-8510.png

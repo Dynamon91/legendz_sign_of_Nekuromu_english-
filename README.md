@@ -6,7 +6,9 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 
 ## Current playable checkpoint
 
-[Latest checkpoint: Lakeside House, Nezad rentals and Soul Doll saves](src/rooth-soul-doll-recovery/) · [Screenshots](preview/rooth-soul-doll-recovery.png)
+[Latest checkpoint: Delmaiden, rental dialogue and RetroArch saves](src/delmaiden-retroarch-recovery/) · [Screenshots](preview/delmaiden-retroarch-recovery.png)
+
+[Lakeside House and Soul Doll save work](src/rooth-soul-doll-recovery/)
 
 **New Game Warning English Preview · 4/10 whole-project milestones verified**
 

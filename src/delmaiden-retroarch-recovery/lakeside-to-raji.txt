@@ -1,0 +1,451 @@
+battery @LAKESIDE_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot start.png
+run 35 6
+run 44
+run 45 5
+run 125
+shot nearout.png
+run 45 6
+run 120
+shot exit.png
+run 260
+run 23 5
+run 23 5
+run 23 5
+run 23 5
+run 23 5
+run 23 5
+run 23 5
+run 23 5,7
+run 23 7
+run 23 7
+run 23 7
+run 23 5
+run 23 5
+run 23 5
+run 23 5
+run 23 5
+run 23 5
+run 23 5
+run 23 5
+run 23 5,7
+run 23 7
+run 23 4,7
+run 23 7
+run 23 7
+run 8 7
+run 8 6
+run 200 7
+run 520
+shot crossing.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 950
+shot crossfled.png
+run 220 4
+run 200 4
+run 550
+shot bank.png
+shot bank2.png
+run 210 6
+run 220 4
+run 190 6
+run 100
+shot western.png
+run 650
+shot serp.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 950
+run 65 6
+run 60
+run 220 4
+run 125
+shot crossingNorth.png
+run 180 4,7
+run 120
+shot crossingNE.png
+run 120 6
+run 160
+shot townapproach.png
+run 180 4
+run 152 4,7
+run 155 6
+run 290
+run 7 3
+run 150
+shot field-name.png
+run 7 0
+run 80
+run 180 6
+run 200 4
+run 220
+shot bazaar.png
+run 170 6
+run 130 4
+run 180 4,7
+run 140 4
+run 80 7
+run 165 4
+run 80 7
+run 330
+run 95 7
+run 100 4
+run 7 8
+run 210
+run 16 5
+run 7 8
+run 210
+shot raji.png
+run 7 8
+run 210
+run 130 7
+run 36 5
+run 57 7
+run 100 4
+run 330
+run 95 7
+run 100 4
+run 30 5
+run 7 8
+run 210
+shot chief-01.png
+run 7 8
+run 165
+shot chief-02.png
+run 7 8
+run 165
+shot afterelder.png
+run 7 8
+run 170
+run 7 8
+run 170
+run 7 8
+run 170
+shot elderdone.png
+run 7 0
+run 80
+run 95 4
+run 110
+shot plaza1.png
+run 7 8
+run 180
+shot silent.png
+run 65 7
+run 120
+shot plaza2.png
+run 7 8
+run 180
+run 120 4
+run 125
+shot plaza3.png
+run 7 8
+run 180
+run 120 4
+run 125
+shot plaza4.png
+run 72 7
+run 85
+shot plaza5.png
+run 140 4
+run 105
+shot plaza6.png
+run 90 5
+run 85
+shot plaza7.png
+run 120 7
+run 85
+shot plaza8.png
+run 150 4
+run 115
+shot plaza9.png
+run 110 5
+run 85
+shot shopout.png
+run 130 6
+run 85
+shot lookn.png
+run 90 4
+run 85
+shot rooftown.png
+run 85 6
+run 90
+shot upperleft.png
+run 170 4
+run 100
+shot square.png
+run 135 4,7
+run 100
+shot sq2.png
+run 140 6
+run 110
+shot bluegate.png
+run 110 4
+run 105
+shot inblue.png
+run 58 6
+run 115
+shot blueroom.png
+run 180 6
+run 85
+shot court.png
+run 125 6
+run 115
+shot court2.png
+run 45 4
+run 55
+run 150 6
+run 95
+shot court3.png
+run 150 4
+run 100
+shot court4.png
+run 160 6
+run 115
+shot court5.png
+run 42 4
+run 40
+run 135 6
+run 105
+shot court6.png
+run 72 4
+run 85
+shot court7.png
+run 7 8
+run 175
+shot guard.png
+run 7 8
+run 180
+run 7 8
+run 180
+run 66 5
+run 85
+shot court8.png
+run 160 7
+run 100
+shot summaryexit.png
+run 7 0
+run 180
+shot close1.png
+run 7 8
+run 180
+shot close2.png
+run 7 8
+run 180
+run 7 0
+run 180
+shot close3.png
+run 7 8
+run 180
+run 7 8
+run 180
+run 7 8
+run 180
+shot close4.png
+run 7 7
+run 85
+run 7 8
+run 185
+run 7 8
+run 185
+run 7 8
+run 185
+run 80 7
+run 85
+shot exittemple.png
+run 7 0
+run 180
+run 7 0
+run 180
+shot nojob.png
+run 85 7
+run 85
+shot goout.png
+run 7 8
+run 180
+run 95 7
+run 100
+shot goout2.png
+run 95 7
+run 95
+run 95 5
+run 95
+shot goout3.png
+run 7 8
+run 180
+run 120 7
+run 95
+run 110 5
+run 105
+shot return1.png
+run 120 7
+run 85
+shot return2.png
+run 105 5
+run 90
+shot return3.png
+run 90 5
+run 85
+run 220 7
+run 120
+shot return4.png
+run 85 5
+run 90
+shot return5.png
+run 100 5
+run 85
+shot main1.png
+run 110 6
+run 110
+shot main2.png
+run 115 5
+run 85
+shot squareSouth.png
+run 150 7
+run 95
+shot squareSE.png
+run 75 7
+run 40
+run 155 5
+run 85
+shot backplaza.png
+run 115 5
+run 85
+shot westbaz.png
+run 90 6
+run 100
+shot westbaz2.png
+run 64 7
+run 85
+shot stairs1.png
+run 85 5
+run 100
+shot stairs2.png
+run 58 6
+run 85
+shot stairs3.png
+run 65 5
+run 90
+shot stairs4.png
+run 115 7
+run 85
+shot eastbaz.png
+run 110 4
+run 100
+shot eastup.png
+run 38 7
+run 50
+run 150 4
+run 100
+shot otherstairs.png
+run 20 6
+run 50
+run 90 4
+run 100
+shot otherstairs2.png
+run 125 4
+run 85
+shot sideplaza.png
+run 72 7
+run 90
+shot sideturn.png
+run 22 5
+run 50
+run 82 7
+run 85
+shot manorpath.png
+run 100 4
+run 105
+shot manordoor.png
+run 18 7
+run 44
+run 78 4
+run 100
+shot manorinside.png
+run 100 4
+run 85
+shot man1.png
+run 90 7
+run 95
+shot man2.png
+run 18 5
+run 55
+run 7 8
+run 180
+shot rajifirst.png
+run 7 8
+run 180
+shot rajiline2.png
+run 7 8
+run 180
+shot rajiline3.png
+run 7 8
+run 180
+shot rajiline4.png
+run 7 8
+run 180
+shot rajiline5.png
+run 7 8
+run 180
+shot rajiline6.png
+run 7 8
+run 180
+shot rajiline7.png
+run 7 8
+run 180
+shot rajiline8.png
+run 7 8
+run 180
+shot rajiline9.png
+run 7 8
+run 180
+shot rajiline10.png
+run 7 8
+run 180
+shot rajiline11.png
+run 7 8
+run 180
+shot rajiline12.png
+run 7 8
+run 180
+shot rajiline13.png
+run 7 8
+run 180
+shot raji14.png
+run 7 8
+run 180
+shot raji15.png
+run 7 8
+run 180
+shot raji16.png
+run 7 8
+run 165
+shot raji17.png
+run 7 3
+run 180
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+shot saveconfirm.png
+run 7 8
+run 775
+shot saved.png
+savebattery delmaiden-native.sav
