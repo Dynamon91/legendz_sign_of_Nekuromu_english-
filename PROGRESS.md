@@ -313,9 +313,13 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 - Corrected the previous route diagnosis. The empty sigil is the outer room. Its northwestern passage leads to the second sigil room with Muspel, who still starts Greedo after a loss. Cold Continue preserved both supplies and the Mystic Vial healed Ally in battle. The recovery caption now reads “HP up!” [Evidence](src/greedo-retry-route/README.md).
 
+## Recovered Greedo victory
+
+- Level-9 Ally defeated level-14 Greedo with Flood in the native adapter-free rematch and reached level-16 Muspel. Localized the named item-use ticker and both Power Stone boost displays. [Screenshots and replays](src/greedo-clear-muspel/README.md).
+
 ## Next milestone step
 
-Defeat Greedo and Muspel from the recovered room, then verify the reward and the Nezad handoff.
+Defeat Muspel, then verify the reward and the Nezad handoff.
 
 ## Updating this tracker
 

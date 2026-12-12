@@ -28,6 +28,8 @@ In the same desktop SkyEmu v4 core, I started a new Windhome quest, fully restar
 
 ## Gameplay preview
 
+[Greedo cleared and Power Stone graphics localized](preview/greedo-clear-muspel.png)
+
 [Greedo rematch: verified room and English HP recovery](preview/greedo-retry-route.png)
 
 [Greedo rematch: Mystic Vial and cold Continue](preview/rematch-mystic-vial.png)
