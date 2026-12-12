@@ -317,9 +317,13 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 - Level-9 Ally defeated level-14 Greedo with Flood in the native adapter-free rematch and reached level-16 Muspel. Localized the named item-use ticker and both Power Stone boost displays. [Screenshots and replays](src/greedo-clear-muspel/README.md).
 
+## Recovered Muspel victory
+
+- Level-9 Ally defeated both Ancient City bosses with Flood and a Mystic Vial, reached level 10, and kept the Fire Crystal after a full restart. A separate closing input earned a Flame Card. The English cutscene pointed to Leila in Nezad. [Screenshots and replays](src/muspel-victory-recovery/README.md).
+
 ## Next milestone step
 
-Defeat Muspel, then verify the reward and the Nezad handoff.
+Return to Nezad, speak to Leila, and verify the forest gate.
 
 ## Updating this tracker
 
