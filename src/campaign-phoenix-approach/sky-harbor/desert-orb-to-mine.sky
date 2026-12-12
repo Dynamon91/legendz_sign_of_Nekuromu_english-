@@ -1,0 +1,129 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+run 190 160
+shot m-01.ppm
+run 28 144
+shot m-02.ppm
+run 28 128
+shot m-03.ppm
+run 240 0
+run 190 160
+shot m-04.ppm
+run 190 128
+shot m-05.ppm
+run 190 144
+shot m-06.ppm
+run 190 32
+shot m-07.ppm
+run 190 160
+shot m-08.ppm
+run 190 32
+shot m-09.ppm
+run 165 96
+shot m-10.ppm
+run 190 32
+shot m-11.ppm
+run 190 160
+shot m-12.ppm
+run 600 0
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 480 0
+run 75 64
+shot m-13.ppm
+run 190 32
+shot m-14.ppm
+run 24 64
+shot m-15.ppm
+run 125 32
+shot m-16.ppm
+run 190 144
+shot m-17.ppm
+run 190 128
+shot m-18.ppm
+run 190 160
+shot m-19.ppm
+run 190 32
+shot m-20.ppm
+run 190 160
+shot m-21.ppm
+run 190 128
+shot m-22.ppm
+run 430 0
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 480 0
+run 190 160
+shot m-23.ppm
+run 190 128
+shot m-24.ppm
+run 190 32
+shot m-25.ppm
+run 190 32
+shot m-26.ppm
+run 190 96
+shot m-27.ppm
+run 190 64
+shot m-28.ppm
+run 580 0
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 480 0
+run 420 0
+run 110 160
+shot m-29.ppm
+run 125 0
+run 65 0
+run 71 32
+shot m-30.ppm
+run 18 32
+run 125 128
+shot m-31.ppm
+run 155 0
+run 580 0
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 750 0
+run 43 32
+shot m-32.ppm
+shot fm-align.ppm
+run 125 128
+shot m-33.ppm
+shot fm-enter.ppm
+run 160 0
+shot fm-inside.ppm
+run 150 0
+run 10 1024
+run 180 0
+shot mine-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+run 7 1
+run 775 0
+shot mine-saved.ppm
+inspect
+flush legendz.sav
+inspect

@@ -1,0 +1,99 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+run 135 128
+run 175 144
+run 170 128
+run 75 32
+run 190 128
+run 440 0
+shot hum-first.ppm
+run 7 1
+run 125 0
+run 7 1
+run 1050 0
+run 7 1
+run 125 0
+run 7 1
+run 1050 0
+shot liz-turn2.ppm
+run 7 1
+run 125 0
+run 7 1
+run 1150 0
+run 7 1
+run 125 0
+run 7 1
+run 1150 0
+run 7 1
+run 125 0
+run 7 1
+run 1150 0
+shot liz-turn5.ppm
+run 7 1
+run 180 0
+shot liz-end.ppm
+run 190 144
+run 190 16
+run 190 144
+run 190 80
+run 125 144
+run 125 128
+run 125 144
+run 130 0
+shot orb-approach.ppm
+run 7 1
+run 125 0
+run 7 1
+run 1120 0
+run 7 1
+run 125 0
+run 7 1
+run 1120 0
+run 7 1
+run 125 0
+run 7 1
+run 1120 0
+shot hum-turn3.ppm
+run 7 1
+run 125 0
+run 7 1
+run 520 0
+shot hum-win0.ppm
+run 520 0
+shot hum-win1.ppm
+run 7 1
+run 180 0
+shot hum-win2.ppm
+run 7 1
+run 180 0
+shot hum-out.ppm
+run 48 64
+run 18 0
+shot orb-left.ppm
+run 7 1
+run 180 0
+shot orb-read.ppm
+run 7 1
+run 190 0
+run 10 1024
+run 180 0
+shot orb-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+run 7 1
+run 775 0
+shot orb-saved.ppm
+inspect
+flush legendz.sav
+inspect
