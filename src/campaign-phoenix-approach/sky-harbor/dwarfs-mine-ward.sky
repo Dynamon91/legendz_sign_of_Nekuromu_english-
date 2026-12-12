@@ -1,0 +1,144 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+run 95 0
+run 190 16
+shot p01.ppm
+run 190 144
+shot p02.ppm
+run 190 16
+shot p03.ppm
+shot m3.ppm
+run 190 64
+shot p04.ppm
+run 610 0
+shot menu.ppm
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+shot flee.ppm
+run 7 1
+run 510 0
+shot field.ppm
+run 190 80
+shot p05.ppm
+run 190 64
+shot p06.ppm
+run 250 0
+run 40 80
+shot p07.ppm
+run 190 0
+run 145 128
+shot p08.ppm
+run 140 144
+shot p09.ppm
+run 190 16
+shot p10.ppm
+run 190 144
+shot p11.ppm
+run 190 128
+shot p12.ppm
+run 185 64
+shot p13.ppm
+run 190 80
+shot p14.ppm
+run 145 16
+shot p15.ppm
+run 470 0
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 710 0
+run 68 80
+shot p16.ppm
+run 190 16
+shot p17.ppm
+run 190 144
+shot p18.ppm
+run 190 64
+shot p19.ppm
+run 190 80
+shot p20.ppm
+run 190 16
+shot p21.ppm
+run 7 2
+run 125 0
+shot ifrit-menu.ppm
+run 7 128
+run 80 0
+shot ifrit-flee.ppm
+run 7 1
+run 820 0
+shot ifrit-after.ppm
+run 68 80
+run 190 16
+run 190 144
+run 190 64
+run 190 80
+run 190 16
+shot mine-room2.ppm
+run 35 32
+run 18 0
+shot mine-lower.ppm
+run 18 64
+run 18 0
+run 7 1
+run 190 0
+shot mine-chest.ppm
+run 7 1
+run 125 0
+run 42 16
+run 18 0
+shot rope-near.ppm
+run 67 128
+run 18 0
+shot rope-side.ppm
+run 33 16
+run 18 0
+shot rope-up.ppm
+run 400 0
+shot hum-m-menu.ppm
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+shot hum-m-flee.ppm
+run 7 1
+run 900 0
+shot hum-m-out.ppm
+run 64 128
+run 18 0
+shot rope-face.ppm
+run 42 16
+run 18 0
+shot rope-top.ppm
+run 85 64
+run 18 0
+shot ward-upper.ppm
+run 120 16
+run 18 0
+shot ward-route.ppm
+run 10 1024
+run 180 0
+shot ward-save-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+run 7 1
+run 775 0
+shot ward-saved.ppm
+inspect
+flush legendz.sav
+inspect

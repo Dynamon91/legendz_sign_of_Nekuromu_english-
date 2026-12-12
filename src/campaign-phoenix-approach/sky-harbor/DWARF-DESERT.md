@@ -21,4 +21,12 @@ Use the [Nezad development build](NEZAD-INVESTIGATION.md), exact ROM SHA-256 `2a
 
 ✅ The [mine entrance replay](desert-orb-to-mine.sky) crosses Kalahari East from the exact Element Orb output above. It uses the game's own retreat option for several road encounters. The resulting 131,072-byte native battery has SHA-256 `ebc53ab2000418e044ad291cbc266bef708cfbd5809277481ca13a426f4423e6`, reopens in a new process at (104,192), and retains the unchanged upper bank, original 288 Doll XP and 100 coins. [Mine arrival](../../preview/dwarfs-mine-arrival.png) · [Cold Continue](../../preview/dwarfs-mine-continue.png).
 
-**Next milestone step:** Reach the Blow crystal, prepare for Wyvern and clear the mine.
+
+## Mine supplies verified after restart
+
+✅ Opened the Ward Stone chest on the rope shelf and the HP Essence chest in the adjoining side room. The original items were still present after a fresh Continue at (0,32); inventory showed Ward Stone ×1, HP Essence ×1 and the Element Orb. The Essence was left unused. [Native chest and inventory captures](../../preview/mine-supply-check.png).
+
+- [Ward Stone replay](dwarfs-mine-ward.sky) starts from the mine entrance at `ebc53ab2…` and writes `ba9e57b37027c196e43d37b37b746107061dd5912375c772aae6a3cea1c6c890`, continued at (240,112).
+- [HP Essence replay](ward-to-hp-essence.sky) starts there and writes `94f9e06d618180328422ea8fbb8de996a281aa4ab56bb135031cd3fa3e7e8063`. Reopened byte-for-byte, 131,072 bytes, same native upper bank, original 288 Doll XP and no active quest.
+
+**Next milestone step:** Return to the mine rope route, reach the Blow crystal, then defeat Wyvern.

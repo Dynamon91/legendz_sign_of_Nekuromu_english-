@@ -1,0 +1,84 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+run 23 16
+run 18 0
+shot ward-upper1.ppm
+run 190 64
+run 18 0
+shot ward-west.ppm
+run 155 80
+run 18 0
+shot ward-west-north.ppm
+run 42 32
+run 18 0
+shot ward-lowpath.ppm
+run 105 64
+run 18 0
+shot ward-corridor.ppm
+run 90 80
+run 18 0
+shot ward-exit.ppm
+run 37 32
+run 18 0
+shot ward-lowercross.ppm
+run 78 64
+run 18 0
+shot ward-lowerleft.ppm
+run 70 80
+run 18 0
+shot ward-door-left.ppm
+run 42 144
+run 18 0
+shot ward-door-reached.ppm
+run 55 16
+run 18 0
+shot mine-next.ppm
+run 18 16
+run 18 0
+run 7 1
+run 190 0
+shot mine-next-chest.ppm
+run 8 64
+run 18 0
+run 7 1
+run 190 0
+shot mine-next-left.ppm
+run 12 16
+run 18 0
+run 7 1
+run 190 0
+shot mine-next-up.ppm
+run 23 128
+run 18 0
+run 30 16
+run 18 0
+shot chest-angle.ppm
+run 11 64
+run 18 0
+run 7 1
+run 190 0
+shot chest-open.ppm
+run 7 1
+run 190 0
+run 10 1024
+run 180 0
+shot essence-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+run 7 1
+run 775 0
+shot essence-saved.ppm
+inspect
+flush legendz.sav
+inspect
