@@ -309,9 +309,13 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 - Brought the Mystic Vial and Power Stone to Ancient City. The post-loss save cold-continues in the right room but Muspel is absent and the sigil does not restart the fight. The pre-loss control still works. Fixed the Power Stone chest label and cleaned the Mountain banner subtitle. [Evidence](src/greedo-rematch-roadblock/README.md).
 
+## Greedo retry route and healing text
+
+- Corrected the previous route diagnosis. The empty sigil is the outer room. Its northwestern passage leads to the second sigil room with Muspel, who still starts Greedo after a loss. Cold Continue preserved both supplies and the Mystic Vial healed Ally in battle. The recovery caption now reads “HP up!” [Evidence](src/greedo-retry-route/README.md).
+
 ## Next milestone step
 
-Diagnose and restore Greedo’s post-defeat retry, then verify both wins, the reward and Nezad handoff.
+Defeat Greedo and Muspel from the recovered room, then verify the reward and the Nezad handoff.
 
 ## Updating this tracker
 

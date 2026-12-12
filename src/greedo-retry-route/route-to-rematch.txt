@@ -1,0 +1,81 @@
+battery @POSTLOSS_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot initial.png
+run 22 6
+run 125
+shot q1.png
+run 27 6
+run 100
+shot q2.png
+run 10 4
+run 60
+shot q3.png
+run 7 8
+run 190
+shot q-talk.png
+run 27 7
+run 125
+shot qbase.png
+run 125 5
+run 240
+shot qexit.png
+run 125 4
+run 240
+shot qreturn.png
+run 45 6
+run 90
+shot qnear.png
+run 10 4
+run 50
+run 7 8
+run 190
+shot qsame.png
+run 29 5,6
+run 125
+shot qwest.png
+run 15 5
+run 125
+shot qmore.png
+run 130 4
+run 240
+shot qnorth.png
+run 225
+shot qfight.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 750
+shot qfled.png
+run 7 7
+run 100
+shot qalign.png
+run 145 4
+run 245
+shot qdoor.png
+shot boss-room.png
+run 7 3
+run 185
+run 7 5
+run 55
+run 7 8
+run 185
+shot boss-items.png
+run 7 0
+run 125
+run 7 5
+run 55
+run 7 8
+run 185
+shot boss-confirm.png
+run 7 8
+run 780
+shot boss-saved.png
+savebattery boss-ready.sav

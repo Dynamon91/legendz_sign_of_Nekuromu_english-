@@ -1,0 +1,112 @@
+battery @BOSS_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot cold-muspel.png
+run 18 6
+run 125
+shot near.png
+run 7 8
+run 185
+shot talk00.png
+run 7 8
+run 185
+shot talk01.png
+run 7 8
+run 185
+shot talk02.png
+run 7 8
+run 185
+shot talk03.png
+run 7 8
+run 185
+shot talk04.png
+run 7 8
+run 185
+shot talk05.png
+run 7 8
+run 185
+shot talk06.png
+run 7 8
+run 185
+shot talk07.png
+run 7 8
+run 185
+shot talk08.png
+run 7 8
+run 185
+shot talk09.png
+run 7 8
+run 185
+shot talk10.png
+run 7 8
+run 185
+shot talk11.png
+run 7 8
+run 185
+shot talk12.png
+run 7 8
+run 185
+shot talk13.png
+run 7 8
+run 185
+shot talk14.png
+run 7 8
+run 185
+shot talk15.png
+run 525
+shot fight.png
+run 7 5
+run 55
+run 7 8
+run 170
+run 7 5
+run 65
+run 7 5
+run 65
+shot vial-selected.png
+run 7 8
+run 65
+shot heal01.png
+run 65
+shot heal02.png
+run 65
+shot heal03.png
+run 65
+shot heal04.png
+run 65
+shot heal05.png
+run 65
+shot heal06.png
+run 65
+shot heal07.png
+run 65
+shot heal08.png
+run 65
+shot heal09.png
+run 65
+shot heal10.png
+run 65
+shot heal11.png
+run 65
+shot heal12.png
+run 65
+shot heal13.png
+run 65
+shot heal14.png
+run 65
+shot heal15.png
+run 65
+shot heal16.png
+run 180
+shot recovered.png
+run 7 5
+run 65
+run 7 8
+run 170
+shot spent-vial.png
+savebattery heal-export.sav

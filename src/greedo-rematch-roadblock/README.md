@@ -1,5 +1,7 @@
 # Greedo rematch: supplies and a missing encounter after defeat
 
+> **Correction:** This was the outer sigil room. The original retry still works after taking the passage to Muspel’s room. See [the verified rematch route](../greedo-retry-route/README.md).
+
 The level-9 recovery route brought **Mystic Vial** and **Power Stone** back to Ancient City without the Soul Doll Adapter. Power Stone comes from the chest on the three-rope cavern route. Its field pickup now matches the English inventory label. The original English **Mountain** battle banner is unchanged; only the small duplicate Japanese subtitle was removed.
 
 ## Rematch roadblock
