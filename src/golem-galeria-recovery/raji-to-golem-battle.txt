@@ -1,0 +1,126 @@
+battery @RAJI_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot start.png
+run 58 5
+run 85
+shot manorstairs.png
+run 165 6
+run 220
+shot outside.png
+run 190 5,6
+run 270
+shot manorroad.png
+run 185 5
+run 180 7
+run 140 5
+run 120
+shot bazaarroad.png
+run 200 7
+run 60 4
+run 160 7
+run 165 5
+run 210
+shot townexit.png
+run 190 4,7
+run 180 4
+run 200 6
+run 195 4
+run 110 4,6
+run 550
+shot forestpath.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 950
+shot fieldsafe.png
+run 125 6
+shot forest.png
+run 95
+shot forest-entry.png
+run 135
+run 300 4,6
+run 250
+run 230 4,6
+shot junction.png
+run 120 4
+run 180
+shot archapproach.png
+run 70 6
+run 125
+shot arch.png
+run 650
+shot trollmenu.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 950
+shot archsafe.png
+shot posttroll.png
+run 80 6
+run 95
+shot grove1.png
+run 65 4
+run 95
+shot grove2.png
+run 7 8
+run 210
+shot groveask.png
+run 7 8
+run 190
+shot groveanswer.png
+run 15 6
+run 80
+run 7 8
+run 210
+shot groveask2.png
+run 7 8
+run 190
+shot golem1.png
+run 7 8
+run 190
+shot golem2.png
+run 7 8
+run 190
+shot golem3.png
+run 7 8
+run 190
+shot golem4.png
+run 7 8
+run 190
+shot golem5.png
+run 7 8
+run 190
+shot golem6.png
+run 7 8
+run 190
+shot golem7.png
+run 7 8
+run 190
+shot golem8.png
+run 7 8
+run 190
+shot golem9.png
+run 7 8
+run 190
+shot golem10.png
+run 7 8
+run 190
+shot golem11.png
+run 7 8
+run 190
+shot golem12.png
+run 7 8
+run 190
+shot golem13.png

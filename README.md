@@ -6,7 +6,9 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 
 ## Current playable checkpoint
 
-[Latest checkpoint: Delmaiden, rental dialogue and RetroArch saves](src/delmaiden-retroarch-recovery/) · [Screenshots](preview/delmaiden-retroarch-recovery.png)
+[Latest checkpoint: Golem’s Forest and Galeria](src/golem-galeria-recovery/) · [Screenshots](preview/golem-galeria-recovery.png)
+
+[Delmaiden, rental dialogue and RetroArch saves](src/delmaiden-retroarch-recovery/)
 
 [Lakeside House and Soul Doll save work](src/rooth-soul-doll-recovery/)
 

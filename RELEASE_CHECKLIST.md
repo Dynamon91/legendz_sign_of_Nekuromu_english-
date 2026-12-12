@@ -109,9 +109,9 @@ This lab does not replace the current public preview.
 
 ### Current development checkpoint
 
-- ✅ Reached Raji’s manor and verified a native cold Continue.
-- ✅ Verified two full free-rental transactions with new English body dialogue. Their nameplates and the remaining rental dialogue are open.
-- ✅ Exact-ROM mGBA core preserves 128 KiB in desktop RetroArch; stock tested version does not. Android remains open.
-- ⬜ Full campaign, all profile/report branches, remaining English and credits still open.
+- ✅ Reached Galeria without the adapter and cold-continued there.
+- ✅ Reached the optional Golem fight; victory and kit reward remain unchecked.
+- ✅ Cleaned both arrival banners and the Forest battle subtitle.
+- ⬜ Android compatibility, remaining campaign, profiles, report branches, English and credits still open.
 
-**Next milestone step:** Enter Golem Forest and verify its guard encounter, translate the remaining rental nameplates, and test a native 128 KiB battery on Android.
+**Next milestone step:** Cross Undersea Path, verify the Cure crystal, and return to Raji’s optional kit quest separately.

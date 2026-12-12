@@ -35,6 +35,14 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - ✅ Reproduced stock desktop RetroArch save loss and verified an exact-ROM core fix on real 64 and 128 KiB copies. Phone compatibility remains open.
 - [Evidence and source](src/delmaiden-retroarch-recovery/README.md)
 
+
+### Golem’s Forest and Galeria
+
+- ✅ Reached and cold-reopened Galeria on the native upper-right trail.
+- ✅ Started the separate level-20 Golem encounter. The fight and kit recovery are not cleared.
+- ✅ Cleaned two field banners, the Galeria menu spelling and the Forest battle subheading.
+- [Evidence and source](src/golem-galeria-recovery/README.md)
+
 ## Open QA findings
 
 [Auto-Quest QA findings](QA.md). The optional Flash Lab now finishes two consecutive Wind Lea quests after restart and retains their XP. Clearbay Search Tip also returns to the field. The standard build still lacks cold-return Doll persistence. All region banners, site cards, and result labels are localized. The reward card and 12 English diary openings use larger lettering. Triton’s Clearbay clue and the Guide’s follow-up have passed a 26-page legibility check. The Surf Tor monument and linked reports are now English. Capekeep’s bridge, the flower memorial, and the Vampire’s Pearl directions are also in English. The diving reports, Shoal tide directions and Spriggan’s Pearl quest dialogue are now English. The Pearl reward and loan now work in the tested Flash Lab route. Packing the borrowed Pearl through Bring an item? → Key Items → Emerald Pearl activates Surf Tor and opens Ruby Peaks. The first Heat Bay quest cleared, and Carbuncle’s tonic rescue opened Gold Pit. A successful mining reward and Timber delivery still needs end-to-end testing. Live travel to the later regions still needs checking.
@@ -343,7 +351,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Enter Golem Forest and verify its guard encounter, translate the remaining rental nameplates, and test a native 128 KiB battery on Android.
+Cross Undersea Path, verify the Cure crystal, and return to Raji’s optional kit quest separately.
 
 ## Updating this tracker
 

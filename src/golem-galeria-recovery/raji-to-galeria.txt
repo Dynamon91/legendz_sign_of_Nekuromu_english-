@@ -1,0 +1,98 @@
+battery @RAJI_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot start.png
+run 58 5
+run 85
+shot manorstairs.png
+run 165 6
+run 220
+shot outside.png
+run 190 5,6
+run 270
+shot manorroad.png
+run 185 5
+run 180 7
+run 140 5
+run 120
+shot bazaarroad.png
+run 200 7
+run 60 4
+run 160 7
+run 165 5
+run 210
+shot townexit.png
+run 190 4,7
+run 180 4
+run 200 6
+run 195 4
+run 110 4,6
+run 550
+shot forestpath.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 950
+shot fieldsafe.png
+run 125 6
+shot forest.png
+run 95
+shot forest-entry.png
+run 135
+run 300 4,6
+run 250
+run 230 4,6
+shot junction.png
+shot common-junction.png
+run 180 4,7
+run 550
+shot path-next.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 950
+shot fled-path.png
+run 175 7
+run 150 4
+run 165 7
+run 100 4
+run 165 7
+shot galeria-entry.png
+run 100
+shot galeria-mid.png
+run 7 8
+run 1450
+shot actuallyfled.png
+run 175 7
+run 150 4
+run 165 7
+run 100 4
+run 165 7
+shot exitside.png
+run 120
+shot exitlate.png
+run 7 3
+run 180
+shot galeria-menu.png
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+shot saveconfirm.png
+run 7 8
+run 775
+shot saved.png
+savebattery galeria-native.sav
