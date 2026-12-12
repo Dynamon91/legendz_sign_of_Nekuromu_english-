@@ -1,0 +1,58 @@
+inspect
+run 375 0
+inspect
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot cold.ppm
+run 190 32
+run 120 0
+run 190 160
+run 120 0
+run 190 96
+run 120 0
+run 190 16
+run 120 0
+shot new-water.ppm
+run 600 0
+shot road-sal.hp.ppm
+run 7 1
+run 125 0
+run 7 1
+run 1600 0
+shot road-sal1.ppm
+run 7 1
+run 125 0
+run 7 1
+run 1500 0
+shot road-sal2.ppm
+run 7 1
+run 190 0
+run 190 64
+run 120 0
+run 190 32
+run 120 0
+run 190 128
+run 190 32
+run 120 0
+shot agadia-arrival.ppm
+run 600 0
+shot agadia-field.ppm
+run 7 1024
+run 190 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+run 7 1
+run 775 0
+shot agadia-saved.ppm
+inspect
+flush legendz.sav
+inspect

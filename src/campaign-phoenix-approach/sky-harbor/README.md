@@ -96,3 +96,18 @@ to the loot line; the gate was pixel-identical.
 
 **Next milestone step:** Reach Agadia Village and clear its original
 encounters on the same save, then continue toward the credits.
+
+## Agadia arrival
+
+From beyond Triton, the same native story defeated Salamand,
+received the English Spirit Dew reward, and reached Agadia Village.
+A fresh SkyEmu process reopened the native save at the village stairs
+(272,240) with the same Doll and 288 XP, no active Auto-Quest, and
+byte-identical upper-bank data. The output is 131,072 bytes, SHA-256
+`282809c1586dbd796279ea9d2be8f6f91920a53dba396c115a1072b9727d0c20`.
+Use `triton-to-agadia.sky` with the exact Triton checkpoint and
+`harbor-continue.sky` to cold-continue. The build remains 8dc43549….
+[Native captures](../../preview/agadia-sky.png).
+
+**Next milestone step:** Clear Agadia’s three encounters and boss on
+this same campaign and continue through the later story to the credits.
