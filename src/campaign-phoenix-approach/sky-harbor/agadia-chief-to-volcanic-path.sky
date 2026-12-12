@@ -1,0 +1,390 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+run 120 128
+run 100 0
+shot exit1.ppm
+run 70 128
+run 125 32
+run 190 128
+run 125 32
+run 100 0
+shot to-marinova.ppm
+run 160 16
+run 140 128
+run 190 64
+run 190 64
+run 190 80
+run 170 16
+run 190 16
+run 200 80
+run 190 64
+shot road-before.ppm
+run 7 2
+run 125 0
+shot road-menu.ppm
+run 150 0
+shot road-menu2.ppm
+run 7 16
+run 20 0
+shot road-up.ppm
+run 7 32
+run 25 0
+run 7 1
+run 125 0
+run 7 1
+run 700 0
+shot road-turn.ppm
+run 7 1
+run 125 0
+run 7 1
+run 700 0
+shot road-result.ppm
+run 7 1
+run 190 0
+shot road-loot.ppm
+run 820 0
+shot road-win.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot road-out.ppm
+run 48 64
+run 18 0
+shot road-pass.ppm
+run 110 80
+run 75 0
+shot road-north.ppm
+run 130 16
+run 18 0
+shot road-ledge.ppm
+run 130 80
+run 18 0
+shot road-west.ppm
+run 190 80
+run 120 0
+shot marinova-court.ppm
+run 190 80
+run 120 0
+shot marinova-court2.ppm
+run 125 80
+run 5 0
+run 7 1
+run 180 0
+shot marinova-contact.ppm
+run 7 1
+run 125 0
+run 53 64
+run 70 64
+run 65 64
+run 160 80
+run 130 0
+run 63 32
+run 70 64
+run 155 80
+run 140 0
+run 40 16
+run 190 80
+run 130 0
+run 34 128
+run 190 80
+run 135 0
+run 75 144
+run 190 16
+run 130 0
+run 165 16
+run 120 0
+run 190 64
+run 120 0
+run 58 128
+run 195 16
+run 120 0
+run 190 80
+run 120 0
+run 149 80
+run 5 0
+run 7 1
+run 175 0
+run 97 80
+run 7 1
+run 170 0
+shot temple-approach.ppm
+run 51 32
+run 9 0
+run 51 32
+run 9 0
+run 51 64
+run 9 0
+run 51 80
+run 9 0
+run 51 80
+run 9 0
+run 120 0
+shot market.ppm
+run 85 80
+run 9 0
+run 85 80
+run 9 0
+run 85 80
+run 9 0
+run 220 0
+shot temple-yard.ppm
+run 85 80
+run 9 0
+run 85 80
+run 9 0
+run 85 16
+run 9 0
+run 220 0
+run 150 80
+run 25 0
+run 7 1
+run 175 0
+shot mia-welcome.ppm
+run 7 1
+run 125 0
+shot mia-0.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot mia-8.ppm
+run 7 1
+run 125 0
+shot mia-9.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot mia-11.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot mia-15.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 175 160
+run 5 0
+run 7 1
+run 155 0
+run 190 160
+run 120 0
+run 190 32
+run 120 0
+run 190 160
+run 120 0
+run 190 160
+run 120 0
+run 190 160
+run 120 0
+run 200 128
+run 180 32
+run 190 160
+run 190 160
+run 190 160
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 190 160
+run 190 160
+run 190 160
+run 18 128
+run 5 0
+run 7 1
+run 155 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot triton-0.ppm
+run 7 1
+run 125 0
+shot triton-1.ppm
+run 7 1
+run 125 0
+shot triton-2.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 190 160
+run 125 0
+shot gate-crossed.ppm
+run 107 128
+shot banner.ppm
+run 18 0
+run 7 1024
+run 190 0
+shot path-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+shot path-confirm.ppm
+run 7 1
+run 775 0
+shot path-saved.ppm
+inspect
+run 150 0
+run 10 1024
+run 180 0
+shot path-menu2.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+run 7 1
+run 775 0
+shot path-actual-saved.ppm
+inspect
+flush legendz.sav
+inspect

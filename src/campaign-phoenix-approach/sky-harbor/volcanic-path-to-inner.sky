@@ -1,0 +1,68 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+run 83 128
+run 130 0
+run 190 144
+run 168 128
+run 160 144
+run 75 16
+run 190 144
+run 140 16
+shot pass-east.ppm
+run 800 0
+shot pass-fight.ppm
+run 7 1
+run 125 0
+run 7 1
+run 850 0
+run 7 1
+run 125 0
+run 7 1
+run 850 0
+shot pass-salamand.ppm
+run 7 1
+run 150 0
+run 7 1
+run 150 0
+shot pass-clear.ppm
+run 7 1
+run 190 0
+shot pass-move1.ppm
+run 7 1
+run 190 0
+shot pass-move2.ppm
+run 7 1
+run 190 0
+shot pass-move3.ppm
+run 180 80
+run 190 16
+run 190 144
+run 165 144
+run 190 16
+run 34 128
+run 93 16
+run 100 0
+shot inner-approach.ppm
+run 150 0
+run 10 1024
+run 180 0
+shot inner-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+run 7 1
+run 775 0
+shot inner-saved.ppm
+inspect
+flush legendz.sav
+inspect

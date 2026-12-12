@@ -1,0 +1,395 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+run 20 144
+run 18 0
+shot two-look.ppm
+run 7 1
+run 190 0
+shot two-talk.ppm
+run 48 64
+run 18 0
+shot two-left.ppm
+run 7 1
+run 190 0
+shot two-left-a.ppm
+run 55 64
+run 18 0
+shot two-cross.ppm
+run 7 1
+run 150 0
+shot two-cross-a.ppm
+run 39 16
+run 18 0
+shot two-north.ppm
+run 7 1
+run 190 0
+shot two-north-a.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot two-result.ppm
+run 7 1
+run 125 0
+shot two-mid1.ppm
+run 7 1
+run 40 0
+shot two-mid2.ppm
+run 7 1
+run 50 0
+shot two-mid3.ppm
+run 8 64
+run 18 0
+run 7 1
+run 130 0
+shot two-face.ppm
+run 7 1
+run 130 0
+shot two-again.ppm
+run 45 32
+run 18 0
+shot two-back.ppm
+run 36 80
+run 20 0
+shot two-diag.ppm
+run 7 1
+run 190 0
+shot two-diag-a.ppm
+run 12 2
+run 125 0
+shot two-b.ppm
+run 12 1024
+run 200 0
+shot two-start.ppm
+inspect
+run 7 1
+run 125 0
+shot two-fight.ppm
+run 7 1
+run 650 0
+shot two-hit.ppm
+run 7 1
+run 130 0
+shot two-after.ppm
+run 7 1
+run 125 0
+run 7 1
+run 650 0
+shot two-win.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot two-post.ppm
+run 130 0
+shot two-stop.ppm
+run 18 80
+run 20 0
+shot third-look.ppm
+run 7 1
+run 190 0
+shot third-talk.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot chim-stage.ppm
+run 150 0
+shot chim-field.ppm
+run 34 16
+run 20 0
+shot chim-near.ppm
+run 7 1
+run 230 0
+shot chim-line.ppm
+run 62 16
+run 18 0
+shot chim-step.ppm
+run 18 80
+run 20 0
+shot chim-diag.ppm
+run 7 1
+run 190 0
+shot chim-intro.ppm
+run 18 96
+run 18 0
+shot chim-ledge.ppm
+run 7 1
+run 190 0
+shot chim-trigger.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot boss-ready.ppm
+run 32 0
+shot boss-intro-text.ppm
+run 190 0
+shot boss-menu.ppm
+run 7 1
+run 125 0
+shot boss-claw.ppm
+run 7 1
+run 650 0
+shot boss-hit.ppm
+run 7 1
+run 125 0
+run 7 1
+run 650 0
+shot boss-turn2.ppm
+run 7 1
+run 125 0
+run 7 1
+run 650 0
+shot boss-turn3.ppm
+run 7 1
+run 125 0
+run 7 1
+run 700 0
+run 7 1
+run 125 0
+run 7 1
+run 700 0
+shot boss-end.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot chief-end.ppm
+run 55 32
+run 18 0
+shot chief-look.ppm
+run 7 1
+run 190 0
+shot chief-talk.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot chief-hand.ppm
+run 7 1024
+run 190 0
+shot chief-menu.ppm
+run 7 1
+run 190 0
+shot chief-field.ppm
+run 7 1024
+run 190 0
+shot chief-menu2.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+shot chief-confirm.ppm
+run 7 1
+run 775 0
+shot chief-saved.ppm
+inspect
+inspect
+run 7 1
+run 190 0
+run 7 1024
+run 190 0
+shot save-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+shot save-confirm.ppm
+run 7 1
+run 775 0
+shot save-complete.ppm
+inspect
+inspect
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot chief-clear-field.ppm
+run 7 1024
+run 190 0
+shot chief-save-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+shot actual-confirm.ppm
+run 7 1
+run 775 0
+shot actual-saved.ppm
+inspect
+flush legendz.sav
+inspect
