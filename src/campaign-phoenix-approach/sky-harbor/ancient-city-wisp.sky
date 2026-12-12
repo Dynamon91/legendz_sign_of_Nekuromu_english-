@@ -1,0 +1,139 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+run 230 16
+run 120 0
+shot ac-step.ppm
+run 730 0
+shot ac-random-ready.ppm
+run 7 1
+run 190 0
+shot ac-wisp-hello.ppm
+run 7 1
+run 180 0
+run 7 1
+run 180 0
+run 7 1
+run 180 0
+run 7 1
+run 180 0
+run 7 1
+run 180 0
+run 7 1
+run 180 0
+run 7 1
+run 180 0
+run 7 1
+run 180 0
+run 7 1
+run 180 0
+run 7 1
+run 180 0
+run 7 1
+run 180 0
+run 600 0
+shot ac-wisp-ready.ppm
+run 7 1
+run 125 0
+run 7 1
+run 1120 0
+run 7 1
+run 125 0
+run 7 1
+run 1120 0
+run 7 1
+run 125 0
+run 7 1
+run 1120 0
+shot ac-wisp-atk3.ppm
+run 7 32
+run 70 0
+run 7 1
+run 180 0
+shot ac-wisp-heal-ready.ppm
+run 7 1
+run 1200 0
+shot ac-wisp-healed.ppm
+run 7 1
+run 125 0
+run 7 1
+run 1130 0
+shot ac-wisp-atk4.ppm
+run 7 1
+run 125 0
+run 7 1
+run 730 0
+shot ac-wisp-victory.ppm
+run 7 1
+run 160 0
+shot ac-wisp-loot.ppm
+run 7 1
+run 160 0
+shot ac-wisp-after.ppm
+run 7 1
+run 130 0
+run 7 1
+run 130 0
+run 7 1
+run 130 0
+run 7 1
+run 130 0
+run 7 1
+run 130 0
+run 7 1
+run 130 0
+run 7 1
+run 130 0
+run 7 1
+run 130 0
+run 7 1
+run 130 0
+run 7 1
+run 130 0
+run 7 1
+run 130 0
+shot ac-wisp-clue.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot ac-fire-end.ppm
+run 10 1024
+run 180 0
+shot ac-post-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+run 7 1
+run 775 0
+shot ac-wisp-saved.ppm
+inspect
+flush legendz.sav
+inspect

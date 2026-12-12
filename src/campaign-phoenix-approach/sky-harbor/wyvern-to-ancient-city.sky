@@ -1,0 +1,398 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+run 260 160
+run 120 0
+shot pivot.ppm
+run 610 0
+run 7 32
+run 65 0
+run 7 128
+run 75 0
+run 7 1
+run 590 0
+run 610 0
+shot flee-1.ppm
+run 7 32
+run 65 0
+run 7 128
+run 75 0
+run 7 1
+run 760 0
+shot flee-2.ppm
+run 7 32
+run 65 0
+run 7 128
+run 75 0
+run 7 1
+run 760 0
+shot flee-3.ppm
+run 150 32
+run 120 0
+shot onward.ppm
+run 75 160
+run 475 0
+shot t1.ppm
+run 95 32
+run 475 0
+shot t2.ppm
+run 73 64
+run 45 0
+shot r3a.ppm
+run 25 32
+run 535 0
+shot r3b.ppm
+run 128 96
+run 440 0
+shot r2a.ppm
+run 25 128
+run 490 0
+shot r2b.ppm
+run 145 96
+run 120 0
+run 25 32
+run 120 0
+run 170 160
+run 120 0
+run 720 0
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 1150 0
+run 150 160
+run 120 0
+run 110 144
+run 120 0
+run 150 16
+run 120 0
+run 35 144
+run 120 0
+shot back3.ppm
+run 57 16
+run 212 80
+run 450 0
+shot b32.ppm
+run 20 32
+run 45 0
+shot b33.ppm
+run 85 64
+run 500 0
+shot b34.ppm
+run 16 128
+run 30 16
+run 500 0
+shot turn2.ppm
+run 21 64
+run 525 0
+shot b2goal.ppm
+run 49 144
+run 510 0
+shot ropeback.ppm
+run 80 16
+run 510 0
+shot ropeback2.ppm
+run 89 96
+run 21 32
+run 525 0
+shot wardgoal.ppm
+run 190 32
+run 480 0
+shot ward-south.ppm
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 1500 0
+shot ward-fled.ppm
+run 160 16
+run 120 0
+run 160 96
+run 120 0
+shot wardgoal.ppm
+run 190 32
+run 480 0
+shot ward-south.ppm
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 1500 0
+shot ward-fled.ppm
+run 155 32
+run 520 0
+shot ward-end.ppm
+run 7 128
+run 525 0
+shot startmine2.ppm
+run 85 160
+run 130 128
+run 85 144
+run 160 128
+run 490 0
+shot topmine.ppm
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 1350 0
+run 7 2
+run 190 0
+shot hum-return-menu.ppm
+run 200 0
+shot hum-return-menu2.ppm
+run 7 16
+run 70 0
+run 7 128
+run 70 0
+run 7 1
+run 1050 0
+shot hum-returned.ppm
+run 48 128
+run 18 0
+shot back-cave1.ppm
+run 85 144
+run 18 0
+shot back-cave2.ppm
+run 85 16
+run 18 0
+shot back-cave3.ppm
+run 78 128
+run 18 0
+shot back-cave4.ppm
+run 45 144
+run 18 0
+shot back-cave5.ppm
+run 75 16
+run 18 0
+shot back-cave6.ppm
+run 13 128
+run 18 0
+shot back-cave7.ppm
+run 36 16
+run 18 0
+shot back-cave8.ppm
+run 45 144
+run 18 0
+shot back-cave9.ppm
+run 118 160
+run 18 0
+shot back-cave10.ppm
+run 50 128
+run 18 0
+shot back-cave11.ppm
+run 85 64
+run 190 0
+shot backdoor-align.ppm
+run 16 128
+run 30 16
+run 300 0
+shot backdoor-facing.ppm
+run 21 64
+run 525 0
+shot backdoor-enter.ppm
+run 42 16
+run 190 0
+shot backdoor-up2.ppm
+run 32 80
+run 250 0
+shot backdoor-op.ppm
+run 28 128
+run 18 0
+shot dbl-align.ppm
+run 97 16
+run 100 0
+shot dbl-top.ppm
+run 80 96
+run 150 0
+shot dbl-next.ppm
+run 55 144
+run 18 0
+shot dbl-diag2.ppm
+run 100 16
+run 18 0
+shot dbl-up2.ppm
+run 590 0
+shot ret-min-menu.ppm
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 7 1
+run 920 0
+shot ret-min-passed.ppm
+run 95 16
+run 130 0
+shot dbl-rope-top.ppm
+run 65 16
+run 120 0
+shot back-upper-rope.ppm
+run 160 96
+run 120 0
+shot back-wardgoal.ppm
+run 190 32
+run 480 0
+shot back-ward-south.ppm
+run 155 32
+run 520 0
+shot back-ward-end.ppm
+run 7 128
+run 525 0
+shot back-startmine.ppm
+run 85 160
+run 130 128
+run 85 144
+run 160 128
+run 490 0
+shot back-topmine.ppm
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 1350 0
+run 190 144
+run 120 0
+shot g-flee.ppm
+run 15 160
+run 500 0
+shot g-ropa.ppm
+run 30 128
+run 525 0
+shot g-7.ppm
+run 140 32
+run 500 0
+shot n1.ppm
+run 165 96
+run 500 0
+shot n2.ppm
+run 500 0
+shot east.ppm
+run 120 80
+run 500 0
+shot east2.ppm
+run 220 16
+run 500 0
+shot east3.ppm
+run 220 128
+run 450 0
+shot out-7.ppm
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 1500 0
+shot out-flee.ppm
+run 190 144
+run 500 0
+shot out4.ppm
+run 130 80
+run 500 0
+shot outturn-4,6.ppm
+run 220 128
+run 480 0
+shot outsand.ppm
+run 220 160
+run 520 0
+shot outsand2.ppm
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 1500 0
+shot sandf.ppm
+run 220 128
+run 520 0
+shot day1.ppm
+run 180 160
+run 520 0
+shot day2.ppm
+run 75 16
+shot gate.ppm
+run 55 0
+run 65 0
+shot arrival.ppm
+run 300 0
+shot field.ppm
+run 0 0
+shot checkpoint-now.ppm
+run 23 80
+run 18 0
+shot old-align-field.ppm
+run 12 128
+run 18 0
+shot old-align2.ppm
+run 180 144
+run 120 0
+run 180 64
+run 120 0
+run 160 16
+run 120 0
+run 230 128
+run 120 0
+run 720 0
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 920 0
+run 230 160
+run 120 0
+run 230 128
+run 120 0
+run 135 160
+run 120 0
+run 48 32
+run 120 0
+run 14 128
+run 60 0
+shot outside-monument.ppm
+run 75 16
+run 120 0
+shot city-banner.ppm
+run 300 0
+shot city-field.ppm
+run 400 0
+shot city-wyrm-menu.ppm
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 7 1
+run 900 0
+shot city-wyrm-out.ppm
+run 72 128
+run 18 0
+shot monument-aligned.ppm
+run 90 16
+run 260 0
+shot city-actual.ppm
+run 150 0
+run 10 1024
+run 180 0
+shot ac-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+run 7 1
+run 775 0
+shot ac-saved.ppm
+inspect
+flush legendz.sav
+inspect

@@ -1,0 +1,111 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+run 98 32
+run 480 0
+run 225 160
+run 500 0
+shot city-exit.ppm
+run 210 128
+run 500 0
+run 230 16
+run 500 0
+run 218 80
+run 500 0
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 1500 0
+run 210 80
+run 500 0
+run 175 16
+run 500 0
+shot river-east.ppm
+run 75 80
+run 500 0
+shot river-crossed.ppm
+run 220 16
+run 530 0
+run 190 16
+run 510 0
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 1500 0
+run 100 64
+run 500 0
+run 80 80
+run 500 0
+run 37 128
+run 45 0
+shot cave-approach.ppm
+run 56 16
+run 110 0
+shot banner.ppm
+run 310 0
+shot gray-field.ppm
+inspect
+run 0 0
+shot gray-check.ppm
+run 7 2
+run 190 0
+run 7 16
+run 65 0
+run 7 128
+run 65 0
+shot g-flee2.ppm
+run 7 1
+run 1000 0
+shot g-field2.ppm
+run 230 16
+run 500 0
+shot g-north1.ppm
+run 218 80
+run 600 0
+shot g-north2.ppm
+run 210 80
+run 500 0
+run 175 16
+run 500 0
+shot new-river-east.ppm
+run 75 80
+run 500 0
+shot new-river-cross.ppm
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 7 1
+run 950 0
+run 175 16
+run 500 0
+shot new-river-east2.ppm
+run 75 80
+run 500 0
+shot new-river-cross2.ppm
+run 150 0
+run 10 1024
+run 180 0
+shot g-actual-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+run 7 1
+run 775 0
+shot g-actual-saved.ppm
+inspect
+flush legendz.sav
+inspect
