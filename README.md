@@ -5,6 +5,7 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 ![English title screen captured in mGBA](preview/title-screen.png)
 
 ## Current playable checkpoint
+[Campaign QA: Volcano approach and native retry](src/campaign-phoenix-approach/) · [Screenshots](preview/campaign-phoenix-approach.png)
 
 [Latest checkpoint: Clear Mind chest](src/fire-den-clear-mind/) · [Screenshots](preview/fire-den-clear-mind.png)
 

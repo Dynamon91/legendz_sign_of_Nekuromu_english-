@@ -1,0 +1,216 @@
+battery @CRIT_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot start.png
+run 72 6
+run 150 5
+shot junction.png
+run 130 6
+shot approach.png
+run 50 4
+shot up.png
+run 40 7
+shot east.png
+run 150 6
+shot upperwest.png
+run 170 4
+shot north.png
+run 180 7
+shot eastridge.png
+run 150 5
+shot southeast.png
+run 400
+shot battle.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot fled.png
+run 175 7
+shot wall.png
+run 70 7,5
+shot southeast2.png
+run 150 5
+shot downwall.png
+run 80 7
+shot rwall.png
+run 120 5
+shot swall.png
+run 85 6
+shot m1.png
+run 100 5
+shot m2.png
+run 90 7
+shot m3.png
+run 70 5
+shot m4.png
+run 80 7
+shot m5.png
+run 48 6
+run 105 5
+shot mid.png
+run 100 7
+shot far.png
+run 115 5
+shot lower.png
+run 190 7
+shot farlower.png
+run 530
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 105 5
+shot mid2.png
+run 130 6
+shot towest.png
+run 8 5
+run 7 8
+run 210
+run 70 5
+run 75
+shot downrope.png
+run 100 5,7
+shot crossrope.png
+run 7 8
+run 210
+shot tryrope.png
+run 115 5
+shot down3.png
+run 70 7
+shot right3.png
+run 96 5
+shot down3b.png
+run 80 7
+shot exit3.png
+run 185
+shot roomnew.png
+run 80 7
+shot roomright.png
+run 165 5,6
+shot diagonal.png
+run 130 5
+shot roomdown.png
+run 550
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot afterfight.png
+run 170 5,7
+shot loop1.png
+run 100 6
+shot loop2.png
+run 100 5
+shot loop3.png
+run 80 5,7
+run 100 7
+run 180
+shot lava.png
+run 7 8
+run 850
+shot afterescape.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot reassess.png
+run 170 5,7
+shot path1.png
+run 100 6
+shot path2.png
+run 100 5
+shot path3.png
+run 80 5,7
+shot path4.png
+run 100 7
+run 180
+shot lava2.png
+run 130 6
+shot rampL.png
+run 70 5
+shot downL.png
+run 75 5,6
+shot lowerL.png
+run 85 7,5
+shot lowerR.png
+run 770
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot newfield.png
+run 105 7
+shot bottomr.png
+run 130 5
+shot bottomd.png
+run 80 7
+shot bottomrr.png
+run 20 6
+run 10 5
+shot faceR.png
+run 7 8
+run 145
+shot ropehouse.png
+run 90 5
+run 75
+shot lavashelf.png
+run 110 6
+shot ramp2L.png
+run 105 5
+shot off2.png
+run 70 5,7
+shot across2.png
+run 80 7
+shot edge2.png
+run 100 5
+shot lowerground.png
+run 100 7
+shot loweast.png
+run 100 5
+shot lowsouth.png
+run 150 7
+shot lavaeast.png
+run 90 4
+shot lavanorth.png
+run 110 7
+shot lavaend.png
+run 660
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot lavaopen.png
+run 200 5
+shot lavacross.png
+run 150 7
+shot lavacross2.png
+run 7 3
+run 180
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+run 7 8
+run 775
+shot ready-saved.png
+savebattery phoenix-approach.sav

@@ -20,6 +20,11 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - [ ] Full New Game-to-ending playthrough without the adapter, including native progression, rewards, and save/continue.
 
 
+### Campaign: Volcano’s chamber
+
+- ✅ Reached Volcano through the upper lava route. Native saves cold-reopened at the approach and Delmaiden inn.
+- ⬜ Phoenix is not yet defeated on this branch. The first loss returned to the inn normally; a free rest restored the party at no coin cost. Keep working through the native campaign to the ending.
+
 ### Fire Den: Clear Mind
 
 - ✅ Used the right-hand rope to reach the chest and replaced the Japanese pickup caption with Clear Mind. The unchanged reward survived a cold Continue.
