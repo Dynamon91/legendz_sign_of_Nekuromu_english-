@@ -6,7 +6,9 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 
 ## Current playable checkpoint
 
-[Latest checkpoint: Fire Den’s lower shelf](src/fire-den-shelves-recovery/) · [Screenshots](preview/fire-den-shelves-recovery.png)
+[Latest checkpoint: Clear Mind chest](src/fire-den-clear-mind/) · [Screenshots](preview/fire-den-clear-mind.png)
+
+[Fire Den’s lower shelf](src/fire-den-shelves-recovery/)
 
 [Single-file saves, Fire Den, and rental text](src/fire-den-standalone-recovery/)
 

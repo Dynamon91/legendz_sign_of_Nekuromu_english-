@@ -17,6 +17,11 @@ Finish the game first. Keep the current public preview unchanged while translati
 - ✅ **English title screen and artwork.** Title and prompt render in the live game.
 - ✅ **English naming and playable opening.** Mixed case, digits and punctuation work within the native name limit.
 
+### Fire Den: Clear Mind
+
+- ✅ Used the right-hand rope to reach the chest and replaced the Japanese pickup caption with Clear Mind. The unchanged reward survived a cold Continue.
+- **Next milestone step:** Locate the upper lava exit to Volcano’s chamber; verify HP Essence and Fire Crystal on this branch.
+
 ## Still to do
 
 - ⬜ **Main campaign translation and review.** Play every chapter through the ending, checking dialogue, gates, names and line fit in the game. Ending dialogue is already translated; that is not a full-route verification.

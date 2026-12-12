@@ -20,6 +20,11 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - [ ] Full New Game-to-ending playthrough without the adapter, including native progression, rewards, and save/continue.
 
 
+### Fire Den: Clear Mind
+
+- ✅ Used the right-hand rope to reach the chest and replaced the Japanese pickup caption with Clear Mind. The unchanged reward survived a cold Continue.
+- **Next milestone step:** Locate the upper lava exit to Volcano’s chamber; verify HP Essence and Fire Crystal on this branch.
+
 ### Lakeside House, rentals, and the 64 KiB roadblock
 
 - ✅ Reached and cold-reopened Lakeside House after crossing Woods and Rooth Area. Removed duplicate Japanese from both arrival banners.
