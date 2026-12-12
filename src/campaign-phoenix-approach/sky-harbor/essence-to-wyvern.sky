@@ -1,0 +1,279 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+run 10 1024
+run 190 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+shot mine-inventory.ppm
+run 7 32
+run 35 0
+run 7 32
+run 35 0
+run 7 32
+run 35 0
+run 7 32
+run 35 0
+run 7 32
+run 35 0
+run 7 32
+run 35 0
+run 7 32
+run 35 0
+run 7 32
+run 35 0
+shot essence-inventory.ppm
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+run 64 160
+run 18 0
+shot essence-exit1.ppm
+run 45 32
+run 18 0
+shot essence-exit2.ppm
+run 660 0
+shot essence-battle.ppm
+run 7 32
+run 80 0
+run 7 128
+run 80 0
+run 7 1
+run 930 0
+shot essence-fled.ppm
+run 70 32
+run 18 0
+shot essence-door1.ppm
+run 7 16
+run 70 0
+run 7 16
+run 70 0
+shot gob-menu.ppm
+run 7 1
+run 125 0
+run 7 1
+run 1050 0
+run 7 1
+run 125 0
+run 7 1
+run 1050 0
+run 7 1
+run 125 0
+run 7 1
+run 1050 0
+shot gob-turn.ppm
+run 7 1
+run 125 0
+run 7 1
+run 1100 0
+run 7 1
+run 125 0
+run 7 1
+run 1100 0
+run 7 1
+run 190 0
+shot gob-after.ppm
+run 90 32
+run 18 0
+shot side-door.ppm
+run 48 32
+run 18 0
+shot main-shelf.ppm
+run 105 160
+run 18 0
+shot shelf-south.ppm
+run 220 0
+shot actual-pivot.ppm
+run 145 128
+run 18 0
+shot room-return-right.ppm
+run 140 144
+run 18 0
+shot room-return-diag.ppm
+run 190 16
+run 18 0
+shot room-return-up.ppm
+inspect
+run 190 64
+run 610 0
+shot old-p04.ppm
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 7 1
+run 875 0
+shot old-p05start.ppm
+run 190 80
+run 18 0
+shot old-p05.ppm
+run 190 64
+run 250 0
+shot old-p06.ppm
+run 40 80
+run 190 0
+run 145 128
+shot mine-map08.ppm
+run 140 144
+shot mine-map09.ppm
+run 190 16
+shot mine-map10.ppm
+run 190 144
+run 420 0
+shot mine-map11.ppm
+run 380 0
+shot pivot-fight.ppm
+run 7 32
+run 65 0
+run 7 128
+run 75 0
+shot pivot-flee.ppm
+run 7 1
+run 900 0
+shot pivot2.ppm
+run 37 128
+run 18 0
+shot pivot-align.ppm
+run 220 32
+run 18 0
+shot low-rope.ppm
+run 75 32
+run 230 0
+shot west-door.ppm
+run 8 16
+run 18 0
+run 36 64
+run 18 0
+shot lower-align2.ppm
+run 130 32
+run 18 0
+shot lower-desc2.ppm
+run 12 144
+run 18 0
+shot rope-align3.ppm
+run 72 32
+run 18 0
+shot rope-desc3.ppm
+run 105 32
+run 145 0
+shot rope-door3.ppm
+run 75 32
+run 230 0
+shot below-door4.ppm
+run 75 160
+run 105 160
+run 120 32
+run 500 0
+shot below-deeper.ppm
+run 150 32
+run 140 96
+run 120 0
+run 110 16
+run 100 0
+run 140 16
+run 620 0
+shot below-wyrm.ppm
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+shot below-flee.ppm
+run 7 1
+run 880 0
+shot rope1-here.ppm
+run 145 64
+run 60 0
+shot rope1-next.ppm
+run 110 16
+run 120 0
+shot rope2-here.ppm
+run 65 32
+run 18 0
+shot rope-southwalk.ppm
+run 185 64
+run 18 0
+shot rope-westwalk.ppm
+run 37 32
+run 18 0
+shot rope-stepdown.ppm
+run 65 64
+run 18 0
+shot rope-base.ppm
+run 110 16
+run 35 0
+shot rope-firstclimb.ppm
+run 85 16
+run 18 0
+shot rope1-top.ppm
+run 145 64
+run 60 0
+shot rope2-base.ppm
+run 110 16
+run 120 0
+shot rope2-top.ppm
+run 8 128
+run 18 0
+run 7 1
+run 190 0
+shot tan-chest.ppm
+run 7 1
+run 190 0
+run 45 32
+run 18 0
+shot middle-south.ppm
+run 135 64
+run 60 0
+shot middle-west.ppm
+run 110 16
+run 120 0
+shot middle-climb.ppm
+run 240 0
+shot wyrm-before.ppm
+run 7 32
+run 75 0
+run 7 128
+run 75 0
+run 7 1
+run 900 0
+run 20 32
+run 18 0
+shot mid-align.ppm
+run 145 64
+run 60 0
+shot mid-rope2.ppm
+run 110 16
+run 120 0
+shot mid-rope-top.ppm
+run 145 144
+run 120 0
+run 225 16
+run 120 0
+shot third-rope-top.ppm
+run 230 16
+run 250 0
+shot wyvern-approach.ppm
+run 150 0
+run 10 1024
+run 180 0
+shot wyvern-field-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+run 7 1
+run 775 0
+shot wyvern-approach-saved.ppm
+inspect
+flush legendz.sav
+inspect
