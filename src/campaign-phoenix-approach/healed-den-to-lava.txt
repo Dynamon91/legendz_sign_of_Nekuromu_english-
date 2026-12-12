@@ -1,0 +1,122 @@
+battery @BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot start.png
+run 290 7
+shot e1.png
+run 165 7
+shot e2.png
+run 210 7
+shot e3.png
+run 580
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot exitSal.png
+run 290 7
+shot f11.png
+run 165 7
+shot f12.png
+run 210 7
+shot f13.png
+run 52 6
+shot f14.png
+run 105 5
+shot f15.png
+run 128 6
+shot f16.png
+run 660
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot fd.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot fd2.png
+run 130 6
+run 8 5
+run 7 8
+run 210
+run 70 5
+run 75
+shot dR1.png
+run 100 5,7
+run 7 8
+run 210
+run 115 5
+shot dR2.png
+run 70 7
+run 96 5
+run 80 7
+run 185
+shot dRoom.png
+run 80 7
+run 165 5,6
+run 130 5
+run 550
+shot d2fight.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot d2flee.png
+run 155 5
+shot downr.png
+run 105 7
+shot bottomr.png
+run 130 5
+shot bottomd.png
+run 80 7
+shot bottomrr.png
+run 64 7
+shot loweast.png
+run 100 5
+shot lava.png
+run 150 7
+shot edgeL.png
+run 200 5
+shot downL.png
+run 150 7
+shot rightL.png
+run 180
+shot readyL.png
+run 660
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot lf.png
+run 55 7
+shot bossedge.png
+run 12 3
+run 180
+shot hpnow.png
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+run 7 8
+run 775
+shot lavaSave.png
+savebattery phoenix-healed-approach.sav

@@ -1,0 +1,459 @@
+battery @BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot start.png
+shot live.png
+run 125 7
+run 100
+shot sea1.png
+run 85 5
+run 105
+shot sea2.png
+run 90 4
+run 140
+shot backgal.png
+run 215 4
+run 110
+shot north.png
+run 25 5
+run 85
+shot forestturn.png
+run 35 4
+run 155
+shot exitforest.png
+run 140 7
+run 125
+shot forestedge.png
+run 195 4
+run 120
+shot gal-north1.png
+run 145 7
+run 110
+shot gal-north2.png
+run 650
+shot wait.png
+run 180 4
+shot uptry.png
+run 130 7
+shot rtry.png
+run 100 4
+run 250
+shot cave.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot clearfield.png
+run 95 6
+shot mleft.png
+run 180 4
+shot mtop.png
+run 90 4,7
+shot mtwo.png
+run 130
+shot sea.png
+run 12 3
+run 180
+shot seahp.png
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+run 7 8
+run 775
+shot seasave.png
+run 8 8
+run 100
+run 7 0
+run 120
+run 60 4
+run 90 7
+run 7 8
+run 150
+shot rope1.png
+run 40 7
+run 60 4
+run 80 7
+run 180 6
+run 7 8
+run 150
+shot rope2.png
+run 70 5
+run 70 7
+run 7 8
+run 150
+shot rope3.png
+run 120 5,6
+run 100 6
+run 100 4
+run 160
+shot urn.png
+run 70 5
+shot downrope.png
+run 100 7
+shot farwalk.png
+run 80 4
+shot farup.png
+run 80 7
+shot farright.png
+run 70 5
+run 40 5
+shot downby.png
+run 90 5,7
+shot eastdiag.png
+run 80 4,7
+shot updiag.png
+run 90 6
+shot leftlow.png
+run 8 8
+run 300
+shot ropeA.png
+run 180 5
+run 180
+shot ropeDown.png
+run 100 7
+shot bottomR.png
+run 100 5
+shot bottomD.png
+run 640
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot seaafter.png
+run 120 5,6
+shot seadiag.png
+run 100 6
+shot sealeft.png
+run 100 4
+run 160
+shot waterroom.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot seaafter2.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot seaafter3.png
+run 150 6
+shot underleft.png
+run 105 4
+run 125
+shot underup.png
+run 150 5
+run 170
+run 70 6
+shot toChest.png
+run 7 8
+run 210
+shot picked.png
+run 150 5
+run 175
+shot ropebot.png
+run 75 5
+shot toccc.png
+run 40 6
+shot toccc2.png
+run 7 8
+run 220
+shot got.png
+run 8 8
+run 160
+run 120 5,6
+shot underedge.png
+run 100 6
+shot underend.png
+run 100 4
+run 160
+shot undernew.png
+run 8 8
+run 170
+run 130 5
+run 170
+shot bottomX.png
+run 12 5
+shot cellX.png
+run 65 6
+shot traverseX.png
+run 95 5
+shot chestdown.png
+run 80 5,6
+shot toWater.png
+run 7 8
+run 200
+shot waterAct.png
+run 150 4
+run 160
+shot upperagain.png
+run 130 4
+shot upperedge.png
+run 175 7
+shot highR.png
+run 12 0
+run 150
+run 140 7
+run 160
+shot eastrun.png
+run 64 6
+run 170 4
+run 200
+shot RTP.png
+run 60 6
+shot upperL.png
+run 150 4
+shot upperUU.png
+run 47 6
+shot ro2.png
+run 55 5
+shot ro2f.png
+run 7 8
+run 160
+shot ro2a.png
+run 105 5
+run 160
+shot ro2land.png
+run 18 7
+shot r3near.png
+run 7 8
+run 160
+shot r3attach.png
+run 160 5
+run 160
+shot foot.png
+run 120 5,6
+run 100 6
+run 100 4
+run 160
+shot nextroom.png
+run 400
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot scafter.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot scafter2.png
+run 60 4
+run 200
+shot cave1.png
+run 220 4
+run 70 6
+run 180
+shot cave2.png
+run 150 4
+run 200 7
+run 100 4
+run 75 4
+run 55 4
+run 60 7
+run 120
+shot crystal.png
+run 100 5
+run 100
+shot lower.png
+run 145 7
+run 110
+shot far.png
+run 650
+shot wait2.png
+run 55 7
+run 85
+run 145 4
+run 115
+shot chest2.png
+run 90 6
+run 140
+run 90 4
+run 115
+shot finalrope.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot attempt.png
+run 55 7
+run 85
+run 145 4
+run 115
+shot chest3.png
+run 90 6
+run 140
+run 90 4
+run 115
+shot finalro.png
+run 7 8
+run 200
+run 130 4
+run 115
+shot upperwater.png
+run 140 7
+run 110
+shot nextledge.png
+run 48 5
+shot prepRamp.png
+run 105 6
+shot rampSide.png
+run 75 4
+shot upRamp.png
+run 150 4
+shot high1.png
+run 105 7
+shot high2.png
+run 105 4
+shot high3.png
+run 105 7
+shot high4.png
+run 420
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot oct2.png
+run 150 4
+shot cUpper.png
+run 105 7
+shot cER.png
+run 105 4
+shot cUP.png
+run 95 7
+shot cEast.png
+run 74 6
+shot oldDark.png
+run 80 4
+run 140
+shot newDark.png
+run 64 6
+shot newDleft.png
+run 55 7
+shot rupper1.png
+run 75 4
+shot rupper2.png
+run 7 8
+run 180
+shot rupper3.png
+run 105 4
+run 100
+shot elevated.png
+run 140 7
+run 110
+shot neledge.png
+run 72 4
+run 85
+shot xcur.png
+run 46 7
+run 90
+shot ycur.png
+run 48 4
+run 85
+run 33 7
+run 85
+run 7 8
+run 165
+shot cfixture.png
+run 30 5
+run 85
+run 48 7
+run 90
+run 30 4
+run 90
+run 350
+shot cskill.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot attemptserp.png
+run 48 7
+run 90
+run 30 4
+run 220
+shot crystal2.png
+run 7 8
+run 180
+shot touched.png
+run 18 4
+run 220
+shot crystal3.png
+run 7 8
+run 180
+shot foundC.png
+run 18 6
+run 180
+shot leftC.png
+run 7 8
+run 200
+shot learned.png
+run 12 3
+run 180
+shot statusC.png
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+run 7 8
+run 775
+shot saveC.png
+run 8 8
+run 100
+run 7 0
+run 140
+run 100 5
+run 650
+shot denwalk1.png
+run 90 6
+run 180 5
+run 180 6
+run 105
+shot denwalk2.png
+run 180 6
+run 120 4
+run 80 6
+run 110
+shot denapproach.png
+run 150
+run 12 3
+run 180
+shot denhealthy.png
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+run 7 8
+run 775
+shot healedDen.png
+savebattery healed-den.sav
