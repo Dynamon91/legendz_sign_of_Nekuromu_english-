@@ -6,7 +6,9 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 
 ## Current playable checkpoint
 
-[Latest checkpoint: single-file saves, Fire Den, and rental text](src/fire-den-standalone-recovery/) · [Screenshots](preview/fire-den-standalone-recovery.png)
+[Latest checkpoint: Fire Den’s lower shelf](src/fire-den-shelves-recovery/) · [Screenshots](preview/fire-den-shelves-recovery.png)
+
+[Single-file saves, Fire Den, and rental text](src/fire-den-standalone-recovery/)
 
 [Undersea Path, Cure, and Dragon’s Den](src/undersea-cure-den-recovery/)
 

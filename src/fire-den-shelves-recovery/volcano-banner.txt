@@ -1,0 +1,29 @@
+battery @CRIT_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot start.png
+run 72 6
+run 85
+shot crit-west.png
+run 150 5
+run 130
+shot pit-entry.png
+run 130 6
+run 85
+shot pit-left.png
+run 60 5
+run 115
+shot rope-room.png
+run 22 6
+run 85
+run 105 5
+run 110
+shot rope-mid.png
+run 130 6
+run 110
+shot rope-one.png

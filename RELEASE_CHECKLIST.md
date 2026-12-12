@@ -109,9 +109,8 @@ This lab does not replace the current public preview.
 
 ### Current development checkpoint
 
-- ✅ One normal 128 KiB file survived a second Wind Lea cycle on the stock SkyEmu v4 backend.
-- ✅ Verified Crit Stone and Cure; other targeted chests, remaining Den route, and boss open.
-- ✅ Verified two rental nameplates and Ifrit’s dialogue. Carbuncle nameplate stays original after width failure.
-- ⬜ Actual Android app, remaining campaign, profiles, report branches, English and credits still open.
+- ✅ Reopened the lower-shelf save with Aroma Dew and Dew Vial.
+- ✅ Verified the English Dew Vial caption and the clean Volcano battle heading.
+- ⬜ Volcano’s chamber/Phoenix, HP Essence and Fire Crystal pickups, Android app testing and the remaining project checks are open.
 
-**Next milestone step:** Verify HP Essence and Fire Crystal in this route, continue through the Den, and test the single-save workflow in the Android app.
+**Next milestone step:** Find the upper lava route to Volcano’s chamber and verify the HP Essence and Fire Crystal pickups.

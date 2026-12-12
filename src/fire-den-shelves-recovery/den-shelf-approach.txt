@@ -1,0 +1,123 @@
+battery @DEN_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot cold.png
+run 150 4,7
+run 550
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 170 7
+run 95 7
+run 180
+run 170 7
+run 60 4,7
+run 80 7
+run 160 7
+run 100 5,6
+run 22 7
+run 100 5
+run 550
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 150 5
+run 130 6
+run 35 5
+run 7 8
+run 210
+run 100 5,7
+run 7 8
+run 210
+run 115 5
+run 70 7
+run 96 5
+run 80 7
+shot entered3.png
+run 100 5,6
+run 22 7
+run 200 5
+run 130 6
+run 35 5
+run 7 8
+run 210
+run 100 5,7
+run 7 8
+run 210
+run 115 5
+run 70 7
+run 96 5
+run 80 7
+shot dest.png
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 130 6
+run 35 5
+run 7 8
+run 210
+run 100 5,7
+run 7 8
+run 210
+run 115 5
+run 70 7
+run 96 5
+run 80 7
+run 185
+shot room3-real.png
+run 80 7
+run 165 5,6
+run 130 5
+run 550
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 170 5,7
+run 100 6
+run 100 5
+run 80 5,7
+run 100 7
+run 180
+shot lava.png
+run 200 5
+run 150 7
+run 550
+run 7 5
+run 60
+run 7 7
+run 75
+run 7 8
+run 750
+run 130 4
+run 100 7
+run 180
+shot approach-shelf.png
+run 7 3
+run 180
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+run 7 8
+run 775
+shot ante-saved.png
+savebattery ante.sav
