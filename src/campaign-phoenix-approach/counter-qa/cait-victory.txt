@@ -1,0 +1,153 @@
+battery @STOCKED_TOWN@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+run 130 7
+run 170 5
+run 150 7
+run 48 7
+run 140 5
+run 200 7
+run 60 4
+run 160 7
+run 165 5
+run 210
+run 150 6
+run 600
+run 150 4
+run 140 6
+run 600
+run 65 5
+run 40 7
+run 65 6,5
+run 150 7,4
+run 105 4
+run 120 6
+run 625
+run 220 6
+run 105 4
+run 150 6
+run 575
+run 8 8
+run 85
+run 8 8
+run 1540
+shot pre.png
+run 8 8
+run 85
+run 8 8
+run 1750
+shot turn2.png
+shot turn2a.png
+run 8 8
+run 85
+run 8 8
+run 1750
+shot turn3.png
+shot turn3a.png
+run 8 5
+run 65
+run 8 8
+run 130
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 7
+run 65
+run 8 8
+run 1750
+shot heal1.png
+shot heal1a.png
+run 8 8
+run 85
+run 8 8
+run 1750
+run 8 8
+run 85
+run 8 8
+run 1750
+shot turn5.png
+shot turn5a.png
+run 8 5
+run 65
+run 8 8
+run 130
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 7
+run 65
+run 8 8
+run 1750
+run 8 8
+run 85
+run 8 8
+run 1750
+shot turn6.png
+shot turn6a.png
+run 8 8
+run 85
+run 8 8
+run 1750
+run 8 8
+run 85
+run 8 8
+run 1750
+shot turn8.png
+shot turn8a.png
+run 8 5
+run 65
+run 8 8
+run 130
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 7
+run 65
+run 8 8
+run 1750
+run 8 8
+run 85
+run 8 8
+run 700
+shot catWin.png
+shot catWinA.png
+run 8 8
+run 85
+run 8 8
+run 750
+shot catWin2.png
+run 220
+shot catReward.png
+run 12 3
+run 190
+shot caitHealth.png
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+run 7 8
+run 775
+savebattery rooth-cait.sav
+shot caitSaved.png
