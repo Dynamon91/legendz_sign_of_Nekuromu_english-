@@ -1,0 +1,181 @@
+battery @GALERIA_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot start.png
+shot live.png
+run 125 7
+run 100
+shot sea1.png
+run 85 5
+run 105
+shot sea2.png
+run 90 4
+run 140
+shot backgal.png
+run 215 4
+run 110
+shot north.png
+run 25 5
+run 85
+shot forestturn.png
+run 35 4
+run 155
+shot exitforest.png
+run 140 7
+run 125
+shot forestedge.png
+run 195 4
+run 120
+shot gal-north1.png
+run 145 7
+run 110
+shot gal-north2.png
+run 650
+shot wyrm-menu.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 950
+shot wyrm-out.png
+run 180 4
+run 115
+shot coast1.png
+run 130 7
+run 105
+shot coast2.png
+run 100 4
+run 550
+shot tunnel1.png
+run 60 4
+run 90 7
+run 7 8
+run 150
+shot rope1.png
+run 40 7
+run 60 4
+run 80 7
+run 180 6
+run 7 8
+run 150
+shot rope2.png
+run 70 5
+run 70 7
+run 7 8
+run 150
+shot rope3.png
+run 120 5,6
+run 100 6
+run 100 4
+run 160
+shot room3.png
+run 600
+shot underwater-fight.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 950
+shot water-fled.png
+run 60 4
+run 200
+shot caveadvance.png
+run 220 4
+run 70 6
+run 180
+shot caveadvance2.png
+run 150 4
+run 200 7
+run 100 4
+run 75 4
+run 55 4
+run 60 7
+run 120
+shot crystallook.png
+shot livecoord.png
+run 100 5
+run 100
+shot lowerwalk.png
+run 145 7
+run 110
+shot farwalk.png
+run 650
+shot secondseamenu.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 950
+shot water-fled2.png
+run 55 7
+run 85
+shot downramp.png
+run 145 4
+run 115
+shot chestway.png
+run 90 6
+run 140
+shot archcave.png
+run 90 4
+run 115
+shot ropefinal1.png
+run 7 8
+run 200
+shot ropefinal2.png
+run 130 4
+run 115
+shot upperwater.png
+run 140 7
+run 110
+shot nextledge.png
+run 72 4
+run 85
+shot cure-near.png
+run 46 7
+run 90
+shot cure-face.png
+run 48 4
+run 85
+shot cure-nearer.png
+run 33 7
+run 85
+run 7 8
+run 165
+shot cure-touch.png
+run 30 5
+run 85
+shot crystal-setup.png
+run 48 7
+run 90
+shot crystal-setup2.png
+run 30 4
+run 90
+shot crystal-setup3.png
+run 600
+shot cure-learned.png
+run 7 8
+run 240
+run 7 3
+run 180
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+shot cure-save-confirm.png
+run 7 8
+run 775
+shot cure-saved.png
+savebattery cure-native.sav

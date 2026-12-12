@@ -1,0 +1,57 @@
+battery @CURE_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot cold-crystal.png
+run 7 3
+run 180
+run 7 8
+run 180
+shot talisdam.png
+run 7 5
+run 55
+run 7 8
+run 190
+shot skills.png
+run 7 8
+run 170
+shot skills-open.png
+run 7 0
+run 210
+run 7 6
+run 85
+run 7 5
+run 85
+shot skillselector.png
+run 7 0
+run 150
+shot selector-left.png
+run 7 5
+run 85
+shot selector-skills.png
+run 7 8
+run 200
+shot selector-right.png
+run 7 5
+run 65
+run 7 5
+run 65
+run 7 8
+run 190
+shot move-party.png
+run 7 8
+run 210
+shot move-list.png
+run 7 2
+run 180
+shot sorted1.png
+run 7 2
+run 180
+shot sorted2.png
+run 7 2
+run 180
+shot sorted3.png

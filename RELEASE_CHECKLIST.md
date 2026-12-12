@@ -109,9 +109,9 @@ This lab does not replace the current public preview.
 
 ### Current development checkpoint
 
-- ✅ Reached Galeria without the adapter and cold-continued there.
-- ✅ Reached the optional Golem fight; victory and kit reward remain unchecked.
-- ✅ Cleaned both arrival banners and the Forest battle subtitle.
-- ⬜ Android compatibility, remaining campaign, profiles, report branches, English and credits still open.
+- ✅ Reached the Undersea crystal, learned Cure, and verified persistence through two cold checks.
+- ✅ Reached Dragon’s Den without the adapter and reopened its native save.
+- ✅ Cleaned Undersea Path and Dragon’s Den arrival banners.
+- ⬜ Den chests, the boss, Cure’s healing effect, Raji’s optional reward and Android compatibility remain open.
 
-**Next milestone step:** Cross Undersea Path, verify the Cure crystal, and return to Raji’s optional kit quest separately.
+**Next milestone step:** Explore Fire Den, verify the chest rewards and put Cure to use in a native battle.

@@ -1,0 +1,155 @@
+battery @APPROACH_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot cold-crystal.png
+run 7 3
+run 180
+run 7 8
+run 180
+shot talisdam.png
+run 7 5
+run 55
+run 7 8
+run 190
+shot skills.png
+run 7 8
+run 170
+shot skills-open.png
+run 7 0
+run 210
+run 7 6
+run 85
+run 7 5
+run 85
+shot skillselector.png
+run 7 0
+run 150
+shot selector-left.png
+run 7 5
+run 85
+shot selector-skills.png
+run 7 8
+run 200
+shot selector-right.png
+run 7 5
+run 65
+run 7 5
+run 65
+run 7 8
+run 190
+shot move-party.png
+run 7 8
+run 210
+shot move-list.png
+run 7 2
+run 180
+shot sorted1.png
+run 7 2
+run 180
+shot sorted2.png
+run 7 2
+run 180
+shot sorted3.png
+shot cure-persisted.png
+run 7 0
+run 180
+run 7 0
+run 180
+run 7 0
+run 180
+run 7 0
+run 180
+shot fieldagain.png
+run 100 6
+run 105
+shot patchleft.png
+run 50 5
+run 125
+shot patchdown.png
+run 90 6
+run 100
+shot patchramp.png
+run 80 4
+run 105
+shot patchupper.png
+run 650
+shot mazefight.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 950
+shot mazeout.png
+run 15 5
+run 45
+run 75 6
+run 100
+shot cave-ramp.png
+run 25 5
+run 65
+run 70 6
+run 100
+shot towardupper.png
+run 115 4
+run 140
+shot goodarch.png
+run 90 6
+run 140
+shot chamber4.png
+run 90 4
+run 115
+run 7 8
+run 200
+run 130 4
+run 115
+run 140 7
+run 110
+shot finalcave.png
+run 72 4
+run 85
+run 46 7
+run 90
+run 48 4
+run 85
+run 33 7
+run 85
+run 7 8
+run 1150
+shot cure-found-patched.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 950
+shot serpent-exit.png
+run 72 4
+run 85
+run 33 7
+run 85
+run 7 8
+run 1180
+shot cure-earned-qa.png
+run 7 8
+run 240
+run 7 3
+run 180
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+shot patched-save-confirm.png
+run 7 8
+run 775
+shot patched-saved.png
+savebattery cure-verified-native.sav

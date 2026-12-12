@@ -6,7 +6,9 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 
 ## Current playable checkpoint
 
-[Latest checkpoint: Golem’s Forest and Galeria](src/golem-galeria-recovery/) · [Screenshots](preview/golem-galeria-recovery.png)
+[Latest checkpoint: Undersea Path, Cure, and Dragon’s Den](src/undersea-cure-den-recovery/) · [Screenshots](preview/undersea-cure-den-recovery.png)
+
+[Golem’s Forest and Galeria](src/golem-galeria-recovery/)
 
 [Delmaiden, rental dialogue and RetroArch saves](src/delmaiden-retroarch-recovery/)
 
