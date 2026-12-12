@@ -301,9 +301,13 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 - Went back after Greedo’s defeat, won Salamand and Ifrit, and saved at level 9. Verified the Warp Stone pickup and use plus an English Aroma Vial reward after Ifrit. [Screenshots and replays](src/ancient-city-rematch-prep/README.md).
 
+## Recovered HP recovery for Greedo
+
+- Backtracked from Kalahari East into Dwarf’s Mine. The eastern chest supplied one Mystic Vial (50% HP), retained at level 9 on a fresh mGBA Continue. Independent controller replays produced identical batteries. [Screenshots and replays](src/rematch-mystic-vial/README.md).
+
 ## Next milestone step
 
-Add HP recovery to the level-9 loadout, defeat Greedo and Muspel, then verify the reward and Nezad handoff.
+Bring the Mystic Vial back to Ancient City, defeat Greedo and Muspel, then verify the reward and Nezad handoff.
 
 ## Updating this tracker
 

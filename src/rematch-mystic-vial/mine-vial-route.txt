@@ -1,0 +1,321 @@
+battery @LEVEL9_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot initial.png
+run 190 6
+run 115
+shot a1.png
+run 125 4,6
+run 115
+shot a2.png
+run 130 4,6
+run 115
+shot a3.png
+run 185 6
+run 125
+shot a4.png
+run 185 6
+run 125
+shot a5.png
+run 145 5,6
+run 130
+shot a6.png
+run 170 4
+run 125
+shot a7.png
+run 165 6
+run 125
+shot a8.png
+run 112 5
+run 125
+shot a9.png
+run 7 8
+run 125
+run 7 8
+run 1340
+shot h1.png
+run 7 8
+run 125
+run 7 8
+run 1340
+shot h2.png
+run 7 8
+run 125
+run 7 8
+run 1040
+shot h3.png
+run 270
+shot h4.png
+run 7 0
+run 190
+shot backfight.png
+run 7 4
+run 95
+shot upfight.png
+run 7 4
+run 95
+shot fightready.png
+run 7 8
+run 125
+run 7 8
+run 1340
+shot k1.png
+run 7 8
+run 125
+run 7 8
+run 1340
+shot k2.png
+run 7 8
+run 125
+run 7 8
+run 1040
+shot k3.png
+run 270
+shot k4.png
+run 177 6
+run 125
+shot a10.png
+run 110 5
+run 125
+shot a11.png
+run 90 5,6
+run 125
+shot a12.png
+run 225 4
+run 125
+shot a13.png
+run 180 6
+run 125
+shot a14.png
+run 145 5
+run 125
+shot a15.png
+run 650
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot a16.png
+run 235 5
+run 125
+shot a17.png
+run 135 5
+run 125
+shot a18.png
+run 82 5,6
+run 125
+shot a19.png
+run 70 5
+run 125
+shot a20.png
+run 20 5,7
+run 125
+shot a21.png
+run 125 7
+run 220
+shot a22.png
+run 185 4
+run 125
+shot b1.png
+run 115 4,7
+run 125
+shot b2.png
+run 95 4,6
+run 125
+shot b3.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot b4.png
+run 125 4
+run 125
+shot b5.png
+run 130 4,7
+run 125
+shot b6.png
+run 13 7
+run 125 4
+run 125
+shot b7.png
+run 95 4,6
+run 125
+shot b8.png
+run 120 6
+run 125
+shot b9.png
+run 155 5,7
+run 125
+shot b10.png
+run 55 5
+run 125
+shot b11.png
+run 7 8
+run 205
+shot b12.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot b13.png
+run 25 5,7
+run 125
+shot chest-a.png
+run 55 5
+run 100
+shot chest-b.png
+run 7 8
+run 170
+shot chest-c.png
+run 90 4,6
+run 125
+shot c1.png
+run 150 4,6
+run 125
+shot c2.png
+run 100 4,6
+run 125
+shot c3.png
+run 165 5,7
+run 125
+shot c4.png
+run 100 7
+run 125
+shot c5.png
+run 175 4
+run 125
+shot c6.png
+run 370
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot c7.png
+run 80 4,6
+run 125
+shot c8.png
+run 120 7
+run 125
+shot c9.png
+run 50 4,7
+run 125
+shot c10.png
+run 190 4
+run 125
+shot c11.png
+run 110 4
+run 125
+shot c12.png
+run 180 4
+run 125
+shot d1.png
+run 125 6
+run 125
+shot d2.png
+run 105 4
+run 125
+shot d3.png
+run 190 4,7
+run 125
+shot d4.png
+run 115 7
+run 125
+shot d5.png
+run 115 5
+run 125
+shot d6.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 145 4,7
+run 125
+shot d7.png
+run 75 7
+run 125
+shot d8.png
+run 100 5
+run 125
+shot d9.png
+run 135 5
+run 125
+shot e1.png
+run 175 5,7
+run 125
+shot e2.png
+run 81 6
+run 125
+shot e3.png
+run 78 4
+run 125
+shot e4.png
+run 34 6
+run 125
+shot e5.png
+run 125 5
+run 125
+shot e6.png
+run 120 5,7
+run 125
+shot e7.png
+run 70 5,7
+run 125
+shot e8.png
+run 150 5
+run 125
+shot e9.png
+run 7 8
+run 190
+shot vial-caption.png
+run 345
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 90 5,7
+run 125
+shot f1.png
+run 105 5
+run 125
+shot f2.png
+run 7 8
+run 190
+shot new-vial.png
+run 7 8
+run 170
+run 7 3
+run 185
+shot level9.png
+run 7 5
+run 55
+run 7 8
+run 190
+shot vial-bag.png
+run 7 0
+run 125
+run 7 5
+run 50
+run 7 8
+run 185
+shot native-confirm.png
+run 7 8
+run 790
+shot native-saved.png
+savebattery vial.sav
