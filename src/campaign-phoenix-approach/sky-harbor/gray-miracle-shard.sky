@@ -1,0 +1,208 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+run 130 144
+run 500 0
+run 16 64
+run 45 0
+shot chest-pre.ppm
+run 7 1
+run 230 0
+shot chest-loot.ppm
+run 7 1
+run 190 0
+run 185 64
+run 75 0
+shot cave-left.ppm
+run 150 80
+run 75 0
+shot cave-northwest.ppm
+run 90 16
+run 75 0
+shot cave-p04.ppm
+run 37 32
+run 18 0
+shot chest-down.ppm
+run 140 96
+run 45 0
+shot chest-around.ppm
+run 150 64
+run 45 0
+shot cave-left2.ppm
+run 90 16
+run 75 0
+shot old-p04.ppm
+run 110 80
+run 75 0
+shot old-p05.ppm
+run 140 128
+run 75 0
+shot old-p06.ppm
+run 130 144
+run 75 0
+shot old-p07.ppm
+run 130 16
+run 450 0
+shot old-p08.ppm
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 7 1
+run 950 0
+shot liz-passed.ppm
+run 23 64
+run 25 0
+shot gray-rope-align.ppm
+run 7 2
+run 190 0
+shot liz-main.ppm
+run 7 16
+run 80 0
+run 7 128
+run 80 0
+shot liz-flee-selected.ppm
+run 7 1
+run 930 0
+run 23 64
+run 25 0
+shot rope-line1.ppm
+run 120 16
+run 75 0
+shot rope-line2.ppm
+run 110 80
+run 75 0
+shot rope-ledge.ppm
+run 140 128
+run 75 0
+shot p06.ppm
+run 130 144
+run 75 0
+shot p07.ppm
+run 130 16
+run 75 0
+shot p08.ppm
+run 140 144
+run 75 0
+shot near05.ppm
+run 140 128
+run 75 0
+shot near06.ppm
+run 140 16
+run 75 0
+shot near07.ppm
+run 130 80
+run 75 0
+shot near08.ppm
+run 110 128
+run 75 0
+shot near09.ppm
+run 140 16
+run 700 0
+shot near10.ppm
+run 210 0
+run 7 32
+run 80 0
+run 7 128
+run 80 0
+shot basil-flee.ppm
+run 7 1
+run 980 0
+shot ledge-after.ppm
+run 140 16
+run 75 0
+shot gorgon-ledge.ppm
+run 155 128
+run 75 0
+shot go-p01.ppm
+run 100 128
+run 75 0
+shot go-p02.ppm
+run 100 32
+run 75 0
+shot go-p03.ppm
+run 100 160
+run 75 0
+shot go-p04.ppm
+run 100 16
+run 600 0
+shot go-p05.ppm
+run 8 128
+run 18 0
+run 7 1
+run 190 0
+shot gorgon-near-chest.ppm
+run 720 0
+shot lab-troll-menu.ppm
+run 7 32
+run 80 0
+run 7 128
+run 80 0
+shot lab-troll-flee.ppm
+run 7 1
+run 1050 0
+shot lab-chest-field.ppm
+run 7 32
+run 80 0
+run 7 128
+run 80 0
+run 7 1
+run 1100 0
+shot lab-fled2.ppm
+run 8 128
+run 18 0
+shot lab-before.ppm
+run 7 1
+run 250 0
+shot lab-miracle.ppm
+run 7 1
+run 160 0
+run 10 1024
+run 190 0
+run 7 32
+run 60 0
+run 7 1
+run 190 0
+shot lab-inventory.ppm
+run 7 32
+run 40 0
+run 7 32
+run 40 0
+run 7 32
+run 40 0
+run 7 32
+run 40 0
+run 7 32
+run 40 0
+run 7 32
+run 40 0
+run 7 32
+run 40 0
+run 7 32
+run 40 0
+shot lab-miracle-item.ppm
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+shot lab-exit-items.ppm
+run 10 1024
+run 190 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+run 7 1
+run 775 0
+shot lab-shard-saved.ppm
+inspect
+flush legendz.sav
+inspect
