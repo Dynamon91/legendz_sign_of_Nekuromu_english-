@@ -321,9 +321,13 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 - Level-9 Ally defeated both Ancient City bosses with Flood and a Mystic Vial, reached level 10, and kept the Fire Crystal after a full restart. A separate closing input earned a Flame Card. The English cutscene pointed to Leila in Nezad. [Screenshots and replays](src/muspel-victory-recovery/README.md).
 
+## Recovered Nezad handoff and Celeqiurs Woods
+
+- Returned to Leila and crossed the forest gate with the original story requirement intact. Cold Continue returned to Celeqiurs with level 10 and rewards. Fixed the temple nameplates, duplicate forest subtitle and menu spelling. Separate save QA confirms native 64 KiB restart but not Auto-Quest ownership. [Screenshots and replays](src/nezad-woods-recovery/README.md).
+
 ## Next milestone step
 
-Return to Nezad, speak to Leila, and verify the forest gate.
+Cross Celeqiurs Woods to Rooth Area and continue tracing the separate Auto-Quest ownership failure.
 
 ## Updating this tracker
 

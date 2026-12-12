@@ -28,6 +28,8 @@ In the same desktop SkyEmu v4 core, I started a new Windhome quest, fully restar
 
 ## Gameplay preview
 
+[Nezad temple handoff and Celeqiurs Woods](preview/nezad-woods-recovery.png)
+
 [Muspel defeated: rewards and the Nezad story lead](preview/muspel-victory-recovery.png)
 
 [Greedo cleared and Power Stone graphics localized](preview/greedo-clear-muspel.png)

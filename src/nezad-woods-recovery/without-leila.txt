@@ -1,0 +1,42 @@
+battery @NEZAD_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot initial.png
+run 80 4,6
+run 125
+shot g1.png
+run 130 5,7
+run 125
+shot g2.png
+run 150 7
+run 125
+shot g3.png
+run 160 4
+run 125
+shot g4.png
+run 230 5
+run 125
+shot g5.png
+run 125 5,7
+run 125
+shot g6.png
+run 35 4
+run 125
+shot g7.png
+run 125 7
+run 125
+shot g8.png
+run 160 4
+run 125
+shot g9.png
+run 30 4
+run 125
+shot g10.png
+run 170 7
+run 125
+shot g11.png

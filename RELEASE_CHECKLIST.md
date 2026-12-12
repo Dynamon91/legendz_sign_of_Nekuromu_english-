@@ -98,7 +98,8 @@ Finish the game first. Keep the current public preview unchanged while translati
 - ✅ **Greedo retry and HP recovery:** The second sigil room remains accessible after defeat. Muspel restarts Greedo. Cold Continue and the localized Mystic Vial recovery passed. [Evidence](src/greedo-retry-route/README.md).
 - ✅ **Greedo victory and Muspel start:** adapter-free, continuous controller-only replay. Battle item-use text and Power Stone displays verified separately. [Evidence](src/greedo-clear-muspel/README.md).
 - ✅ **Muspel victory and Nezad lead:** Completed both boss phases, checked both observed drops, and cold-continued with the main reward. [Evidence](src/muspel-victory-recovery/README.md).
-- ⬜ **Next recovered route:** Reach Nezad, speak to Leila, and verify the forest gate.
+- ✅ **Nezad temple and forest gate:** Leila handoff, blocked route without Leila, localized forest arrival and cold Continue verified. [Evidence](src/nezad-woods-recovery/README.md).
+- ⬜ **Next recovered route:** Cross Celeqiurs Woods to Rooth Area. Auto-Quest ownership on the legacy checkpoint still needs integration.
 - ⬜ **Next campaign route:** restore the exact late development build and native Twin Peaks battery, clear both phases, verify the reward and confirm the post-victory return.
 
 - ✅ **Dragon’s Den chests:** English HP Essence and Fire Crystal captions, cold inventory checks, and matched save exports. [Evidence](src/dragons-den-chests/README.md).

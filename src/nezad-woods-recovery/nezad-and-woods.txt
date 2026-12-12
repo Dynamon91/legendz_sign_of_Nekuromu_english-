@@ -1,0 +1,602 @@
+battery @WIN_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot cold-room.png
+shot initial.png
+run 90 5,7
+run 350
+shot r01.png
+run 185 5,7
+run 350
+shot r02.png
+run 95 5,7
+run 125
+shot r03.png
+run 100 5
+run 125
+shot r04.png
+run 120 5,7
+run 125
+shot r05.png
+run 420
+shot wr.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 880
+shot fled.png
+run 130 5,7
+run 160
+shot r06.png
+run 100 5
+run 160
+shot r07.png
+shot exact-east.png
+run 190 6
+run 125
+shot r08.png
+run 210 4,6
+run 125
+shot r09.png
+run 230 4,6
+run 125
+shot r10.png
+run 650
+shot r11.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot r12.png
+run 165 6
+run 125
+shot r13.png
+run 120 4,6
+run 125
+shot r14.png
+run 58 5,6
+run 125
+shot r15.png
+run 58 5
+run 125
+shot r16.png
+run 50 6
+run 180
+shot r17.png
+run 26 5,6
+run 125
+shot r18.png
+run 48 6
+run 190
+shot r19.png
+run 175 4,6
+run 125
+shot r20.png
+run 116 4,6
+run 125
+shot r21.png
+run 150 4
+run 125
+shot r22.png
+run 420
+shot r23.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot r24.png
+run 120 4,6
+run 125
+shot r25.png
+run 120 4
+run 125
+shot r26.png
+run 290 5,6
+run 125
+shot r27.png
+run 65 6
+run 125
+shot r28.png
+run 170 4,6
+run 125
+shot r29.png
+run 120 4,6
+run 125
+shot r30.png
+run 95 5
+run 125
+shot r31.png
+run 78 5,6
+run 125
+shot r32.png
+run 95 4,6
+run 125
+shot r33.png
+run 420
+shot r34.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot r35.png
+run 170 5,7
+run 125
+shot r36.png
+run 160 5
+run 125
+shot r37.png
+run 190 6
+run 125
+shot r38.png
+run 85 4,6
+run 125
+shot r39.png
+run 80 4,6
+run 185
+shot r40.png
+run 460
+shot r41.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot r42.png
+run 105 4
+run 190
+shot r43.png
+run 39 6
+run 190
+shot r44.png
+run 225 4
+run 160
+shot r45.png
+run 130 6
+run 125
+shot r46.png
+run 225 4,6
+run 125
+shot r47.png
+run 240 4,6
+run 125
+shot r48.png
+run 250 4
+run 125
+shot r49.png
+run 153 4,7
+run 125
+shot r50.png
+run 110 4
+run 170
+shot r51.png
+run 7 7
+run 70
+run 7 8
+run 840
+run 245 4
+run 125
+shot r52.png
+run 165 4,7
+run 125
+shot r53.png
+run 135 4
+run 125
+shot r54.png
+shot initial.png
+shot k0.png
+run 190 7
+run 125
+shot k1.png
+run 130 7
+run 125
+shot k2.png
+run 440
+shot k3.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot k4.png
+run 125 5,7
+run 125
+shot k5.png
+run 40 7
+run 125
+shot k6.png
+run 110 4
+run 180
+shot k7.png
+shot village.png
+run 7 3
+run 185
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+shot arrival-confirm.png
+run 7 8
+run 780
+shot arrival-saved.png
+savebattery arrived.sav
+run 7 8
+run 125
+run 7 0
+run 125
+shot field.png
+run 210 4,6
+run 125
+shot n1.png
+run 120 4,7
+run 125
+shot n2.png
+run 110 4,6
+run 125
+shot n3.png
+run 75 4,6
+run 125
+shot n4.png
+run 7 8
+run 190
+shot n5.png
+run 31 4,6
+run 125
+shot n6.png
+run 7 8
+run 210
+shot n7.png
+run 10 4
+run 70
+shot leila-approach.png
+run 7 8
+run 210
+shot leila0.png
+run 7 8
+run 190
+shot h1.png
+run 7 8
+run 190
+shot h2.png
+run 7 8
+run 190
+shot h3.png
+run 7 8
+run 190
+shot h4.png
+run 7 8
+run 190
+shot h5.png
+run 7 8
+run 190
+shot h6.png
+run 7 8
+run 190
+shot h7.png
+run 7 8
+run 190
+shot h8.png
+run 7 8
+run 190
+shot h9.png
+run 7 8
+run 190
+shot h10.png
+run 7 8
+run 190
+shot h11.png
+run 7 8
+run 190
+shot h12.png
+run 7 8
+run 190
+shot h13.png
+run 7 8
+run 190
+shot h14.png
+run 7 8
+run 190
+shot h15.png
+run 7 8
+run 190
+shot h16.png
+run 7 0
+run 125
+shot depart-rental.png
+run 7 7
+run 70
+shot choose-no.png
+run 7 8
+run 185
+shot rental-no1.png
+run 7 8
+run 185
+shot rental-no2.png
+run 68 4,7
+run 125
+shot n8.png
+run 90 4
+run 125
+shot n9.png
+run 7 0
+run 190
+shot rental-back.png
+run 7 0
+run 190
+shot rental-exit.png
+run 68 4,7
+run 125
+shot n10.png
+run 90 4
+run 125
+shot n11.png
+run 7 8
+run 190
+shot n12.png
+run 68 4,7
+run 125
+shot n13.png
+run 90 4
+run 125
+shot n14.png
+run 7 8
+run 190
+shot n15.png
+run 7 8
+run 190
+shot n16.png
+run 68 4,7
+run 125
+shot n17.png
+run 90 4
+run 125
+shot n18.png
+run 7 8
+run 190
+shot hclose.png
+run 68 4,7
+run 125
+shot n19.png
+run 90 4
+run 125
+shot n20.png
+run 7 8
+run 190
+shot leila-real.png
+run 7 8
+run 190
+shot priest1.png
+run 7 8
+run 190
+shot priest2.png
+run 7 8
+run 190
+shot priest3.png
+run 7 7
+run 70
+shot rest-no.png
+run 7 8
+run 190
+shot rest-exit.png
+run 75 5,6
+run 125
+shot l0.png
+run 7 5
+run 65
+run 7 8
+run 195
+shot l1.png
+run 88 5
+run 125
+shot l2.png
+run 34 5,6
+run 125
+shot l3.png
+run 7 8
+run 190
+shot l4.png
+run 7 8
+run 190
+shot qa01.png
+run 7 8
+run 190
+shot qa02.png
+run 7 8
+run 190
+shot qa03.png
+run 7 8
+run 190
+shot qa04.png
+run 7 8
+run 190
+shot qa05.png
+run 7 8
+run 190
+shot qa06.png
+run 7 8
+run 190
+shot qa07.png
+run 7 8
+run 190
+shot qa08.png
+run 7 8
+run 190
+shot qa09.png
+run 7 8
+run 190
+shot qa10.png
+run 7 8
+run 190
+shot qa11.png
+run 7 8
+run 190
+shot qa12.png
+run 7 8
+run 190
+shot qa13.png
+run 7 8
+run 190
+shot qa14.png
+run 7 8
+run 190
+shot qa15.png
+run 7 8
+run 190
+shot qa16.png
+run 7 8
+run 190
+shot qa17.png
+run 7 8
+run 190
+shot qa18.png
+run 7 8
+run 190
+shot qa19.png
+run 7 8
+run 190
+shot qa20.png
+run 7 8
+run 190
+shot qa21.png
+run 7 8
+run 190
+shot qa22.png
+run 7 8
+run 190
+shot qa23.png
+run 7 8
+run 190
+shot qa24.png
+run 7 8
+run 190
+shot qa25.png
+run 7 8
+run 190
+shot qa26.png
+run 7 8
+run 190
+shot qa27.png
+run 7 8
+run 190
+shot qa28.png
+run 7 8
+run 190
+shot qa29.png
+run 7 8
+run 190
+shot qa30.png
+run 7 8
+run 190
+shot qa31.png
+run 7 8
+run 190
+shot qa32.png
+run 7 8
+run 190
+shot qa33.png
+run 7 8
+run 190
+shot qa34.png
+run 7 8
+run 190
+shot qa35.png
+run 7 8
+run 190
+shot qa36.png
+run 7 8
+run 190
+shot qa37.png
+run 7 8
+run 190
+shot qa38.png
+run 7 8
+run 190
+shot qa39.png
+run 7 8
+run 190
+shot qa40.png
+run 7 8
+run 190
+shot qa41.png
+run 7 8
+run 190
+shot qa42.png
+run 7 8
+run 190
+shot qa43.png
+run 7 8
+run 190
+shot qa44.png
+run 7 8
+run 190
+shot qa45.png
+run 7 8
+run 190
+shot qa46.png
+run 7 8
+run 190
+shot qa47.png
+run 7 8
+run 190
+shot qa48.png
+run 130 5
+run 125
+shot p1.png
+run 130 7
+run 125
+shot p2.png
+run 110 5
+run 125
+shot p3.png
+run 220 5,7
+run 125
+shot p4.png
+run 220 7
+run 125
+shot p5.png
+run 160 4
+run 125
+shot p6.png
+run 30 4
+run 125
+shot p7.png
+run 120 7
+run 125
+shot p8.png
+run 50 7
+run 52
+shot woods-banner.png
+run 27
+shot woods-banner-centered.png
+run 303
+shot woods-field.png
+run 7 3
+run 190
+shot woods-menu.png
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+shot woods-confirm.png
+run 7 8
+run 795
+shot woods-saved.png
+savebattery woods.sav
