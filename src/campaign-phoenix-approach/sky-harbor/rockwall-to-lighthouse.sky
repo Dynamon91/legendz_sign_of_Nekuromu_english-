@@ -1,0 +1,704 @@
+inspect
+run 375 0
+inspect
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot cold.ppm
+run 190 64
+run 120 0
+run 190 32
+run 120 0
+run 190 160
+run 120 0
+shot cave-fight1.ppm
+run 650 0
+shot undine-in.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot undine-out.ppm
+run 190 160
+run 120 0
+run 190 96
+run 120 0
+run 190 160
+run 120 0
+run 190 32
+run 120 0
+shot cave-fight2.ppm
+run 125 160
+run 120 0
+run 190 32
+run 120 0
+run 190 160
+run 120 0
+run 190 96
+run 120 0
+run 190 64
+run 120 0
+shot cave-fight3.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot cait-done.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot cait-done2.ppm
+run 600 0
+shot cait-wait.ppm
+run 18 2
+run 180 0
+shot cait-b.ppm
+run 30 1
+run 180 0
+shot cait-a.ppm
+run 7 2
+run 125 0
+run 7 16
+run 35 0
+run 7 16
+run 35 0
+shot cait-select.ppm
+run 7 1
+run 125 0
+shot cait-confirm.ppm
+run 7 1
+run 950 0
+shot cait-claw.ppm
+run 650 0
+shot caitround.ppm
+run 7 1
+run 125 0
+run 7 1
+run 1450 0
+shot cait-end.ppm
+run 190 96
+run 120 0
+run 190 32
+run 120 0
+run 190 160
+run 120 0
+run 125 64
+run 130 0
+shot centaur-field.ppm
+run 24 96
+run 18 0
+shot turnD.ppm
+run 70 128
+run 18 0
+shot turnR.ppm
+run 600 0
+shot newenemy.ppm
+run 7 32
+run 65 0
+run 7 128
+run 75 0
+shot flee-selected.ppm
+run 7 1
+run 850 0
+shot fled.ppm
+run 22 64
+run 18 0
+shot align60.ppm
+run 75 32
+run 125 0
+shot deep.ppm
+run 145 64
+run 180 0
+shot centaurintro.ppm
+run 43 96
+run 10 0
+run 43 32
+run 10 0
+run 43 32
+run 10 0
+run 43 32
+run 10 0
+run 43 128
+run 10 0
+run 35 32
+run 10 0
+run 145 160
+run 130 0
+run 70 64
+run 180 0
+shot centaur-approach.ppm
+run 600 0
+run 7 32
+run 65 0
+run 7 128
+run 75 0
+run 7 1
+run 850 0
+shot Cait3fled.ppm
+run 70 64
+run 180 0
+shot approach-no-encounter.ppm
+run 7 1024
+run 190 0
+shot before-centaur-menu.ppm
+run 7 32
+run 48 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+run 7 1
+run 775 0
+shot before-centaur-saved.ppm
+inspect
+flush legendz.sav
+run 7 1
+run 175 0
+run 12 64
+run 5 0
+run 7 1
+run 155 0
+shot centaur-hello.ppm
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+run 12 64
+run 7 0
+run 7 1
+run 175 0
+shot centaur-hello2.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot centaur-17.ppm
+run 650 0
+shot centaur-1turn.ppm
+run 7 1
+run 125 0
+run 7 1
+run 1600 0
+shot centaur-2turn.ppm
+run 7 1
+run 125 0
+run 7 1
+run 1600 0
+shot centaur-3turn.ppm
+run 7 1
+run 125 0
+run 7 1
+run 820 0
+shot centaur-4turn-a.ppm
+run 680 0
+shot centaur-4turn-b.ppm
+run 7 1
+run 125 0
+shot proof-note0.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot proof-note11.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot proof-step5.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot proof-step10.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot proof-step15.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot proof-step20.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot proof-step25.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot proof-step28.ppm
+run 7 1
+run 190 0
+shot proof-accept.ppm
+run 7 1
+run 175 0
+run 7 1
+run 175 0
+run 7 1
+run 175 0
+run 7 1
+run 175 0
+run 7 1
+run 175 0
+run 7 1
+run 175 0
+run 7 1
+run 175 0
+shot proof-field.ppm
+run 7 1
+run 160 0
+run 7 1
+run 160 0
+run 7 1
+run 160 0
+run 7 1
+run 160 0
+run 7 1
+run 160 0
+shot lighthouse-5.ppm
+run 7 1
+run 160 0
+run 7 1
+run 160 0
+run 7 1
+run 160 0
+run 7 1
+run 160 0
+shot lighthouse-9.ppm
+run 7 1
+run 160 0
+run 7 1
+run 160 0
+shot lighthouse-11.ppm
+run 7 1
+run 125 0
+shot repeat-1.ppm
+run 7 1
+run 125 0
+shot repeat-2.ppm
+run 7 1
+run 125 0
+shot repeat-3.ppm
+run 7 1
+run 125 0
+shot repeat-4.ppm
+run 7 1
+run 125 0
+shot repeat-5.ppm
+run 7 1
+run 125 0
+shot repeat-6.ppm
+run 7 1
+run 160 0
+run 7 1
+run 160 0
+run 7 1
+run 160 0
+run 7 1
+run 160 0
+run 7 1
+run 160 0
+run 7 1
+run 160 0
+run 7 1
+run 160 0
+run 7 1
+run 160 0
+run 7 1
+run 160 0
+shot confirm-repeat.ppm
+run 7 128
+run 65 0
+run 7 1
+run 165 0
+run 7 1
+run 130 0
+run 7 1
+run 130 0
+run 7 1
+run 130 0
+run 7 1
+run 130 0
+run 7 1
+run 130 0
+run 7 1
+run 130 0
+run 7 1
+run 130 0
+run 7 1
+run 130 0
+shot mentor-select.ppm
+run 7 64
+run 65 0
+shot mentor-yes.ppm
+run 7 1
+run 170 0
+shot shu-confirmed.ppm
+run 7 1
+run 170 0
+run 7 1
+run 170 0
+run 7 1
+run 170 0
+run 7 1
+run 170 0
+run 7 1
+run 170 0
+run 7 1
+run 170 0
+run 7 1
+run 170 0
+run 350 0
+shot lh-field.ppm
+run 7 1
+run 190 0
+shot mentor-path.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot shu-picknow.ppm
+run 7 1
+run 190 0
+shot shuch-1.ppm
+run 7 1
+run 190 0
+shot shuch-2.ppm
+run 7 1
+run 190 0
+shot shuch-3.ppm
+run 7 1
+run 190 0
+shot shuch-4.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot mentorNo.ppm
+run 7 64
+run 85 0
+shot mentorYes.ppm
+run 7 1
+run 190 0
+shot mentorConfirmed.ppm
+run 7 1
+run 170 0
+run 7 1
+run 170 0
+run 7 1
+run 170 0
+run 7 1
+run 170 0
+run 7 1
+run 170 0
+run 7 1
+run 170 0
+run 7 1
+run 170 0
+run 7 1
+run 170 0
+run 350 0
+shot lighthouse-native.ppm
+run 7 1024
+run 190 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+shot lighthouse-bag.ppm
+run 7 128
+run 200 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+shot proof-item.ppm
+run 7 2
+run 180 0
+run 7 2
+run 180 0
+run 7 1024
+run 180 0
+run 7 32
+run 48 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+shot proof-saveprompt.ppm
+run 7 1
+run 775 0
+shot proof-saved.ppm
+inspect
+flush legendz.sav
+inspect

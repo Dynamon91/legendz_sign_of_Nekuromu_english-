@@ -44,3 +44,33 @@ cold tape with the new file. Rockwall output is 131,072 bytes, SHA-256
 
 **Next milestone step:** Defeat Centaur and verify that the Proof and the
 next native story gate survive a cold restart.
+
+## Centaur victory, the Proof, and the Lighthouse
+
+The same 128 KiB campaign defeated Centaur, earned the Centaur Arrow,
+selected Shu as mentor, and cold-continued at the Great Lighthouse with the
+original Doll at 288 XP and no active Auto-Quest. The ordinary cartridge
+save was 131,072 bytes, SHA-256
+`0a0d00a7267297bc2b45e9c4be0d9847dccc9ffb6f5ab1174341ea14b1d7560d`.
+The original upper bank stayed byte-identical across the entire route.
+Replay `rockwall-to-lighthouse.sky` from the exact Rockwall battery; its
+first export is a pre-fight checkpoint, SHA-256
+`37cc882b635f79aa0e54b1f8307278c51fcac7e0217a560a860ec0af20ec5fe0`.
+[Native victory and Proof screenshots](../../preview/centaur-lighthouse.png).
+
+Centaur’s random loot could show untranslated names. The guarded
+`localize_centaur_drops.py` change affects the three item labels only when
+the native battle reward formatter is active: **Service Ticket**, **Rental
+Ticket**, and **Fairy Shoes**. Original metadata, drop rates and item IDs stay
+unchanged. Apply the script to the exact campaign build listed above
+(`c011e107…`); the new development ROM SHA-256 is
+`dd17830b1047950192d8d991a8a130d41c8b191505c632c8a6a6aa2f532de605`.
+Starting with the pre-fight native checkpoint, use `centaur-loot-cold.sky`
+as written for Service Ticket. Insert 60 or 240 idle frames immediately
+before `run 12 64` for Rental Ticket or Fairy Shoes, respectively. All 18
+matched sampled frames were pixel-identical outside the bottom ticker.
+This verifies the three displayed battle outcomes, not a byte-identical
+post-reward battery comparison. [Matched native screenshots](../../preview/centaur-loot-qa.png).
+
+**Next milestone step:** Hand the Proof to Mia and test the original road
+gate before continuing the main story. The full release remains on hold.
