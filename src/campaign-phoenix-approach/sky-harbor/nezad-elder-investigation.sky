@@ -1,0 +1,171 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+run 190 80
+run 190 80
+run 190 16
+run 7 1
+run 190 0
+shot elder1.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot np6.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot np8.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot nq0.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 190 32
+run 190 160
+run 120 0
+run 118 128
+run 70 16
+run 7 1
+run 155 0
+run 7 1
+run 125 0
+run 70 144
+run 90 144
+run 7 1
+run 165 0
+run 80 144
+run 70 144
+run 70 16
+run 105 128
+run 95 144
+run 75 32
+run 125 128
+run 120 144
+run 75 80
+run 125 16
+run 180 128
+run 7 1
+run 155 0
+shot n30.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot ns2.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot ns7.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot dwarf-follow.ppm
+run 10 1024
+run 180 0
+shot dwarf-menu.ppm
+run 7 1
+run 190 0
+shot girl-next.ppm
+run 10 1024
+run 180 0
+shot girl-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+run 7 1
+run 775 0
+shot elder-saved.ppm
+inspect
+flush legendz.sav
+inspect

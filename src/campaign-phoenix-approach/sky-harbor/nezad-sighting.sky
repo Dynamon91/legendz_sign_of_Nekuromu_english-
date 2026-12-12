@@ -1,0 +1,100 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+run 48 128
+run 18 0
+shot woman-look.ppm
+run 18 32
+run 18 0
+shot woman-near.ppm
+run 7 1
+run 190 0
+shot woman-a.ppm
+run 48 128
+run 18 0
+shot woman-right.ppm
+run 12 32
+run 18 0
+run 7 1
+run 190 0
+shot woman-try.ppm
+run 7 1
+run 125 0
+run 70 128
+run 18 0
+shot east-house.ppm
+run 40 16
+run 18 0
+shot east-woman.ppm
+run 7 1
+run 190 0
+shot east-talk.ppm
+run 64 128
+run 18 0
+shot east-closer.ppm
+run 34 16
+run 18 0
+shot east-facing.ppm
+run 7 1
+run 190 0
+shot east-woman-a.ppm
+run 7 1
+run 125 0
+shot woman-2.ppm
+run 7 1
+run 125 0
+shot woman-3.ppm
+run 7 1
+run 125 0
+shot woman-4.ppm
+run 7 1
+run 125 0
+shot woman-5.ppm
+run 7 1
+run 125 0
+shot woman-6.ppm
+run 7 1
+run 125 0
+shot woman-7.ppm
+run 7 1
+run 125 0
+shot woman-8.ppm
+run 7 1
+run 125 0
+shot woman-9.ppm
+run 150 0
+run 10 1024
+run 180 0
+shot sight-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+run 7 1
+run 775 0
+shot sight-saved.ppm
+inspect
+run 150 0
+run 10 1024
+run 180 0
+shot sight-menu2.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+run 7 1
+run 775 0
+shot native-sight-saved.ppm
+inspect
+flush legendz.sav
+inspect
