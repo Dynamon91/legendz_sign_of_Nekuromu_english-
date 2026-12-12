@@ -29,3 +29,18 @@ anchor is separate and unchanged. Four of ten project milestones verified.
 
 **Next milestone step:** Advance the same expanded-save run through Mia's
 assignment and Rockwall while continuing the separate Fire Trial fight.
+
+## Marinova Temple to Rockwall
+
+Starting from the harbor output, the same campaign completed Mia’s audience,
+received the Proof of the Saga assignment, left Marinova, and saved at
+Rockwall Cave. The English assignment, arrival banner and Game saved
+prompt are visible in the [native screenshot sheet](../../preview/rockwall-sky.png).
+The independent cold Continue loaded the same Doll (288 XP, no active
+quest) at Rockwall (216,56), with its upper bank still byte-identical.
+Use `harbor-to-rockwall.sky` from the exact harbor file, and the same
+cold tape with the new file. Rockwall output is 131,072 bytes, SHA-256
+`99fc5a2d203a80187111b7398e4edd9b4e8b86232dab5facd575f91bbfbd3b10`.
+
+**Next milestone step:** Defeat Centaur and verify that the Proof and the
+next native story gate survive a cold restart.

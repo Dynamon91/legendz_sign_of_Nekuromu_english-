@@ -1,0 +1,226 @@
+inspect
+run 375 0
+inspect
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot cold.ppm
+run 22 64
+run 18 0
+shot align.ppm
+run 45 128
+run 80 144
+run 70 16
+run 190 160
+run 190 16
+run 125 0
+shot market.ppm
+run 165 16
+run 120 0
+run 190 64
+run 120 0
+run 58 128
+run 195 16
+run 120 0
+run 190 80
+run 120 0
+run 125 80
+run 24 80
+run 5 0
+run 7 1
+run 175 0
+shot temple.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot audience-7.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot audience-9.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot audience-13.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot audience-31.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot audience-45.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot audience-54.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot audience-58.ppm
+run 7 1
+run 125 0
+shot audience-59.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot audience-62.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot temple-field.ppm
+run 175 160
+run 5 0
+run 7 1
+run 155 0
+run 190 160
+run 120 0
+run 190 32
+run 120 0
+run 190 160
+run 120 0
+run 190 160
+run 120 0
+run 190 160
+run 120 0
+shot rock-coast.ppm
+run 190 160
+run 120 0
+run 76 32
+run 125 64
+run 120 0
+shot rock-banner.ppm
+run 220 0
+shot rock-field.ppm
+run 7 1024
+run 190 0
+run 7 32
+run 48 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+shot rockPrompt.ppm
+run 7 1
+run 775 0
+shot rockSaved.ppm
+inspect
+flush legendz.sav
+inspect
