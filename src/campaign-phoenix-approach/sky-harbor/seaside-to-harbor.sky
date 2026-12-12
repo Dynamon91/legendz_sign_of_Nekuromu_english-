@@ -1,0 +1,525 @@
+inspect
+run 375 0
+inspect
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot cold.ppm
+run 18 128
+run 6 0
+shot r18.ppm
+run 18 32
+run 6 0
+shot d18.ppm
+run 24 96
+run 6 0
+shot ld24.ppm
+run 52 128
+run 18 0
+shot x69.ppm
+run 15 32
+run 15 0
+shot step1.ppm
+run 15 32
+run 15 0
+shot step2.ppm
+run 15 32
+run 15 0
+shot step3.ppm
+run 600 0
+shot gob2.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot gob2post.ppm
+run 7 1
+run 650 0
+run 7 1
+run 150 0
+shot beforego.ppm
+run 24 96
+run 17 0
+shot go1.ppm
+run 24 96
+run 17 0
+shot go2.ppm
+run 24 96
+run 17 0
+shot go3.ppm
+run 40 32
+run 17 0
+shot go4.ppm
+run 105 128
+run 18 0
+shot farE.ppm
+run 90 32
+run 18 0
+shot farES.ppm
+run 90 128
+run 18 0
+shot farE2.ppm
+run 170 64
+run 18 0
+shot westend.ppm
+run 27 32
+run 15 0
+shot westdown.ppm
+run 34 96
+run 15 0
+shot westdiag.ppm
+run 600 0
+shot sideenemy.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot sidevictory.ppm
+run 37 96
+run 9 0
+run 37 96
+run 9 0
+run 37 160
+run 9 0
+run 37 32
+run 9 0
+run 40 16
+run 120 0
+run 95 32
+run 100 0
+shot out128.ppm
+inspect
+run 500 0
+run 48 32
+run 7 0
+run 48 32
+run 7 0
+run 48 32
+run 7 0
+run 48 96
+run 7 0
+run 48 16
+run 7 0
+run 48 96
+run 7 0
+run 550 0
+shot cliff128.ppm
+run 48 96
+run 7 0
+run 48 64
+run 7 0
+run 48 96
+run 7 0
+run 48 80
+run 7 0
+run 55 32
+run 100 0
+shot village128.ppm
+run 500 0
+shot town128.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot assassin128.ppm
+run 48 80
+run 7 0
+run 55 32
+run 100 0
+shot village-retry.ppm
+run 500 0
+shot village-ready.ppm
+run 160 80
+run 20 16
+run 5 0
+run 7 1
+run 75 0
+shot first-sky.ppm
+run 80 16
+run 15 64
+run 5 0
+run 7 1
+run 155 0
+shot feel-sky.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 125 80
+run 130 0
+run 22 80
+run 5 0
+run 7 1
+run 160 0
+run 7 1
+run 140 0
+run 7 1
+run 140 0
+run 7 1
+run 125 0
+shot leila-0-sky.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot leila-38-sky.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot leila-45-sky.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 140 160
+run 122 0
+run 170 32
+run 95 64
+run 23 96
+run 5 0
+run 7 1
+run 150 0
+shot ferry-sky.ppm
+run 7 1
+run 160 0
+run 7 64
+run 15 0
+run 7 1
+run 160 0
+shot ferry-choice-sky.ppm
+run 7 64
+run 30 0
+shot ferry-yes-cursor-sky.ppm
+run 7 1
+run 170 0
+shot ferry-accepted-sky.ppm
+run 7 1
+run 125 0
+run 780 0
+shot harbor-banner-sky.ppm
+run 270 0
+run 125 0
+run 7 1
+run 125 0
+shot harbor-0-sky.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot harbor-5-sky.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot harbor-field-sky.ppm
+run 190 0
+run 7 1024
+run 180 0
+run 7 32
+run 48 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+shot savePrompt.ppm
+run 7 1
+run 775 0
+shot savedHarbor.ppm
+inspect
+run 7 1024
+run 190 0
+shot harbor-menu.ppm
+run 7 32
+run 48 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+shot trueprompt.ppm
+run 7 1
+run 775 0
+shot truesaved.ppm
+inspect
+flush legendz.sav
+inspect
