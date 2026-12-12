@@ -1,0 +1,748 @@
+battery @INN_RESTED@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot start.png
+run 48 7,5
+run 55 5
+shot town.png
+run 100 6
+shot townwest.png
+run 95 5
+shot townsouth.png
+run 23 5,6
+shot approachseller.png
+run 7 8
+run 210
+shot seller.png
+run 8 8
+run 170
+shot offer.png
+run 8 8
+run 170
+shot bazmenu.png
+run 8 0
+run 170
+run 8 8
+run 180
+shot exitstall.png
+run 60 4,7
+shot red1.png
+run 7 8
+run 220
+shot red2.png
+run 8 8
+run 170
+shot pharmacy.png
+run 8 8
+run 170
+shot phbuy.png
+run 8 7
+run 170
+shot selltab.png
+run 8 5
+run 80
+shot sellsel.png
+run 8 8
+run 170
+shot sellqty.png
+run 34 4
+run 90
+shot sell3.png
+run 8 8
+run 170
+shot soldPrompt.png
+run 8 8
+run 180
+shot soldGold.png
+run 8 6
+run 160
+shot healBuy.png
+run 8 0
+run 140
+run 8 6
+run 150
+shot buy0.png
+run 8 5
+run 75
+run 8 8
+run 125
+shot qty0.png
+run 8 4
+run 28
+run 8 4
+run 28
+run 8 4
+run 28
+run 8 4
+run 28
+run 8 4
+run 28
+run 8 4
+run 28
+run 8 4
+run 28
+shot need8.png
+run 8 8
+run 150
+shot dewEight.png
+run 8 4
+run 70
+run 8 8
+run 130
+shot spiritQty.png
+run 8 0
+run 170
+shot closing.png
+run 8 8
+run 230
+shot field.png
+run 12 3
+run 190
+shot wallet.png
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+run 7 8
+run 775
+shot pharmSaved.png
+run 8 0
+run 170
+run 8 0
+run 170
+shot fieldM.png
+run 12 3
+run 190
+shot cashView.png
+run 8 8
+run 170
+run 8 8
+run 180
+shot reopenph.png
+run 8 0
+run 210
+shot justclose.png
+run 12 3
+run 190
+shot cashViewOK.png
+run 8 8
+run 170
+shot fieldclear.png
+run 12 3
+run 190
+shot cashm.png
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+run 7 8
+run 775
+shot prsaved.png
+run 8 8
+run 175
+run 8 0
+run 155
+run 130 7
+shot rmk.png
+run 170 5
+shot dmk.png
+run 150 7
+shot rmk2.png
+run 48 7
+shot s33.png
+run 140 5
+shot s34.png
+run 200 7
+run 60 4
+run 160 7
+run 165 5
+run 210
+shot stockExit.png
+run 190 4,7
+run 180 4
+run 200 6
+run 195 4
+run 110 4,6
+run 550
+shot frs.png
+run 125 6
+run 95
+run 135
+run 550
+shot fights.png
+run 8 8
+run 170
+run 8 8
+run 1280
+shot trollR1.png
+run 8 8
+run 170
+run 8 8
+run 1280
+shot trollR2.png
+run 8 5
+run 65
+run 8 8
+run 160
+shot healBattle.png
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 7
+run 90
+shot dewT.png
+run 8 8
+run 310
+shot dewEffect1.png
+run 365
+shot dewEffect2.png
+run 590
+shot dewEffect3.png
+run 8 8
+run 170
+run 8 8
+run 1250
+shot tf3.png
+run 8 8
+run 170
+run 8 8
+run 1250
+shot tf4.png
+run 8 5
+run 65
+run 8 8
+run 160
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 7
+run 90
+run 8 8
+run 1270
+shot healingAgain.png
+run 8 8
+run 170
+run 8 8
+run 1250
+shot tf5.png
+run 8 8
+run 170
+run 8 8
+run 1250
+shot tf6.png
+run 8 5
+run 65
+run 8 8
+run 160
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 7
+run 90
+run 8 8
+run 1270
+run 400
+shot hpThird.png
+run 8 8
+run 170
+run 8 8
+run 1250
+run 400
+shot trollmore1.png
+run 8 8
+run 170
+run 8 8
+run 1250
+run 400
+shot trollmore2.png
+run 8 8
+run 170
+run 8 8
+run 1250
+run 400
+shot trollmore3.png
+run 8 8
+run 170
+run 8 8
+run 1250
+run 400
+shot trollmore4.png
+run 8 5
+run 65
+run 8 8
+run 160
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 7
+run 90
+run 8 8
+run 1270
+run 400
+shot hpFourth.png
+run 8 8
+run 170
+run 8 8
+run 1250
+run 400
+shot trollend.png
+run 8 8
+run 420
+shot trollHit.png
+run 850
+shot deathcheck.png
+run 8 8
+run 225
+run 8 8
+run 280
+shot tDam1.png
+run 200
+shot tDam2.png
+run 900
+shot nextT.png
+run 420
+shot tReady.png
+run 8 5
+run 65
+run 8 8
+run 160
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 7
+run 90
+run 8 8
+run 1270
+run 600
+shot tTop.png
+run 8 8
+run 225
+run 8 8
+run 280
+shot tFinish.png
+run 920
+shot tAfter.png
+run 455
+shot tReady2.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot trollFled.png
+run 130 6
+run 95
+shot sf1.png
+run 300 4,6
+run 250
+run 230 4,6
+shot sj.png
+run 180 4,7
+run 550
+shot sf2.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot ssf.png
+run 185 7
+run 150 4
+run 165 7
+run 100 4
+run 165 7
+run 130
+shot sg.png
+run 140 7
+run 195 4
+run 145 7
+shot sgbend.png
+run 70 6
+shot sgw.png
+run 180 4
+run 90 4,7
+run 180
+shot stockSea.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot wyrout.png
+run 18 6
+run 180 4
+run 90 4,7
+run 180
+shot stockSea2.png
+run 60 4
+run 90 7
+run 7 8
+run 150
+run 150 5
+run 170
+shot sr1.png
+run 140 7
+run 160
+shot sre.png
+run 64 6
+run 170 4
+run 200
+shot sr2.png
+run 60 6
+run 150 4
+shot sp1.png
+run 47 6
+run 55 5
+run 7 8
+run 160
+run 105 5
+run 160
+shot sp2.png
+run 18 7
+run 7 8
+run 160
+run 160 5
+run 160
+shot sp3.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot sp3f.png
+run 32 5
+shot l3.png
+run 18 7
+shot r3.png
+run 7 8
+run 160
+run 160 5
+run 160
+shot ground.png
+run 120 5,6
+run 100 6
+run 100 4
+run 160
+shot ns.png
+run 20 6
+shot rampST.png
+run 170 4
+shot highST.png
+run 80 4
+run 150
+shot nextST.png
+run 580
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot o2.png
+run 13 6
+run 100 4
+run 130
+shot caveRoom.png
+run 16 6
+run 75 4
+run 7 8
+run 180
+run 105 4
+run 120
+shot cupper.png
+run 140 7
+run 110
+run 72 4
+run 85
+shot floatC.png
+run 52 4
+run 16 6
+run 170
+shot choiceExit.png
+run 100 5
+run 650
+run 90 6
+run 180 5
+run 180 6
+run 105
+shot gReturn.png
+run 180 6
+run 120 4
+run 80 6
+run 110
+shot denSup.png
+run 580
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot octf.png
+run 180 6
+run 105
+shot gOut.png
+run 180 6
+run 120 4
+run 80 6
+run 110
+shot denStock.png
+run 12 3
+run 190
+shot sdenhp.png
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+run 7 8
+run 775
+shot stockedDenSaved.png
+run 8 8
+run 175
+run 8 0
+run 155
+run 290 7
+shot sd1.png
+run 165 7
+shot sd2.png
+run 210 7
+shot sd3.png
+run 52 6
+shot sd4.png
+run 105 5
+shot sd5.png
+run 128 6
+run 420
+shot sd6.png
+run 8 5
+run 65
+run 8 8
+run 160
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 7
+run 90
+run 8 8
+run 1270
+run 525
+shot magmaHeal.png
+run 8 8
+run 225
+run 8 8
+run 1500
+shot sf1r.png
+run 8 8
+run 225
+run 8 8
+run 1500
+shot sf2r.png
+run 8 8
+run 225
+run 8 8
+run 570
+shot salreward.png
+run 380
+shot salreward2.png
+run 750
+shot salon.png
+run 250 7
+shot sa17.png
+run 52 6
+run 105 5
+shot sa18.png
+run 128 6
+run 650
+shot sa19.png
+run 8 5
+run 7 8
+run 210
+run 70 5
+run 75
+run 100 5,7
+run 7 8
+run 210
+run 115 5
+run 70 7
+run 96 5
+run 80 7
+run 185
+shot stockedRoom.png
+run 80 7
+run 165 5,6
+run 130 5
+run 550
+shot st2.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot hf.png
+run 580
+shot hf2.png
+run 8 5
+run 65
+run 8 8
+run 160
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 7
+run 90
+run 8 8
+run 1270
+run 525
+shot beforeFlee.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 420
+shot leaveh.png
+run 8 5
+run 65
+run 8 8
+run 160
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 5
+run 65
+run 8 7
+run 90
+run 8 8
+run 1270
+run 525
+shot beforeFlee2.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 420
+shot leaveh2.png
+run 165 5,6
+run 160 6
+shot mrmwest.png
+run 155 5
+shot mrDown.png
+run 105 7
+shot mrRope.png
+run 130 5
+run 165 7
+shot mrExit.png
+run 100 5
+shot mrLava.png
+run 8 6
+run 45
+run 7 8
+run 240
+shot den3ch.png
+run 7 8
+run 190
+run 34 4
+shot align.png
+run 190 5,6
+shot toLow.png
+run 155 5
+run 105 7
+run 130 5
+run 165 7
+run 100 5
+shot caldera.png
+run 150 7
+run 200 5
+run 150 7
+run 180
+shot readyStock.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 500
+shot sflee.png
+run 155 5
+run 105 7
+run 130 5
+run 165 7
+run 100 5
+shot caldera2.png
+run 150 7
+run 200 5
+run 150 7
+run 180
+shot readyStock2.png
+run 660
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 420
+shot lastff.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 420
+shot lastff2.png
+run 12 3
+run 190
+shot loadedHP.png
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+run 7 8
+run 775
+shot loadedSaved.png
+savebattery phoenix-stocked.sav

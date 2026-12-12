@@ -1,0 +1,150 @@
+battery @INN_RESTED@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot start.png
+run 48 7,5
+run 55 5
+shot town.png
+run 100 6
+shot townwest.png
+run 95 5
+shot townsouth.png
+run 23 5,6
+shot approachseller.png
+run 7 8
+run 210
+shot seller.png
+run 8 8
+run 170
+shot offer.png
+run 8 8
+run 170
+shot bazmenu.png
+run 8 0
+run 170
+run 8 8
+run 180
+shot exitstall.png
+run 60 4,7
+shot red1.png
+run 7 8
+run 220
+shot red2.png
+run 8 8
+run 170
+shot pharmacy.png
+run 8 8
+run 170
+shot phbuy.png
+run 8 7
+run 170
+shot selltab.png
+run 8 5
+run 80
+shot sellsel.png
+run 8 8
+run 170
+shot sellqty.png
+run 34 4
+run 90
+shot sell3.png
+run 8 8
+run 170
+shot soldPrompt.png
+run 8 8
+run 180
+shot soldGold.png
+run 8 6
+run 160
+shot healBuy.png
+run 8 0
+run 140
+run 8 6
+run 150
+shot buy0.png
+run 8 5
+run 75
+run 8 8
+run 125
+shot qty0.png
+run 8 4
+run 28
+run 8 4
+run 28
+run 8 4
+run 28
+run 8 4
+run 28
+run 8 4
+run 28
+run 8 4
+run 28
+run 8 4
+run 28
+shot need8.png
+run 8 8
+run 150
+shot dewEight.png
+run 8 4
+run 70
+run 8 8
+run 130
+shot spiritQty.png
+run 8 0
+run 170
+shot closing.png
+run 8 8
+run 230
+shot field.png
+run 12 3
+run 190
+shot wallet.png
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+run 7 8
+run 775
+shot pharmSaved.png
+run 8 0
+run 170
+run 8 0
+run 170
+shot fieldM.png
+run 12 3
+run 190
+shot cashView.png
+run 8 8
+run 170
+run 8 8
+run 180
+shot reopenph.png
+run 8 0
+run 210
+shot justclose.png
+run 12 3
+run 190
+shot cashViewOK.png
+run 8 8
+run 170
+shot fieldclear.png
+run 12 3
+run 190
+shot cashm.png
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+run 7 8
+run 775
+shot prsaved.png
+savebattery stocked-town.sav
