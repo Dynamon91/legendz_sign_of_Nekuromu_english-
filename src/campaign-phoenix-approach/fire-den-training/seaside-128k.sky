@@ -1,0 +1,43 @@
+inspect
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 432 0
+run 23 32
+run 5 0
+run 23 32
+run 5 0
+run 23 96
+run 5 0
+run 23 96
+run 5 0
+run 23 32
+run 5 0
+shot shallows.ppm
+run 145 32
+run 15 0
+shot island.ppm
+run 55 32
+run 15 0
+run 75 64
+run 120 0
+shot arrival.ppm
+run 550 0
+shot field.ppm
+run 7 1024
+run 180 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+shot confirm.ppm
+run 7 1
+run 775 0
+shot saved.ppm
+inspect
+flush legendz.sav
