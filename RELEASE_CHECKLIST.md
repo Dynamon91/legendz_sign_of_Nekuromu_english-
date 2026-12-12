@@ -94,7 +94,8 @@ Finish the game first. Keep the current public preview unchanged while translati
 - ✅ **Magic Stone battle graphic:** English boost popup and item consumption verified in native desktop mGBA replays. [Evidence](src/greedo-magic-stone-recovery/README.md).
 - ✅ **Ancient City recovery and training:** Warp Stone caption and use, Salamand and Ifrit wins, English Aroma Vial reward, and cold Continue at level 9. [Evidence](src/ancient-city-rematch-prep/README.md).
 - ✅ **Mystic Vial for the rematch:** adapter-free return to the mine, native HP item pickup and cold Continue verified. [Evidence](src/rematch-mystic-vial/README.md).
-- ⬜ **Next recovered route:** Bring the Vial back to Ancient City, beat Greedo and Muspel, and verify the reward and Nezad handoff.
+- ✅ **Ancient City return with rematch supplies:** Mystic Vial and Power Stone verified after restart; Power Stone pickup and Mountain banner localized. [Evidence](src/greedo-rematch-roadblock/README.md).
+- ⬜ **Greedo retry roadblock:** Muspel is absent when revisiting after a loss. Diagnose and restore the retry, then verify both bosses and Nezad.
 - ⬜ **Next campaign route:** restore the exact late development build and native Twin Peaks battery, clear both phases, verify the reward and confirm the post-victory return.
 
 - ✅ **Dragon’s Den chests:** English HP Essence and Fire Crystal captions, cold inventory checks, and matched save exports. [Evidence](src/dragons-den-chests/README.md).

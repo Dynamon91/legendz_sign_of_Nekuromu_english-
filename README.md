@@ -28,6 +28,8 @@ In the same desktop SkyEmu v4 core, I started a new Windhome quest, fully restar
 
 ## Gameplay preview
 
+[Greedo rematch: localization and the post-defeat roadblock](preview/greedo-rematch-roadblock.png)
+
 [Greedo rematch: Mystic Vial and cold Continue](preview/rematch-mystic-vial.png)
 
 [Ancient City rematch preparation and two localized rewards](preview/ancient-city-rematch-prep.png)

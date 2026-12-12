@@ -1,0 +1,23 @@
+battery @POSTLOSS_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot cold-empty.png
+run 12 6
+run 70
+shot facing-sigil.png
+run 7 8
+run 230
+shot retry-no-action.png
+run 7 3
+run 185
+shot city-menu.png
+run 7 5
+run 55
+run 7 8
+run 195
+shot both-items.png

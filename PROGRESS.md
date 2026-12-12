@@ -305,9 +305,13 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 - Backtracked from Kalahari East into Dwarf’s Mine. The eastern chest supplied one Mystic Vial (50% HP), retained at level 9 on a fresh mGBA Continue. Independent controller replays produced identical batteries. [Screenshots and replays](src/rematch-mystic-vial/README.md).
 
+## Recovered Greedo rematch roadblock
+
+- Brought the Mystic Vial and Power Stone to Ancient City. The post-loss save cold-continues in the right room but Muspel is absent and the sigil does not restart the fight. The pre-loss control still works. Fixed the Power Stone chest label and cleaned the Mountain banner subtitle. [Evidence](src/greedo-rematch-roadblock/README.md).
+
 ## Next milestone step
 
-Bring the Mystic Vial back to Ancient City, defeat Greedo and Muspel, then verify the reward and Nezad handoff.
+Diagnose and restore Greedo’s post-defeat retry, then verify both wins, the reward and Nezad handoff.
 
 ## Updating this tracker
 
