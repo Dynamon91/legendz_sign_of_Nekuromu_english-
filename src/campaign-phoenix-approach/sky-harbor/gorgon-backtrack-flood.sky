@@ -1,0 +1,480 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+inspect
+run 87 32
+run 18 0
+shot pos1.ppm
+run 85 128
+run 18 0
+shot pos2.ppm
+run 600 0
+shot battle.ppm
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 390 0
+shot flee.ppm
+run 100 128
+run 18 0
+shot rev1.ppm
+run 16 128
+run 18 0
+run 90 16
+run 18 0
+shot rev2.ppm
+run 95 16
+run 18 0
+shot rev3.ppm
+run 165 128
+run 18 0
+shot rev4.ppm
+run 84 32
+run 18 0
+run 90 128
+run 18 0
+shot rev5.ppm
+run 195 64
+run 18 0
+run 94 64
+run 18 0
+shot rev6.ppm
+run 450 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 390 0
+shot fleeing2.ppm
+run 190 64
+run 18 0
+shot rev7.ppm
+run 95 16
+run 20 0
+run 120 64
+run 18 0
+shot rev8.ppm
+run 83 32
+run 18 0
+shot rev9.ppm
+run 7 1
+run 190 0
+shot platea.ppm
+run 90 32
+run 18 0
+shot plateb.ppm
+run 35 16
+run 18 0
+run 22 96
+run 18 0
+shot rev10.ppm
+run 18 32
+run 18 0
+run 7 1
+run 200 0
+shot rev11.ppm
+run 70 64
+run 18 0
+run 70 96
+run 18 0
+shot rev12.ppm
+run 140 32
+run 18 0
+shot rev13.ppm
+run 400 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 390 0
+shot rev14.ppm
+run 400 0
+shot rev15.ppm
+run 500 0
+shot rev16.ppm
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+shot med-flee.ppm
+run 7 1
+run 720 0
+shot med-after.ppm
+run 87 96
+run 18 0
+shot rev17.ppm
+run 48 96
+run 18 0
+run 75 64
+run 18 0
+shot rev18.ppm
+run 82 96
+run 18 0
+shot rev19.ppm
+run 18 64
+run 18 0
+run 95 32
+run 18 0
+shot rev20.ppm
+run 125 160
+run 18 0
+shot rev21.ppm
+run 100 32
+run 18 0
+shot rev22.ppm
+run 55 128
+run 18 0
+run 100 32
+run 18 0
+shot rev23.ppm
+run 80 128
+run 18 0
+shot rev24.ppm
+run 720 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 440 0
+shot rev25.ppm
+run 86 128
+run 18 0
+shot rev26.ppm
+run 36 64
+run 18 0
+run 70 32
+run 18 0
+shot rev27.ppm
+run 24 128
+run 18 0
+shot exitplate.ppm
+run 55 160
+run 18 0
+shot rev28.ppm
+run 190 64
+run 18 0
+shot west1.ppm
+run 190 96
+run 18 0
+shot west2.ppm
+run 190 96
+run 18 0
+shot west3.ppm
+run 190 16
+run 18 0
+shot west4.ppm
+run 710 0
+shot roadfight.ppm
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 440 0
+shot roadout.ppm
+run 80 96
+run 18 0
+shot bridge1.ppm
+run 70 32
+run 18 0
+shot bridge2.ppm
+run 40 64
+run 18 0
+shot bridge3.ppm
+run 55 32
+run 18 0
+shot bridge4.ppm
+run 190 64
+run 18 0
+shot west5.ppm
+run 190 96
+run 18 0
+shot west6.ppm
+run 190 32
+run 18 0
+shot west7.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 440 0
+shot west8.ppm
+run 190 32
+run 18 0
+shot west9.ppm
+run 160 64
+run 18 0
+shot west10.ppm
+run 51 64
+run 18 0
+run 90 16
+run 18 0
+shot desert1.ppm
+run 140 64
+run 18 0
+shot desert2.ppm
+run 95 128
+run 18 0
+shot desert3.ppm
+run 100 16
+run 18 0
+shot desert4.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 440 0
+shot desert5.ppm
+run 55 128
+run 18 0
+shot desert6.ppm
+run 95 16
+run 18 0
+shot desert7.ppm
+run 140 64
+run 18 0
+shot desert8.ppm
+run 125 16
+run 18 0
+shot desert9.ppm
+run 160 64
+run 18 0
+shot desert10.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 440 0
+shot desert11.ppm
+run 120 64
+run 18 0
+shot desert12.ppm
+run 100 16
+run 18 0
+shot desert13.ppm
+run 95 64
+run 18 0
+shot desert14.ppm
+run 190 80
+run 18 0
+shot kw1.ppm
+run 190 16
+run 18 0
+shot kw2.ppm
+run 190 16
+run 18 0
+shot kw3.ppm
+run 620 0
+shot kwfight.ppm
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 440 0
+shot kwout.ppm
+run 190 80
+run 18 0
+shot kw4.ppm
+run 160 80
+run 18 0
+shot kw5.ppm
+run 180 16
+run 18 0
+shot kw6.ppm
+run 190 128
+run 18 0
+shot kw7.ppm
+run 160 16
+run 18 0
+shot kw8.ppm
+run 125 128
+run 18 0
+shot kw9.ppm
+run 175 16
+run 18 0
+shot kw10.ppm
+run 590 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 440 0
+shot kw11.ppm
+run 190 16
+run 18 0
+shot kw12.ppm
+run 190 128
+run 18 0
+shot kw13.ppm
+run 190 16
+run 18 0
+shot kw14.ppm
+run 125 80
+run 18 0
+shot kw15.ppm
+run 165 64
+run 18 0
+shot kw16.ppm
+run 620 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 440 0
+shot kw17.ppm
+run 175 64
+run 18 0
+shot kw18.ppm
+run 150 80
+run 18 0
+shot kw19.ppm
+run 95 16
+run 18 0
+shot kw20.ppm
+run 175 64
+run 18 0
+shot kw21.ppm
+run 90 32
+run 18 0
+shot kw22.ppm
+run 160 64
+run 18 0
+shot kw23.ppm
+run 65 80
+run 18 0
+shot kw24.ppm
+run 58 16
+run 18 0
+shot kw25.ppm
+run 55 64
+run 18 0
+shot kw26.ppm
+run 140 16
+run 18 0
+shot volcback1.ppm
+run 100 16
+run 18 0
+shot volcback2.ppm
+run 610 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 440 0
+shot volcback3.ppm
+run 95 16
+run 18 0
+shot volcback4.ppm
+run 40 80
+run 18 0
+shot volcback5.ppm
+run 50 16
+run 18 0
+shot volcback6.ppm
+run 95 16
+run 18 0
+shot volcback7.ppm
+run 90 16
+run 18 0
+shot volcback8.ppm
+run 95 128
+run 18 0
+shot volcback9.ppm
+run 95 16
+run 18 0
+shot volcback10.ppm
+run 100 16
+run 18 0
+shot volcback11.ppm
+run 90 16
+run 18 0
+shot volcback12.ppm
+run 640 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 440 0
+shot volcback13.ppm
+run 110 16
+run 18 0
+shot volcback14.ppm
+run 100 144
+run 18 0
+shot volcback15.ppm
+run 95 16
+run 18 0
+shot volcback16.ppm
+run 131 128
+run 18 0
+shot volcback17.ppm
+run 7 1
+run 440 0
+shot main-flood.ppm
+inspect
+run 7 1
+run 440 0
+shot main-flood2.ppm
+inspect
+run 7 1
+run 190 0
+run 7 1024
+run 250 0
+run 7 1
+run 320 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 2048
+run 190 0
+run 7 1
+run 190 0
+shot main-armed.ppm
+inspect
+run 7 2
+run 140 0
+run 7 2
+run 140 0
+run 7 2
+run 280 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot main-saved.ppm
+inspect
+flush legendz.sav
+inspect

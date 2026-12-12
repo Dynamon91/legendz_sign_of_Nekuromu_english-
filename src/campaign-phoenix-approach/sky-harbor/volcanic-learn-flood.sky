@@ -1,0 +1,89 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+inspect
+run 90 128
+run 18 0
+shot pos1.ppm
+run 30 144
+run 18 0
+shot near.ppm
+run 7 1
+run 130 0
+shot crystal1.ppm
+run 600 0
+shot battle.ppm
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 390 0
+shot flee.ppm
+run 13 128
+run 20 0
+shot near2.ppm
+run 7 1
+run 190 0
+shot crystal2.ppm
+run 17 128
+run 20 0
+shot near3.ppm
+run 7 1
+run 38 0
+shot crystal3.ppm
+run 140 0
+shot crystal4.ppm
+run 7 1024
+run 450 0
+shot learned.ppm
+inspect
+run 7 1
+run 190 0
+shot learned2.ppm
+inspect
+run 7 1024
+run 250 0
+shot m0.ppm
+run 7 1
+run 320 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 2048
+run 190 0
+run 7 1
+run 190 0
+shot armed.ppm
+inspect
+run 7 2
+run 140 0
+run 7 2
+run 140 0
+run 7 2
+run 280 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot saved.ppm
+inspect
+flush legendz.sav
+inspect
