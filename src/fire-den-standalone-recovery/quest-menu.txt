@@ -1,0 +1,45 @@
+run 25 0
+run 5 1024
+run 155 0
+run 5 32
+run 33 0
+run 5 32
+run 33 0
+run 5 32
+run 33 0
+run 5 32
+run 33 0
+shot native-wind/autoquest-command.ppm
+run 5 1
+run 150 0
+shot native-wind/qa-01.ppm
+run 5 1
+run 150 0
+shot native-wind/qa-02.ppm
+run 5 1
+run 150 0
+shot native-wind/qa-03.ppm
+run 5 1
+run 150 0
+shot native-wind/qa-04.ppm
+run 5 1
+run 150 0
+shot native-wind/qa-05.ppm
+run 5 1
+run 150 0
+shot native-wind/qa-06.ppm
+run 5 1
+run 150 0
+shot native-wind/qa-07.ppm
+run 5 1
+run 150 0
+shot native-wind/qa-08.ppm
+run 5 1
+run 150 0
+shot native-wind/qa-09.ppm
+run 5 1
+run 150 0
+shot native-wind/qa-10.ppm
+run 5 1
+run 150 0
+shot native-wind/qa-11.ppm

@@ -1,0 +1,16 @@
+run 7 1024
+run 180 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+shot native-wind/confirm.ppm
+inspect
+run 7 1
+run 775 0
+shot native-wind/saved.ppm
+inspect
+flush native-wind/resaved.sav
+inspect

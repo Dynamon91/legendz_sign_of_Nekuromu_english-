@@ -1,0 +1,223 @@
+battery @DEN_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot start.png
+run 100 7
+run 105
+shot lower1.png
+run 66 5
+run 110
+shot lower2.png
+run 140 7
+run 140
+shot ridge1.png
+run 120 4,7
+run 160
+shot ridge2.png
+run 650
+shot cerbmenu.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 950
+shot ridgesafe.png
+run 170 7
+run 140
+shot ridgecorner.png
+run 95 5
+run 130
+shot stepdown.png
+run 170 7
+run 60 4,7
+run 80 7
+run 160 7
+run 100 5,6
+run 22 7
+run 100 5
+run 550
+shot den-inner.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 950
+shot inner-safe.png
+run 150 5
+run 130 6
+run 35 5
+run 7 8
+run 210
+shot rope-den.png
+run 100 5,7
+run 7 8
+run 210
+run 115 5
+run 70 7
+run 96 5
+run 80 7
+run 115
+shot roomthree.png
+run 54 6
+run 85
+shot step-west.png
+run 105 5
+run 110
+shot step-south.png
+run 42 7
+run 80
+shot rope-edge.png
+run 20 5
+run 85
+run 7 8
+run 260
+shot rope-descend.png
+run 62 6
+run 85
+shot rope-left.png
+run 90 5
+run 100
+shot rope-left2.png
+run 26 7
+run 65
+shot centerrope.png
+run 8 5
+run 55
+run 7 8
+run 240
+shot centeredrope.png
+run 650
+shot hamp.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 950
+shot ready-skills.png
+run 7 3
+run 210
+run 7 8
+run 320
+shot fire-talis.png
+run 7 5
+run 85
+run 7 8
+run 170
+run 7 5
+run 85
+run 7 8
+run 170
+shot reorder.png
+run 7 0
+run 170
+run 7 4
+run 80
+run 7 8
+run 180
+shot equip-list.png
+run 7 5
+run 85
+run 7 8
+run 180
+shot replace-menu.png
+run 7 7
+run 150
+shot catalog.png
+run 7 8
+run 190
+shot catalog2.png
+run 7 2
+run 180
+shot select-catalog.png
+run 7 0
+run 180
+run 7 0
+run 180
+run 7 0
+run 180
+run 7 0
+run 180
+shot back-field.png
+run 8 3
+run 180
+run 8 8
+run 210
+run 8 5
+run 45
+run 8 5
+run 45
+shot equip-left.png
+run 8 8
+run 210
+shot equip-right.png
+run 8 5
+run 55
+run 8 8
+run 210
+shot choose-actor.png
+run 8 8
+run 210
+shot choose-from.png
+run 8 2
+run 210
+shot cure-select.png
+run 8 8
+run 210
+shot cure-equipped.png
+run 8 0
+run 80
+run 8 0
+run 80
+run 8 0
+run 80
+run 8 0
+run 240
+run 8 0
+run 160
+run 130 6
+run 230
+shot next-fight.png
+run 185 7
+run 650
+shot native-battle-cure.png
+run 150 6
+run 640
+shot cure-fight2.png
+run 170 7
+run 85
+run 160 6
+run 85
+run 170 7
+run 85
+run 160 6
+run 650
+shot cure-ready3.png
+run 7 8
+run 150
+shot cure-in-fight.png
+run 7 8
+run 160
+shot cure-action1.png
+run 85
+shot cure-action2.png
+run 85
+shot cure-action3.png
+run 85
+shot cure-action4.png
+run 85
+shot cure-action5.png
+run 550
+shot cure-after.png
+run 650
+shot cure-after-menu.png

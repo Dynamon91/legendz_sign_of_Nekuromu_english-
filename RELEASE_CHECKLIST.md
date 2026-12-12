@@ -109,9 +109,9 @@ This lab does not replace the current public preview.
 
 ### Current development checkpoint
 
-- ✅ Reached the Undersea crystal, learned Cure, and verified persistence through two cold checks.
-- ✅ Reached Dragon’s Den without the adapter and reopened its native save.
-- ✅ Cleaned Undersea Path and Dragon’s Den arrival banners.
-- ⬜ Den chests, the boss, Cure’s healing effect, Raji’s optional reward and Android compatibility remain open.
+- ✅ One normal 128 KiB file survived a second Wind Lea cycle on the stock SkyEmu v4 backend.
+- ✅ Verified Crit Stone and Cure; other targeted chests, remaining Den route, and boss open.
+- ✅ Verified two rental nameplates and Ifrit’s dialogue. Carbuncle nameplate stays original after width failure.
+- ⬜ Actual Android app, remaining campaign, profiles, report branches, English and credits still open.
 
-**Next milestone step:** Explore Fire Den, verify the chest rewards and put Cure to use in a native battle.
+**Next milestone step:** Verify HP Essence and Fire Crystal in this route, continue through the Den, and test the single-save workflow in the Android app.

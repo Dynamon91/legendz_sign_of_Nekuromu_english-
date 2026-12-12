@@ -6,7 +6,9 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 
 ## Current playable checkpoint
 
-[Latest checkpoint: Undersea Path, Cure, and Dragon’s Den](src/undersea-cure-den-recovery/) · [Screenshots](preview/undersea-cure-den-recovery.png)
+[Latest checkpoint: single-file saves, Fire Den, and rental text](src/fire-den-standalone-recovery/) · [Screenshots](preview/fire-den-standalone-recovery.png)
+
+[Undersea Path, Cure, and Dragon’s Den](src/undersea-cure-den-recovery/)
 
 [Golem’s Forest and Galeria](src/golem-galeria-recovery/)
 

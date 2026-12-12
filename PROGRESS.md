@@ -51,6 +51,14 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - ✅ Cleaned both arrival banners while preserving the original English artwork.
 - [Evidence and source](src/undersea-cure-den-recovery/README.md)
 
+
+### Standalone saves, Fire Den, and rental dialogue
+
+- ✅ Stock SkyEmu v4 backend passed ordinary 128 KiB save, ownership, second departure, reward, and reboot. Android app itself remains open.
+- ✅ Verified Crit Stone in English and byte-identical pickup saves; verified Cure in battle.
+- ✅ Verified Wisp and Ifrit rental nameplates and additional Ifrit dialogue.
+- [Evidence and source](src/fire-den-standalone-recovery/README.md)
+
 ## Open QA findings
 
 [Auto-Quest QA findings](QA.md). The optional Flash Lab now finishes two consecutive Wind Lea quests after restart and retains their XP. Clearbay Search Tip also returns to the field. The standard build still lacks cold-return Doll persistence. All region banners, site cards, and result labels are localized. The reward card and 12 English diary openings use larger lettering. Triton’s Clearbay clue and the Guide’s follow-up have passed a 26-page legibility check. The Surf Tor monument and linked reports are now English. Capekeep’s bridge, the flower memorial, and the Vampire’s Pearl directions are also in English. The diving reports, Shoal tide directions and Spriggan’s Pearl quest dialogue are now English. The Pearl reward and loan now work in the tested Flash Lab route. Packing the borrowed Pearl through Bring an item? → Key Items → Emerald Pearl activates Surf Tor and opens Ruby Peaks. The first Heat Bay quest cleared, and Carbuncle’s tonic rescue opened Gold Pit. A successful mining reward and Timber delivery still needs end-to-end testing. Live travel to the later regions still needs checking.
@@ -359,7 +367,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Explore Fire Den, verify the chest rewards and put Cure to use in a native battle.
+Verify HP Essence and Fire Crystal in this route, continue through the Den, and test the single-save workflow in the Android app.
 
 ## Updating this tracker
 

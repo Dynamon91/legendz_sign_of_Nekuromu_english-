@@ -1,0 +1,53 @@
+run 5 1
+run 150 0
+shot native-wind/depart-01.ppm
+run 5 1
+run 150 0
+shot native-wind/depart-02.ppm
+run 5 1
+run 150 0
+shot native-wind/depart-03.ppm
+run 5 1
+run 150 0
+shot native-wind/depart-04.ppm
+run 5 1
+run 150 0
+shot native-wind/depart-05.ppm
+run 5 1
+run 150 0
+shot native-wind/depart-06.ppm
+run 5 1
+run 150 0
+shot native-wind/depart-07.ppm
+run 5 1
+run 150 0
+shot native-wind/depart-08.ppm
+run 5 1
+run 150 0
+shot native-wind/depart-09.ppm
+run 5 1
+run 150 0
+shot native-wind/depart-10.ppm
+run 5 1
+run 150 0
+shot native-wind/depart-11.ppm
+run 5 1
+run 150 0
+shot native-wind/depart-12.ppm
+run 5 1
+run 150 0
+shot native-wind/depart-13.ppm
+run 5 1
+run 150 0
+shot native-wind/depart-14.ppm
+run 5 1
+run 150 0
+shot native-wind/depart-15.ppm
+run 5 1
+run 150 0
+shot native-wind/depart-16.ppm
+run 5 1
+run 150 0
+shot native-wind/depart-17.ppm
+inspect
+flush native-wind/second-depart.sav
