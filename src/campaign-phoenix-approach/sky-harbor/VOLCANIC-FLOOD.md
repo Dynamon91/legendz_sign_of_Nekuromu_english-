@@ -24,4 +24,11 @@ SkyEmu v4 core `36771a16bfde7eb5c1c0315877b5e465e6f38858`, UTC epoch `1797113400
 
 ![Six native 240×160 captures from the continuing Gorgon campaign](../../preview/gorgon-flood-backtrack.png)
 
+
+## Flood verified in battle
+
+From the exact `fd214bdc…` battery, the [return-trip Wisp tape](gorgon-flood-wisp.sky) used Flood against the native Lv5 volcanic Wisp. Ally reached **Lv10** and earned one **Spirit Dew**. A separate Continue reopened at (171,88), with the original 288 Doll XP and a byte-for-byte unchanged upper bank. Native output: `1493f11ec8f3b4eed179ffa9653b26ce4fda966e9a7e1a0b6d281e8a9af04473`. This was a real battle on the continuing campaign, not the previously defeated Ancient City Wisp. Gorgon still remains ahead.
+
+![Flood in combat, the reward, native Save, and Lv10 after restart](../../preview/volcanic-wisp-flood.png)
+
 **Next milestone step:** Return to Gray Cave with Flood equipped, defeat Gorgon, and verify the Wind Pendant after a full restart.
