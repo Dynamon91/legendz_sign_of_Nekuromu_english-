@@ -74,3 +74,25 @@ post-reward battery comparison. [Matched native screenshots](../../preview/centa
 
 **Next milestone step:** Hand the Proof to Mia and test the original road
 gate before continuing the main story. The full release remains on hold.
+
+## The Proof hand-in and Triton’s road
+
+Mia recognized the Centaur Arrow, and Triton let the party through the
+original road gate. The campaign then defeated Stormwyrm and saved on
+the far side of the guard. A fresh process cold-continued at (517,392),
+with the same Doll at 288 XP and inactive Auto-Quest. The one 131,072-byte
+save has SHA-256 `7ac1b94119d5ec14e1fbf3c023a4087573a51f1bb244af2c07a4ab7d082566d8`.
+
+Stormwyrm's native reward displayed Japanese for the already-known item
+**Antidote**. `localize_antidote_drop.py` selects the English label only
+for that item in the native battle loot formatter. Apply it after the
+Centaur changes to reproduce SHA-256
+`8dc435498b3b8b4bcd10acea53fafb71cf2472b69be75b631a17019963f0005c`.
+`lighthouse-to-triton.sky` replays from the exact Lighthouse battery.
+The parent, matched test build and full integrated build all produced
+the byte-identical save above. The screenshot difference was confined
+to the loot line; the gate was pixel-identical.
+[Native comparisons](../../preview/triton-antidote.png).
+
+**Next milestone step:** Reach Agadia Village and clear its original
+encounters on the same save, then continue toward the credits.
