@@ -1,0 +1,98 @@
+status
+run 375 0
+status
+run 15 8
+run 260 0
+run 15 8
+run 185 0
+run 8 1
+run 412 0
+status
+shot cold.ppm
+run 8 8
+run 155 0
+run 8 128
+run 35 0
+run 8 128
+run 35 0
+run 8 128
+run 35 0
+run 8 128
+run 35 0
+shot auto.ppm
+run 8 1
+run 165 0
+shot first.ppm
+run 7 1
+run 165 0
+shot quest01.ppm
+run 7 1
+run 165 0
+shot quest02.ppm
+run 7 1
+run 165 0
+shot quest03.ppm
+run 7 1
+run 165 0
+shot quest04.ppm
+run 7 1
+run 165 0
+shot quest05.ppm
+run 7 1
+run 165 0
+shot quest06.ppm
+run 7 1
+run 165 0
+shot quest07.ppm
+run 7 1
+run 165 0
+shot quest08.ppm
+run 7 1
+run 165 0
+shot quest09.ppm
+run 7 1
+run 165 0
+shot quest10.ppm
+run 7 1
+run 165 0
+shot quest11.ppm
+run 7 1
+run 165 0
+shot quest12.ppm
+run 7 1
+run 165 0
+shot quest13.ppm
+run 7 1
+run 165 0
+shot quest14.ppm
+run 7 1
+run 165 0
+shot quest15.ppm
+run 7 1
+run 165 0
+shot quest16.ppm
+run 7 1
+run 165 0
+shot quest17.ppm
+run 7 1
+run 165 0
+shot quest18.ppm
+run 7 1
+run 165 0
+shot quest19.ppm
+run 7 1
+run 165 0
+shot quest20.ppm
+run 7 1
+run 165 0
+shot quest21.ppm
+run 7 1
+run 165 0
+shot quest22.ppm
+run 7 1
+run 165 0
+shot quest23.ppm
+run 7 1
+run 165 0
+shot quest24.ppm
+status

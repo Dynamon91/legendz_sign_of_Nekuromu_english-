@@ -1,0 +1,11 @@
+status
+run 375 0
+status
+run 15 8
+run 260 0
+run 15 8
+run 185 0
+run 8 1
+run 412 0
+status
+shot cold.ppm

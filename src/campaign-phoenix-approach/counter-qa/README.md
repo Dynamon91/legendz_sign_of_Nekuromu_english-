@@ -11,6 +11,6 @@
 
 Patch the exact campaign build with `python localize_retaliation.py BASE.gba OUT.gba`. Input SHA-256 `50418d46d09ee01f02c29322834c8fc6dbde274aaf69222c7bd95db159d9d83d`; output `38c01bdb50ab73d2a76bf2e09e52fd316663e342ac07c1d6d1733b58e9cda6c6`. Run the controller-only mGBA 0.10.5 tapes at TZ=UTC and the pinned fixture epoch 1797111200. Use your verified copy of the stocked town battery (`e0a212b2ba89178c7342eeb434ca03ce931b6d3189ebc6d84e6fb58e9ae4737c`) for `@STOCKED_TOWN@`. Replace `@CAIT_SAVE@` with the resulting native battery (`0020dbb52cdc50aa8f0e943f38bc3703d5c96ea37b3958fb809843ee2db40c4d`). No cartridge ROM, battery or savestate is distributed.
 
-[Native 240×160 captures](../../preview/campaign-cait-native-qa.png)
+[Native 240×160 captures](../../../preview/campaign-cait-native-qa.png)
 
 **Next milestone step:** Verify an efficient, adapter-free way to level the campaign party, then defeat Phoenix through native battle and continue the story.
