@@ -6,6 +6,8 @@ An in-progress English localization and a virtual Soul Doll adapter for the Game
 
 ## Current playable checkpoint
 
+[Latest checkpoint: Lakeside House, Nezad rentals and Soul Doll saves](src/rooth-soul-doll-recovery/) · [Screenshots](preview/rooth-soul-doll-recovery.png)
+
 **New Game Warning English Preview · 4/10 whole-project milestones verified**
 
 [Download the cumulative patch ZIP](patches/Legendz-New-Game-Warning-English-Preview.zip) · [Screenshots](preview/new-game-warning-and-reborn.png) · [Progress tracker](PROGRESS.md)

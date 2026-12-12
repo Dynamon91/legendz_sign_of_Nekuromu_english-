@@ -99,10 +99,19 @@ Finish the game first. Keep the current public preview unchanged while translati
 - ✅ **Greedo victory and Muspel start:** adapter-free, continuous controller-only replay. Battle item-use text and Power Stone displays verified separately. [Evidence](src/greedo-clear-muspel/README.md).
 - ✅ **Muspel victory and Nezad lead:** Completed both boss phases, checked both observed drops, and cold-continued with the main reward. [Evidence](src/muspel-victory-recovery/README.md).
 - ✅ **Nezad temple and forest gate:** Leila handoff, blocked route without Leila, localized forest arrival and cold Continue verified. [Evidence](src/nezad-woods-recovery/README.md).
-- ⬜ **Next recovered route:** Cross Celeqiurs Woods to Rooth Area. Auto-Quest ownership on the legacy checkpoint still needs integration.
+- ✅ **Recovered route:** Crossed Celeqiurs Woods to Rooth Area and Lakeside House. Fresh Soul Doll ownership is verified separately; the old checkpoint has no recoverable Doll record.
 - ⬜ **Next campaign route:** restore the exact late development build and native Twin Peaks battery, clear both phases, verify the reward and confirm the post-victory return.
 
 - ✅ **Dragon’s Den chests:** English HP Essence and Fire Crystal captions, cold inventory checks, and matched save exports. [Evidence](src/dragons-den-chests/README.md).
 
 See [progress and the next step](PROGRESS.md) and [QA results](QA.md).
 This lab does not replace the current public preview.
+
+### Current development checkpoint
+
+- ✅ Reached Lakeside House and verified native Save/Continue.
+- ✅ Verified fresh Doll with 128 KiB on desktop mGBA, ownership, 55 XP, no repeated reward.
+- ⬜ Old saves without an authentic Doll record cannot be reconstructed by capacity alone; phone and stock RetroArch tests remain open.
+- ⬜ Full campaign, all profile/report branches, remaining English and credits still open.
+
+**Next milestone step:** Test a native 128 KiB Soul Doll battery on a phone emulator, then continue from Lakeside House toward Dermaiden and finish the remaining rental dialogue.

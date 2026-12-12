@@ -1,0 +1,282 @@
+battery @SEGMENT_A_BATTERY@
+run 375
+run 15 3
+run 260
+run 15 3
+run 185
+run 8 8
+run 412
+shot start.png
+run 110 7
+run 130
+shot east.png
+run 140 4
+run 100
+shot explore.png
+run 600
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+shot afterflee.png
+run 150 4
+run 120
+shot north.png
+run 740
+shot fight.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 950
+shot fled.png
+run 115 4
+run 130
+shot step1.png
+run 105 7
+run 95
+shot step2.png
+run 170 4
+run 85
+shot step3.png
+run 90 4
+run 85
+shot step4.png
+run 105 7
+run 100
+shot step5.png
+run 50 6
+run 30
+run 125 4
+run 100
+shot step6.png
+run 95 6
+run 85
+shot step7.png
+run 740
+shot fight2.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 950
+shot passed2.png
+run 100 6
+run 130
+shot bridge.png
+run 130 4
+run 90
+shot upper.png
+run 170 6
+run 85
+shot lakeshore.png
+run 60 4
+run 40
+run 180 6
+run 125
+shot shore2.png
+run 130 5
+run 85
+shot shore3.png
+run 85 5
+run 80
+shot shoreline4.png
+run 180 6
+run 105
+shot shoreline5.png
+run 740
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 950
+shot passed3.png
+run 130 6
+run 110
+shot shore6.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 950
+shot passed4.png
+run 115 6
+run 110
+shot shore7.png
+run 7 0
+run 85
+shot sylphmenu.png
+run 7 7
+run 75
+run 7 8
+run 1450
+shot checkflee.png
+run 55 5
+run 40
+run 230 6
+run 110
+shot shore8.png
+run 115 5
+run 85
+shot shore9.png
+run 25 5
+run 40
+run 7 8
+run 160
+shot chest.png
+run 7 8
+run 125
+run 120 4
+run 75
+shot backjunction.png
+run 100 7
+run 85
+shot route1.png
+run 120 4
+run 90
+shot route2.png
+run 650
+shot weremenu.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 950
+shot readyjunction.png
+run 90 4
+run 90
+shot route3.png
+run 125 7
+run 85
+shot route4.png
+run 135 5
+run 100
+shot route5.png
+run 130 4
+run 85
+shot returnwater.png
+run 54 7
+run 44
+shot exitwater.png
+run 70 4
+run 100
+shot oldshore.png
+run 170 4
+run 85
+shot oldshore2.png
+run 800
+shot shorefight.png
+run 7 5
+run 65
+run 7 7
+run 75
+run 7 8
+run 850
+run 950
+shot readyoldshore.png
+run 90 4
+run 120
+shot onward.png
+run 170
+run 170 4
+run 240 7
+run 130
+shot roothpath.png
+run 110 4,7
+run 85
+shot approach.png
+run 70 4
+run 85
+shot house.png
+run 170
+run 145 7
+run 75
+shot lakeinside.png
+run 7 8
+run 175
+shot lakechat1.png
+run 7 8
+run 175
+shot lakechat2.png
+run 7 8
+run 175
+shot lakechat3.png
+run 7 8
+run 950
+shot rested.png
+run 100 4
+run 105
+shot northhouse.png
+run 7 8
+run 950
+shot sleep.png
+run 7 8
+run 220
+run 120 4
+run 105
+shot northhouse2.png
+run 7 8
+run 160
+run 115 4
+run 85
+shot tritonposition.png
+run 38 6
+run 40
+run 106 4
+run 85
+shot top1.png
+run 75 7
+run 70
+shot top2.png
+run 7 8
+run 175
+shot triton1.png
+run 7 8
+run 175
+shot tritonSecond.png
+run 7 8
+run 175
+shot triton3.png
+run 7 8
+run 175
+run 7 8
+run 200
+run 7 3
+run 180
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+shot confirmlake.png
+run 7 8
+run 140
+run 7 8
+run 140
+shot exitdialog.png
+run 7 3
+run 180
+run 7 5
+run 55
+run 7 5
+run 55
+run 7 8
+run 190
+shot lakeconfirm.png
+run 7 8
+run 775
+shot lakesaved.png
+savebattery lake-native.sav

@@ -19,6 +19,14 @@ This counts verified milestones, not the percentage of translation or gameplay c
 - [ ] Independent persistent Doll data across saves and verified Reset Doll. The Flash Lab is optional and experimental.
 - [ ] Full New Game-to-ending playthrough without the adapter, including native progression, rewards, and save/continue.
 
+
+### Lakeside House, rentals, and the 64 KiB roadblock
+
+- ✅ Reached and cold-reopened Lakeside House after crossing Woods and Rooth Area. Removed duplicate Japanese from both arrival banners.
+- ✅ English rental list, confirmation and status tested with a free ticket; creature dialogue remains open.
+- ✅ Fresh native Doll kept its authentic data through departure, reward, repeat reopen and the desktop disk-loader check. Legacy saves without Doll data still cannot reconstruct it. Phone frontend remains open.
+- [Evidence and reproducible sources](src/rooth-soul-doll-recovery/README.md)
+
 ## Open QA findings
 
 [Auto-Quest QA findings](QA.md). The optional Flash Lab now finishes two consecutive Wind Lea quests after restart and retains their XP. Clearbay Search Tip also returns to the field. The standard build still lacks cold-return Doll persistence. All region banners, site cards, and result labels are localized. The reward card and 12 English diary openings use larger lettering. Triton’s Clearbay clue and the Guide’s follow-up have passed a 26-page legibility check. The Surf Tor monument and linked reports are now English. Capekeep’s bridge, the flower memorial, and the Vampire’s Pearl directions are also in English. The diving reports, Shoal tide directions and Spriggan’s Pearl quest dialogue are now English. The Pearl reward and loan now work in the tested Flash Lab route. Packing the borrowed Pearl through Bring an item? → Key Items → Emerald Pearl activates Surf Tor and opens Ruby Peaks. The first Heat Bay quest cleared, and Carbuncle’s tonic rescue opened Gold Pit. A successful mining reward and Timber delivery still needs end-to-end testing. Live travel to the later regions still needs checking.
@@ -327,7 +335,7 @@ This counts verified milestones, not the percentage of translation or gameplay c
 
 ## Next milestone step
 
-Cross Celeqiurs Woods to Rooth Area and continue tracing the separate Auto-Quest ownership failure.
+Test a native 128 KiB Soul Doll battery on a phone emulator, then continue from Lakeside House toward Dermaiden and finish the remaining rental dialogue.
 
 ## Updating this tracker
 
