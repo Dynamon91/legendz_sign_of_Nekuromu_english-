@@ -1,0 +1,165 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+run 77 64
+run 9 0
+run 77 96
+run 9 0
+run 500 0
+shot inner-traverse.ppm
+run 7 1
+run 125 0
+run 7 1
+run 850 0
+run 7 1
+run 125 0
+run 7 1
+run 850 0
+shot wisp-result.ppm
+run 7 1
+run 150 0
+run 7 1
+run 150 0
+shot wisp-field.ppm
+run 800 0
+shot wisp-menu.ppm
+run 7 1
+run 125 0
+run 7 1
+run 850 0
+shot wisp-next.ppm
+run 47 32
+run 18 0
+run 47 32
+run 18 0
+shot main-cavern.ppm
+run 72 32
+run 18 0
+run 72 32
+run 18 0
+run 72 32
+run 18 0
+shot south-chamber.ppm
+run 70 32
+run 18 0
+run 70 32
+run 18 0
+run 70 160
+run 18 0
+run 70 32
+run 18 0
+run 70 32
+run 500 0
+shot main-south.ppm
+run 70 128
+run 18 0
+run 70 32
+run 18 0
+run 70 32
+run 18 0
+run 70 32
+run 18 0
+run 70 160
+run 18 0
+shot lava-out.ppm
+run 55 96
+run 18 0
+shot lava-left.ppm
+run 45 64
+run 18 0
+shot lava-left2.ppm
+run 7 1
+run 200 0
+shot lava-a.ppm
+run 7 2
+run 320 0
+shot lava-menu.ppm
+run 7 1
+run 125 0
+run 7 1
+run 800 0
+shot lava-hit.ppm
+run 150 0
+shot lava-ready2.ppm
+run 7 1
+run 125 0
+run 7 1
+run 830 0
+shot lava-ready3.ppm
+run 7 1
+run 125 0
+run 7 1
+run 830 0
+shot lava-result.ppm
+run 70 128
+run 18 0
+run 70 32
+run 18 0
+run 70 32
+run 18 0
+run 70 32
+run 18 0
+run 70 160
+run 500 0
+shot k-west.ppm
+run 190 128
+run 90 0
+run 190 160
+run 30 0
+shot k-road.ppm
+run 500 0
+shot k-first.ppm
+run 7 1
+run 125 0
+run 7 1
+run 1000 0
+run 7 1
+run 125 0
+run 7 1
+run 1000 0
+shot harpy-end.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot k-harpy-out.ppm
+run 800 0
+shot harpy-settle.ppm
+run 7 1
+run 125 0
+run 7 1
+run 1050 0
+shot harpy-win.ppm
+run 7 1
+run 200 0
+shot k-post.ppm
+run 185 160
+run 40 0
+shot k-east.ppm
+run 190 32
+run 20 0
+run 90 128
+run 125 0
+shot nezad-check.ppm
+run 650 0
+run 10 1024
+run 180 0
+shot nezad-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 180 0
+run 7 1
+run 775 0
+shot nezad-saved.ppm
+inspect
+flush legendz.sav
+inspect
