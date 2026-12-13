@@ -1,0 +1,55 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot kraken-pre-cold.ppm
+run 10 1024
+run 190 0
+run 7 1
+run 210 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 1
+run 210 0
+run 7 1
+run 190 0
+shot k_equip_list.ppm
+run 7 32
+run 70 0
+shot ltwister_desc.ppm
+run 7 1
+run 230 0
+shot ltwister_equipped.ppm
+run 7 32
+run 70 0
+shot stun_desc.ppm
+run 7 1
+run 220 0
+shot wind-equipped.ppm
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+run 10 1024
+run 220 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot wind-saved.ppm
+inspect
+flush kraken-wind-native.sav

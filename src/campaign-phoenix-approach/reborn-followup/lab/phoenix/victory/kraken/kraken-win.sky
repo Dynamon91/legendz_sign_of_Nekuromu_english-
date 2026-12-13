@@ -1,0 +1,258 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot kraken-pre-cold.ppm
+run 12 80
+run 12 0
+run 8 1
+run 210 0
+shot kw_intro.ppm
+run 8 1
+run 200 0
+run 8 1
+run 200 0
+run 8 1
+run 200 0
+run 8 1
+run 200 0
+run 8 1
+run 200 0
+run 8 1
+run 200 0
+run 8 1
+run 200 0
+run 8 1
+run 200 0
+run 8 1
+run 200 0
+run 8 1
+run 200 0
+run 8 1
+run 200 0
+run 8 1
+run 200 0
+run 8 1
+run 700 0
+shot kw_menu.ppm
+run 7 1
+run 190 0
+shot kw_moves.ppm
+run 7 32
+run 70 0
+shot kw_sturl.ppm
+run 7 1
+run 390 0
+shot kw_strike.ppm
+run 1140 0
+shot kw_hit1.ppm
+run 7 32
+run 70 0
+run 7 1
+run 170 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 1480 0
+shot kw_magic.ppm
+run 7 1
+run 190 0
+run 7 32
+run 70 0
+run 7 1
+run 1530 0
+run 7 1
+run 190 0
+run 7 32
+run 70 0
+run 7 1
+run 1530 0
+run 7 1
+run 190 0
+run 7 32
+run 70 0
+run 7 1
+run 1530 0
+shot kw_three.ppm
+run 7 32
+run 70 0
+run 7 1
+run 170 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 128
+run 70 0
+run 7 1
+run 1530 0
+shot kw_heal1.ppm
+run 7 1
+run 190 0
+run 7 32
+run 70 0
+run 7 1
+run 1530 0
+run 7 1
+run 190 0
+run 7 32
+run 70 0
+run 7 1
+run 1530 0
+run 7 1
+run 190 0
+run 7 32
+run 70 0
+run 7 1
+run 1530 0
+shot kw_six.ppm
+run 7 1
+run 190 0
+run 7 32
+run 70 0
+run 7 1
+run 1530 0
+run 7 1
+run 190 0
+run 7 32
+run 70 0
+run 7 1
+run 1530 0
+run 7 1
+run 190 0
+run 7 32
+run 70 0
+run 7 1
+run 1530 0
+shot kw_nine.ppm
+run 7 1
+run 190 0
+run 7 32
+run 70 0
+run 7 1
+run 1530 0
+run 7 1
+run 190 0
+run 7 32
+run 70 0
+run 7 1
+run 1530 0
+shot kw_eleven.ppm
+run 7 32
+run 70 0
+run 7 1
+run 170 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 128
+run 70 0
+run 7 1
+run 1530 0
+shot kw_heal2.ppm
+run 7 1
+run 190 0
+run 7 32
+run 70 0
+run 7 1
+run 1530 0
+run 7 1
+run 190 0
+run 7 32
+run 70 0
+run 7 1
+run 1530 0
+run 7 1
+run 190 0
+run 7 32
+run 70 0
+run 7 1
+run 1530 0
+shot kw_fourteen.ppm
+run 7 1
+run 190 0
+run 7 32
+run 70 0
+run 7 1
+run 1530 0
+shot kw_fifteen.ppm
+run 7 1
+run 190 0
+run 7 32
+run 70 0
+run 7 1
+run 1530 0
+shot kw_sixteen.ppm
+run 7 1
+run 190 0
+run 7 32
+run 70 0
+run 7 1
+run 1530 0
+shot kw_victory1.ppm
+run 8 1
+run 190 0
+shot kw_post0.ppm
+run 8 1
+run 190 0
+shot kw_post1.ppm
+run 8 1
+run 190 0
+shot kw_post2.ppm
+run 8 1
+run 190 0
+shot kw_post3.ppm
+run 8 1
+run 190 0
+shot kw_post4.ppm
+run 8 1
+run 190 0
+shot kw_post5.ppm
+run 8 1
+run 190 0
+shot kw_post6.ppm
+run 8 1
+run 190 0
+shot kw_post7.ppm
+run 8 1
+run 190 0
+shot kw_post8.ppm
+run 8 1
+run 190 0
+shot kw_post9.ppm
+run 10 1024
+run 220 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot kw_saved.ppm
+inspect
+flush kraken-cleared-native.sav
