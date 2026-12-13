@@ -1,0 +1,275 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+run 64 128
+run 18 0
+run 64 128
+run 18 0
+run 7 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 1050 0
+run 8 2
+run 125 0
+run 7 0
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1080 0
+run 170 0
+run 170 0
+run 170 0
+run 170 0
+run 170 0
+run 31 0
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1080 0
+run 170 0
+run 170 0
+run 170 0
+run 170 0
+run 170 0
+run 31 0
+run 8 1
+run 190 0
+run 8 1
+run 1080 0
+run 170 0
+run 31 0
+run 8 1
+run 190 0
+run 8 1
+run 1080 0
+shot turn-00.ppm
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1080 0
+run 170 0
+shot turn-01.ppm
+run 8 32
+run 70 0
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 32
+run 70 0
+run 8 32
+run 70 0
+run 8 32
+run 70 0
+run 8 32
+run 70 0
+run 8 1
+run 1080 0
+shot turn-02.ppm
+run 31 0
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1080 0
+shot turn-03.ppm
+run 7 0
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1080 0
+shot turn-04.ppm
+run 31 0
+run 8 1
+run 190 0
+run 8 1
+run 1080 0
+shot turn-05.ppm
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1080 0
+shot turn-06.ppm
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1080 0
+run 170 0
+run 170 0
+shot turn-07.ppm
+run 31 0
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1080 0
+run 170 0
+run 170 0
+shot turn-08.ppm
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1080 0
+run 170 0
+shot turn-09.ppm
+run 8 32
+run 70 0
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 32
+run 70 0
+run 8 32
+run 70 0
+run 8 32
+run 70 0
+run 8 1
+run 1080 0
+shot turn-10.ppm
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1080 0
+shot turn-11.ppm
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 75 0
+shot decide-00.ppm
+run 75 0
+shot decide-01.ppm
+run 75 0
+shot decide-02.ppm
+run 75 0
+shot decide-03.ppm
+run 75 0
+shot decide-04.ppm
+run 75 0
+shot decide-05.ppm
+run 75 0
+shot decide-06.ppm
+run 75 0
+shot decide-07.ppm
+run 75 0
+shot decide-08.ppm
+run 75 0
+shot decide-09.ppm
+run 75 0
+shot decide-10.ppm
+run 75 0
+shot decide-11.ppm
+run 75 0
+shot decide-12.ppm
+run 75 0
+shot decide-13.ppm
+run 75 0
+shot decide-14.ppm
+run 75 0
+shot decide-15.ppm
+run 700 0
+shot decision-out.ppm
+inspect
+run 8 32
+run 70 0
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 32
+run 70 0
+run 8 32
+run 70 0
+run 8 32
+run 70 0
+run 8 128
+run 70 0
+shot nerve-selected.ppm
+run 8 1
+run 1470 0
+shot nerve-applied.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot finish-physical.ppm
+run 8 1
+run 190 0
+shot after-giant0.ppm
+run 8 1
+run 190 0
+shot after-giant1.ppm
+run 8 1
+run 190 0
+shot after-giant2.ppm
+run 8 1
+run 190 0
+shot after-giant3.ppm
+run 8 1
+run 190 0
+shot after-giant4.ppm
+run 8 1
+run 190 0
+shot after-giant5.ppm
+run 8 1
+run 190 0
+shot after-giant6.ppm
+run 500 0
+shot giant-field.ppm
+inspect
+run 7 1024
+run 190 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot giant-won-saved.ppm
+inspect
+flush cloud-giant-cleared-native.sav
