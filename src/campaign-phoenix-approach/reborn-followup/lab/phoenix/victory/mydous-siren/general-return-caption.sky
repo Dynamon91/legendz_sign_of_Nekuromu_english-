@@ -1,0 +1,143 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+shot start.ppm
+run 132 96
+run 18 0
+shot back1.ppm
+run 115 32
+run 18 0
+shot back2.ppm
+run 26 64
+run 18 0
+shot rope-align.ppm
+run 120 32
+run 18 0
+shot downrope.ppm
+run 135 160
+run 18 0
+shot to2.ppm
+run 120 32
+run 18 0
+shot second-down.ppm
+run 1000 0
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 2100 0
+shot flee1.ppm
+run 95 160
+run 18 0
+shot back3.ppm
+run 115 32
+run 18 0
+shot back4.ppm
+run 150 160
+run 18 0
+shot back5.ppm
+run 105 128
+run 18 0
+shot back6.ppm
+run 140 32
+run 18 0
+shot back7.ppm
+run 95 96
+run 18 0
+shot back8.ppm
+run 45 64
+run 18 0
+shot back9.ppm
+run 155 32
+run 18 0
+shot back10.ppm
+run 170 96
+run 18 0
+shot back11.ppm
+run 100 64
+run 18 0
+shot back12.ppm
+run 220 0
+run 45 64
+run 18 0
+run 28 16
+run 18 0
+shot back13.ppm
+run 182 128
+run 18 0
+shot back14.ppm
+run 850 0
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 2100 0
+shot back-gold-flee.ppm
+run 11 64
+run 18 0
+run 14 16
+run 18 0
+shot back15.ppm
+run 167 128
+run 18 0
+shot back16.ppm
+run 17 80
+run 18 0
+shot back17.ppm
+run 165 128
+run 18 0
+shot back18.ppm
+run 100 64
+run 18 0
+run 120 16
+run 18 0
+run 135 144
+run 230 0
+shot mydous-gate.ppm
+run 115 64
+run 18 0
+shot gate-mid.ppm
+run 250 80
+run 130 0
+shot town-entry.ppm
+run 130 80
+run 130 0
+shot inner-town.ppm
+run 115 144
+run 130 16
+run 45 16
+run 140 0
+shot town-center.ppm
+run 0 0
+run 125 64
+run 18 0
+shot gate-try2.ppm
+run 76 160
+run 18 0
+shot gate-try3.ppm
+run 22 32
+run 18 0
+shot gate-try4.ppm
+run 29 96
+run 18 0
+shot gate-try5.ppm
+run 250 80
+run 130 0
+shot gate-done.ppm
+run 115 144
+run 130 16
+run 45 16
+run 140 0
+run 220 144
+run 110 144
+run 70 16
+run 10 64
+run 8 1
+run 230 0
+shot general-return.ppm
