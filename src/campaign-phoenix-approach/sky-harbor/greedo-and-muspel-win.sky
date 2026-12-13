@@ -1,0 +1,388 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot muspel-reopened.ppm
+run 45 64
+run 90 0
+run 10 16
+run 50 0
+run 7 1
+run 190 0
+shot mus-intro1.ppm
+run 7 1
+run 190 0
+shot mus-intro2.ppm
+run 7 1
+run 190 0
+shot mus-intro3.ppm
+run 7 1
+run 190 0
+shot mus-intro4.ppm
+run 7 1
+run 190 0
+shot mus-intro5.ppm
+run 24 64
+run 18 0
+shot mus-adj.ppm
+run 7 1
+run 260 0
+shot mus-talk.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot greedo-ready.ppm
+run 0 0
+run 7 1
+run 145 0
+run 7 1
+run 780 0
+run 145 0
+run 145 0
+shot turn-00-1.ppm
+run 39 0
+run 7 1
+run 145 0
+run 7 1
+run 780 0
+run 145 0
+run 145 0
+shot turn-01-1.ppm
+run 67 0
+run 7 1
+run 145 0
+run 7 1
+run 780 0
+shot turn-02-1.ppm
+run 0 0
+run 7 1
+run 145 0
+run 7 1
+run 780 0
+run 145 0
+run 145 0
+shot turn-03-1.ppm
+run 83 0
+run 7 1
+run 145 0
+run 7 1
+run 780 0
+run 145 0
+run 145 0
+shot turn-04-1.ppm
+run 83 0
+run 7 1
+run 145 0
+run 7 1
+run 780 0
+run 125 0
+run 7 1
+run 145 0
+run 7 1
+run 780 0
+shot turn-06-2.ppm
+run 39 0
+run 7 1
+run 145 0
+run 7 1
+run 780 0
+shot turn-07-2.ppm
+run 7 0
+run 7 1
+run 145 0
+run 7 1
+run 780 0
+shot turn-08-2.ppm
+run 83 0
+run 7 1
+run 145 0
+run 7 1
+run 780 0
+shot turn-09-2.ppm
+run 0 0
+run 7 1
+run 145 0
+run 7 1
+run 780 0
+shot turn-10-2.ppm
+run 83 0
+run 7 1
+run 145 0
+run 7 1
+run 780 0
+shot fast-00-2.ppm
+run 39 0
+run 7 1
+run 145 0
+run 7 1
+run 780 0
+shot fast-01-2.ppm
+run 7 0
+run 7 1
+run 145 0
+run 7 1
+run 780 0
+shot fast-02-2.ppm
+run 39 0
+run 7 1
+run 145 0
+run 7 1
+run 780 0
+shot fast-03-2.ppm
+run 39 0
+run 7 1
+run 145 0
+run 7 1
+run 780 0
+shot fast-04-2.ppm
+run 7 0
+run 7 1
+run 145 0
+run 7 1
+run 780 0
+shot fast-05-2.ppm
+run 0 0
+run 7 1
+run 145 0
+run 7 1
+run 780 0
+shot fast-06-2.ppm
+run 7 0
+run 7 1
+run 145 0
+run 7 1
+run 780 0
+shot fast-07-2.ppm
+run 0 0
+run 7 1
+run 145 0
+run 7 1
+run 780 0
+shot fast-08-2.ppm
+run 39 0
+run 7 1
+run 145 0
+run 7 1
+run 780 0
+shot fast-09-2.ppm
+run 39 0
+run 7 1
+run 145 0
+run 7 1
+run 780 0
+shot fast-10-2.ppm
+run 0 0
+run 7 1
+run 145 0
+run 7 1
+run 780 0
+run 145 0
+run 145 0
+run 145 0
+run 145 0
+run 145 0
+run 145 0
+run 145 0
+run 145 0
+shot muspel-native-reward.ppm
+run 7 1
+run 190 0
+shot after-0.ppm
+run 7 1
+run 190 0
+shot after-1.ppm
+run 7 1
+run 190 0
+shot after-2.ppm
+run 7 1
+run 190 0
+shot after-3.ppm
+run 7 1
+run 190 0
+shot after-4.ppm
+run 7 1
+run 190 0
+shot after-5.ppm
+run 7 1
+run 190 0
+shot after-6.ppm
+run 7 1
+run 190 0
+shot after-7.ppm
+run 7 1
+run 190 0
+shot after-8.ppm
+run 7 1
+run 190 0
+shot after-9.ppm
+run 7 1
+run 190 0
+shot after-10.ppm
+run 7 1
+run 190 0
+shot after-11.ppm
+run 7 1
+run 190 0
+shot after-12.ppm
+run 7 1
+run 190 0
+shot after-13.ppm
+run 7 1
+run 190 0
+shot sequel-0.ppm
+run 7 1
+run 190 0
+shot sequel-1.ppm
+run 7 1
+run 190 0
+shot sequel-2.ppm
+run 7 1
+run 190 0
+shot sequel-3.ppm
+run 7 1
+run 190 0
+shot sequel-4.ppm
+run 7 1
+run 190 0
+shot sequel-5.ppm
+run 7 1
+run 190 0
+shot sequel-6.ppm
+run 7 1
+run 190 0
+shot sequel-7.ppm
+run 7 1
+run 190 0
+shot sequel-8.ppm
+run 7 1
+run 190 0
+shot sequel-9.ppm
+run 7 1
+run 190 0
+shot sequel-10.ppm
+run 7 1
+run 190 0
+shot sequel-11.ppm
+run 7 1
+run 190 0
+shot sequel-12.ppm
+run 7 1
+run 190 0
+shot sequel-13.ppm
+run 7 1
+run 190 0
+shot sequel-14.ppm
+run 7 1
+run 190 0
+shot sequel-15.ppm
+run 7 1
+run 190 0
+shot sequel-16.ppm
+run 7 1
+run 190 0
+shot sequel-17.ppm
+run 7 1
+run 190 0
+shot sequel-18.ppm
+run 7 1
+run 190 0
+shot sequel-19.ppm
+run 7 1
+run 190 0
+shot sequel-20.ppm
+run 7 1
+run 190 0
+shot sequel-21.ppm
+run 7 1
+run 190 0
+shot sequel-22.ppm
+run 7 1
+run 190 0
+shot sequel-23.ppm
+run 7 1
+run 190 0
+shot sequel-24.ppm
+run 7 1
+run 190 0
+shot sequel-25.ppm
+run 7 1
+run 190 0
+shot sequel-26.ppm
+run 7 1
+run 190 0
+shot sequel-27.ppm
+run 7 1
+run 190 0
+shot sequel-28.ppm
+run 7 1
+run 190 0
+shot sequel-29.ppm
+run 7 1
+run 190 0
+shot sequel-30.ppm
+run 7 1
+run 190 0
+shot sequel-31.ppm
+run 7 1
+run 190 0
+shot sequel-32.ppm
+run 7 1
+run 190 0
+shot sequel-33.ppm
+run 7 1
+run 190 0
+shot sequel-34.ppm
+run 7 1
+run 190 0
+shot sequel-35.ppm
+run 7 1
+run 190 0
+shot sequel-36.ppm
+run 7 1
+run 190 0
+shot sequel-37.ppm
+run 10 1024
+run 220 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot muspel-win-save.ppm
+inspect
+flush legendz.sav
+inspect
