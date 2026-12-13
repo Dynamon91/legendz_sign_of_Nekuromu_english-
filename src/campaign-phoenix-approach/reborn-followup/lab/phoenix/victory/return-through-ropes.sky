@@ -1,0 +1,177 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+run 80 32
+run 18 0
+shot exittrial1.ppm
+run 80 64
+run 18 0
+shot exittrial2.ppm
+run 130 32
+run 18 0
+shot exittrial3.ppm
+run 600 0
+shot oldwild.ppm
+run 7 32
+run 55 0
+run 7 128
+run 60 0
+run 7 1
+run 1000 0
+shot moved-flee.ppm
+run 72 16
+run 18 0
+shot backtowin.ppm
+run 110 64
+run 18 0
+shot westend.ppm
+run 60 64
+run 18 0
+shot westout.ppm
+run 46 32
+run 18 0
+shot westout2.ppm
+run 41 16
+run 18 0
+shot alignwest.ppm
+run 46 64
+run 18 0
+shot alignedout.ppm
+run 90 32
+run 18 0
+shot southwest.ppm
+run 75 64
+run 18 0
+shot swout.ppm
+run 140 64
+run 18 0
+shot lava-west1.ppm
+run 100 64
+run 18 0
+shot lava-west2.ppm
+run 600 0
+run 7 32
+run 55 0
+run 7 128
+run 60 0
+run 7 1
+run 950 0
+shot lava-flee.ppm
+run 80 64
+run 18 0
+shot lava-next.ppm
+run 52 32
+run 18 0
+shot lava-align.ppm
+run 85 64
+run 18 0
+shot lava-left-door.ppm
+run 90 16
+run 18 0
+shot lava-upperdoor.ppm
+run 74 64
+run 18 0
+shot return-ropebase.ppm
+run 7 16
+run 7 1
+run 210 0
+shot return-rope-climb.ppm
+run 100 16
+run 18 0
+shot return-rope-top.ppm
+run 130 16
+run 18 0
+shot rope-north.ppm
+run 75 64
+run 18 0
+shot rope-west.ppm
+run 54 16
+run 18 0
+shot leftr-start.ppm
+run 7 1
+run 210 0
+shot leftr-a.ppm
+run 100 16
+run 18 0
+shot leftr-top.ppm
+run 100 128
+run 18 0
+shot terrace-east.ppm
+run 80 16
+run 18 0
+shot terrace-north.ppm
+run 35 64
+run 18 0
+shot terrace-mid.ppm
+run 80 16
+run 18 0
+shot terrace-door.ppm
+run 600 0
+run 7 32
+run 55 0
+run 7 128
+run 60 0
+run 7 1
+run 1200 0
+shot terrace-clear.ppm
+run 28 64
+run 18 0
+shot terrace-x85.ppm
+run 100 16
+run 18 0
+shot terrace-exit.ppm
+run 38 128
+run 18 0
+shot towall.ppm
+run 70 16
+run 18 0
+shot checkdoor.ppm
+run 90 144
+run 18 0
+shot diagupper.ppm
+run 70 128
+run 18 0
+shot diagupper2.ppm
+run 20 64
+run 18 0
+shot x160y56.ppm
+run 50 16
+run 18 0
+shot x160north.ppm
+run 72 16
+run 18 0
+shot latest-path.ppm
+run 650 0
+run 7 32
+run 55 0
+run 7 128
+run 60 0
+run 7 1
+run 1200 0
+shot save-ready.ppm
+run 28 64
+run 18 0
+shot door-align2.ppm
+run 45 16
+run 18 0
+shot door-out2.ppm
+run 10 1024
+run 220 0
+shot return-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot return-saved.ppm
+inspect
+flush exit-progress.sav
