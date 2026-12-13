@@ -1,0 +1,4 @@
+# General nameplate: English rebase
+`localize_general.py` applies only to SHA-256 `3790568d5ed8c6ae8e3c31db24451a2c663ec88e2a38d8dd5ed670159d990653` and produces `0e60a8f552850466d90d02f520629786b34abe80278c99e5fccfe4847ab6c46b`. It validates the original record and pointer plus the vacant destination, changing only one nameplate reference and its new text.
+ 
+[Original capture](general-ja.png) and [English capture](general-en.png) use identical input (`general-nameplate-check.sky`) from the exact Mydous temple battery (6ee2da71…) in separate stock SkyEmu v4 processes at the campaign RTC epoch. Native 240×160 pixel differences are bounded to the nameplate box at (72,103)–(126,114), with no text-body or scene change. Both input batteries remained unchanged. This test ends at the General's first line and does not claim whole-route save parity. The continuous campaign and the public patch remain unchanged.
