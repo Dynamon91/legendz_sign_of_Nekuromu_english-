@@ -1,0 +1,349 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+shot cold-arena.ppm
+run 64 128
+run 18 0
+run 64 128
+run 18 0
+run 7 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 1050 0
+shot battle-ready.ppm
+run 8 1
+run 75 0
+shot f0.ppm
+run 225 0
+shot f1.ppm
+run 450 0
+shot f2.ppm
+run 900 0
+shot f3.ppm
+run 8 2
+run 125 0
+shot before-main.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1550 0
+shot after-twin.ppm
+run 8 1
+run 190 0
+shot flood-next.ppm
+run 8 1
+run 700 0
+shot flood-attempt.ppm
+run 900 0
+shot flood-settle.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot lose0.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot lose1.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot lose2.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot lose3.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot lose4.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot lose5.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot lose6.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot lose7.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot lose8.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot lose9.ppm
+run 150 0
+shot inn.ppm
+run 70 160
+run 140 0
+shot town0.ppm
+run 8 1024
+run 200 0
+shot town-map.ppm
+inspect
+run 8 2
+run 125 0
+run 44 160
+run 18 0
+run 7 1
+run 200 0
+shot vendor0.ppm
+inspect
+run 22 32
+run 18 0
+run 8 1
+run 195 0
+shot vendor1.ppm
+inspect
+run 23 160
+run 18 0
+run 8 1
+run 195 0
+shot vendor2.ppm
+inspect
+run 48 32
+run 18 0
+run 8 1
+run 195 0
+shot vendor3.ppm
+inspect
+run 37 96
+run 18 0
+run 8 1
+run 195 0
+shot vendor4.ppm
+inspect
+run 37 128
+run 18 0
+run 8 1
+run 195 0
+shot vendor5.ppm
+inspect
+run 24 96
+run 18 0
+run 8 1
+run 195 0
+shot vendor6.ppm
+inspect
+run 18 160
+run 18 0
+run 8 1
+run 195 0
+shot vendor7.ppm
+inspect
+run 86 64
+run 18 0
+shot vendor8.ppm
+inspect
+run 20 16
+run 18 0
+run 8 1
+run 195 0
+shot vendor9.ppm
+inspect
+run 8 1
+run 190 0
+shot shop1.ppm
+run 8 1
+run 190 0
+shot shop2.ppm
+run 8 1
+run 190 0
+shot shop3.ppm
+run 8 128
+run 70 0
+shot sell0.ppm
+run 8 2
+run 125 0
+run 8 2
+run 125 0
+run 87 128
+run 18 0
+run 8 32
+run 18 0
+run 8 1
+run 195 0
+shot blue1.ppm
+inspect
+run 84 128
+run 18 0
+shot blue2.ppm
+run 8 32
+run 18 0
+run 8 1
+run 195 0
+shot blue3.ppm
+inspect
+run 18 64
+run 18 0
+run 18 32
+run 18 0
+run 8 1
+run 195 0
+shot blue4.ppm
+inspect
+run 64 128
+run 18 0
+shot red1.ppm
+run 20 16
+run 18 0
+run 8 1
+run 195 0
+shot red2.ppm
+inspect
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot pharmacy.ppm
+run 8 128
+run 70 0
+run 8 32
+run 70 0
+run 8 32
+run 70 0
+run 8 32
+run 70 0
+run 8 32
+run 70 0
+run 8 32
+run 70 0
+shot sale-choice.ppm
+run 8 1
+run 190 0
+shot sales-confirm.ppm
+run 8 1
+run 190 0
+shot sold.ppm
+run 8 64
+run 70 0
+shot buy1.ppm
+run 8 32
+run 70 0
+run 8 1
+run 190 0
+run 8 16
+run 70 0
+run 8 16
+run 70 0
+run 8 16
+run 70 0
+run 8 16
+run 70 0
+run 8 16
+run 70 0
+run 8 16
+run 70 0
+run 8 16
+run 70 0
+run 8 16
+run 70 0
+run 8 16
+run 70 0
+shot buy-dew-ready.ppm
+run 8 1
+run 190 0
+shot buy-dew-filled.ppm
+run 8 2
+run 125 0
+run 8 2
+run 125 0
+shot stocked-field.ppm
+run 8 1
+run 190 0
+run 7 1024
+run 190 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot town-save.ppm
+inspect
+run 8 1
+run 190 0
+shot town-field2.ppm
+inspect
+flush mydous-restocked-native.sav
