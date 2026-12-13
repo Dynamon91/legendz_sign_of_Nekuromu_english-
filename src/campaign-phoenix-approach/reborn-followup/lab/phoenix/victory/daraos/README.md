@@ -9,3 +9,7 @@ Continued from the real Kraken win along the shrine’s lower ledges and back to
 **[████░░░░░░] 4/10 milestones verified.**
 
 **Next milestone step:** Follow Daraos’s illness lead to Mydous, then verify the Riverside story route.
+
+## Separate English nameplate candidate
+
+Run [the guarded builder](localize_ferry.py) on the previously verified 6ff7cdea… Fisha/Shrine title candidate. Output SHA-256 `5fbb0153f8655bd5eb41c6b5708e67c88c377a8f3c20a9be43cdabcded3852a8`. A separate normal replay rendered [Merchant](merchant-en.png) and [Old Woman](old-woman-en.png), with matched pixel differences only inside the nameplates: (72,103)–(134,114) and (72,101)–(142,114). The original dialogue, boat choice, and illness lead are unchanged in those captures. The Daraos banner is included but has not yet been rendered on this exact rebase. No whole-save parity claim; the established campaign build stays pinned.
