@@ -1,0 +1,131 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot reopen.ppm
+run 7 1
+run 165 0
+run 7 1
+run 165 0
+run 7 1
+run 165 0
+run 7 1
+run 165 0
+run 7 1
+run 165 0
+run 7 1
+run 165 0
+run 7 1
+run 165 0
+run 7 1
+run 165 0
+run 7 1
+run 165 0
+run 7 1
+run 165 0
+run 7 1
+run 165 0
+run 7 1
+run 165 0
+run 7 1
+run 165 0
+shot gready.ppm
+run 7 1
+run 145 0
+run 7 1
+run 900 0
+shot hit1.ppm
+run 7 1
+run 145 0
+run 7 1
+run 900 0
+shot hit2.ppm
+run 7 1
+run 145 0
+run 7 1
+run 900 0
+shot hit3.ppm
+run 250 0
+run 7 1
+run 145 0
+run 7 1
+run 1100 0
+shot hit4.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1100 0
+shot hit5.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1100 0
+shot hit6.ppm
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+shot chooseheal.ppm
+run 7 1
+run 224 0
+shot heal1.ppm
+run 7 1
+run 980 0
+shot heal2.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1100 0
+shot hit7.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1100 0
+shot hit8.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1100 0
+shot hit9.ppm
+run 7 1
+run 190 0
+shot gafter1.ppm
+run 7 1
+run 190 0
+shot gafter2.ppm
+run 7 1
+run 190 0
+shot gafter3.ppm
+run 7 1
+run 190 0
+shot gafter4.ppm
+run 7 1
+run 190 0
+shot gafter5.ppm
+run 7 1
+run 190 0
+shot gafter6.ppm
+run 7 1
+run 190 0
+shot gafter7.ppm
+run 7 1
+run 190 0
+shot gafter8.ppm
+run 10 1024
+run 220 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot pendant-saved.ppm
+inspect
+flush legendz.sav
+inspect

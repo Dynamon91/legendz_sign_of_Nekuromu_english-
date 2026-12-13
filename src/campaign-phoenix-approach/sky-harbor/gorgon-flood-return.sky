@@ -1,0 +1,370 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+run 80 32
+run 18 0
+shot go1.ppm
+inspect
+run 80 128
+run 18 0
+shot go2.ppm
+run 19 64
+run 18 0
+run 90 32
+run 18 0
+shot go3.ppm
+run 70 160
+run 18 0
+run 180 32
+run 18 0
+shot go4.ppm
+run 68 128
+run 18 0
+run 190 32
+run 18 0
+shot go5.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 550 0
+run 90 32
+run 18 0
+shot go6.ppm
+run 18 128
+run 18 0
+run 100 160
+run 65 0
+shot kw0.ppm
+run 190 128
+run 18 0
+shot kw1.ppm
+run 50 144
+run 18 0
+run 150 160
+run 18 0
+shot kw2.ppm
+run 80 160
+run 18 0
+run 190 32
+run 18 0
+shot kw3.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 550 0
+run 180 32
+run 18 0
+shot kw4.ppm
+run 190 32
+run 18 0
+shot kw5.ppm
+run 145 32
+run 18 0
+shot kw6.ppm
+run 80 96
+run 18 0
+shot kw7.ppm
+run 70 32
+run 18 0
+run 54 128
+run 18 0
+shot kw8.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 550 0
+run 60 32
+run 18 0
+run 25 128
+run 18 0
+shot kw9.ppm
+run 40 144
+run 18 0
+shot dp1.ppm
+run 40 32
+run 18 0
+run 180 128
+run 18 0
+shot dp2.ppm
+run 80 160
+run 18 0
+shot dp3.ppm
+run 85 96
+run 18 0
+shot dp4.ppm
+run 70 32
+run 18 0
+run 140 128
+run 18 0
+shot dp5.ppm
+run 145 128
+run 18 0
+shot dp6.ppm
+run 80 144
+run 18 0
+shot dp7.ppm
+run 42 64
+run 18 0
+run 90 16
+run 18 0
+shot dp8.ppm
+run 73 128
+run 18 0
+run 82 16
+run 18 0
+shot dp9.ppm
+run 55 144
+run 18 0
+shot dp10.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 550 0
+run 95 144
+run 18 0
+shot dp11.ppm
+run 80 16
+run 18 0
+shot dp12.ppm
+run 85 16
+run 18 0
+run 90 128
+run 18 0
+shot dp13.ppm
+run 78 32
+run 18 0
+run 56 128
+run 18 0
+shot dp14.ppm
+run 70 32
+run 18 0
+run 150 128
+run 18 0
+shot dp15.ppm
+run 145 32
+run 18 0
+shot dp16.ppm
+run 80 160
+run 18 0
+shot dp17.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 550 0
+run 80 160
+run 18 0
+shot dp18.ppm
+run 106 64
+run 18 0
+run 62 32
+run 18 0
+run 160 128
+run 18 0
+shot dp19.ppm
+run 106 64
+run 18 0
+run 95 32
+run 18 0
+shot dp20.ppm
+run 38 64
+run 18 0
+run 70 32
+run 18 0
+shot dp21.ppm
+run 160 128
+run 18 0
+shot dp22.ppm
+run 140 128
+run 18 0
+shot dp23.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 550 0
+run 150 128
+run 18 0
+shot dp24.ppm
+run 85 16
+run 18 0
+run 90 128
+run 18 0
+run 120 32
+run 18 0
+shot dp25.ppm
+run 100 160
+run 45 0
+shot ke1.ppm
+run 80 144
+run 18 0
+run 180 16
+run 18 0
+shot ke2.ppm
+run 86 128
+run 18 0
+run 175 16
+run 18 0
+shot ke3.ppm
+run 135 16
+run 18 0
+shot ke4.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 550 0
+run 125 16
+run 18 0
+run 153 128
+run 18 0
+shot ke5.ppm
+run 80 144
+run 18 0
+shot ke6.ppm
+run 32 80
+run 18 0
+run 75 16
+run 18 0
+shot ke7.ppm
+run 145 128
+run 18 0
+shot ke8.ppm
+run 182 128
+run 18 0
+shot ke9.ppm
+run 56 144
+run 18 0
+run 70 80
+run 18 0
+shot gray1.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 550 0
+run 65 80
+run 65 0
+shot gray2.ppm
+run 80 64
+run 18 0
+run 120 16
+run 18 0
+shot gray3.ppm
+run 85 16
+run 18 0
+shot gray4.ppm
+run 50 64
+run 18 0
+shot gray5.ppm
+run 70 0
+run 90 64
+run 18 0
+run 120 16
+run 18 0
+shot gray6.ppm
+run 86 144
+run 18 0
+shot gray7.ppm
+run 100 80
+run 18 0
+run 106 128
+run 18 0
+shot gray8.ppm
+run 80 16
+run 18 0
+shot gray9.ppm
+run 70 144
+run 18 0
+shot gray10.ppm
+run 80 144
+run 18 0
+run 90 16
+run 18 0
+shot gray11.ppm
+run 95 128
+run 18 0
+run 100 144
+run 18 0
+shot gray12.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 550 0
+run 90 128
+run 18 0
+run 95 16
+run 18 0
+shot gray13.ppm
+run 145 128
+run 18 0
+run 95 32
+run 18 0
+shot gpath1.ppm
+run 82 160
+run 18 0
+run 90 32
+run 18 0
+shot gpath2.ppm
+run 85 96
+run 75 0
+run 85 64
+run 75 0
+run 85 16
+run 75 0
+shot gpath3.ppm
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 550 0
+run 85 96
+run 75 0
+run 85 64
+run 75 0
+run 85 16
+run 75 0
+shot gpath4.ppm
+run 10 1024
+run 220 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot approach-save.ppm
+inspect
+flush legendz.sav
+inspect
