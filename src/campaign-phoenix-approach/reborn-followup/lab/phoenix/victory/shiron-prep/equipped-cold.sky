@@ -1,0 +1,21 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+run 8 1024
+run 180 0
+run 8 1
+run 210 0
+run 8 32
+run 45 0
+run 8 32
+run 45 0
+run 8 1
+run 210 0
+run 8 1
+run 190 0
+shot cold-equipped.ppm
+inspect

@@ -1,0 +1,104 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+run 8 1024
+run 180 0
+run 8 1
+run 210 0
+run 8 32
+run 45 0
+run 8 32
+run 45 0
+run 8 1
+run 210 0
+run 8 32
+run 45 0
+run 8 32
+run 45 0
+run 8 1
+run 210 0
+shot skill-list.ppm
+run 8 512
+run 70 0
+shot skill-r.ppm
+run 8 128
+run 70 0
+shot skill-right.ppm
+run 8 256
+run 70 0
+shot skill-l.ppm
+run 8 2048
+run 70 0
+shot skill-sort.ppm
+run 8 2048
+run 70 0
+shot skill-sort2.ppm
+run 8 2048
+run 70 0
+shot skill-sort3.ppm
+run 8 2
+run 85 0
+run 8 16
+run 70 0
+shot reorder-select.ppm
+run 8 1
+run 190 0
+shot reorder.ppm
+run 8 2
+run 190 0
+shot back.ppm
+run 8 16
+run 150 0
+shot choice.ppm
+run 8 1
+run 190 0
+shot reorder2.ppm
+run 8 1
+run 190 0
+shot reorder3.ppm
+run 8 32
+run 70 0
+run 8 32
+run 70 0
+run 8 32
+run 70 0
+run 8 32
+run 70 0
+run 8 32
+run 70 0
+run 8 32
+run 70 0
+shot v-choice.ppm
+run 8 1
+run 210 0
+shot v-slot.ppm
+run 8 32
+run 70 0
+run 8 1
+run 190 0
+shot cure-choose.ppm
+run 8 1
+run 190 0
+shot new-equip.ppm
+run 8 2
+run 125 0
+run 8 2
+run 125 0
+run 8 2
+run 160 0
+shot back-field.ppm
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot equipped-saved.ppm
+inspect
+flush equipped.sav
