@@ -1,0 +1,135 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot crit-cold.ppm
+run 72 64
+run 150 32
+shot junction.ppm
+run 130 64
+shot approach.ppm
+run 50 16
+shot up.ppm
+run 40 128
+shot east.ppm
+run 150 64
+shot upperwest.ppm
+run 170 16
+shot north.ppm
+run 180 128
+shot eastridge.ppm
+run 150 32
+shot southeast.ppm
+run 400 0
+shot battle.ppm
+run 1 0
+shot ph0.ppm
+run 7 32
+run 65 0
+run 7 128
+run 75 0
+run 7 1
+run 850 0
+run 105 32
+run 40 0
+shot ph1.ppm
+run 155 128
+run 18 0
+run 110 32
+run 18 0
+shot ph2.ppm
+run 23 64
+run 18 0
+run 105 32
+run 18 0
+shot ph3.ppm
+run 130 64
+shot towest.ppm
+run 8 32
+run 7 1
+run 210 0
+run 70 32
+run 75 0
+shot downrope.ppm
+run 100 160
+shot crossrope.ppm
+run 7 1
+run 210 0
+shot tryrope.ppm
+run 115 32
+shot down3.ppm
+run 70 128
+shot right3.ppm
+run 96 32
+shot down3b.ppm
+run 80 128
+shot exit3.ppm
+run 185 0
+shot roomnew.ppm
+shot ph4.ppm
+run 500 0
+run 7 32
+run 65 0
+run 7 128
+run 75 0
+run 7 1
+run 1000 0
+run 34 32
+run 18 0
+run 85 128
+run 130 0
+shot ph5.ppm
+run 80 128
+run 165 96
+run 130 32
+run 550 0
+shot ph6.ppm
+run 18 32
+run 18 0
+run 70 160
+run 80 128
+run 100 32
+run 100 128
+run 100 32
+run 85 0
+shot ph7.ppm
+run 550 0
+run 7 32
+run 65 0
+run 7 128
+run 75 0
+run 7 1
+run 1000 0
+run 50 160
+run 80 128
+run 100 32
+run 100 128
+run 100 32
+run 85 0
+shot ph8.ppm
+run 150 128
+run 18 0
+run 200 32
+run 18 0
+run 150 128
+run 220 0
+shot ph9.ppm
+run 10 1024
+run 220 0
+shot phoenix-approach-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+inspect
+shot phoenix-approach-saved.ppm
+flush legendz.sav
+inspect
