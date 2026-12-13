@@ -1,0 +1,267 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot pendant-cold.ppm
+run 7 1024
+run 180 0
+shot pendant-menu.ppm
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+shot pendant-items.ppm
+run 7 128
+run 110 0
+shot pendant-key.ppm
+inspect
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+shot pendant-selected.ppm
+inspect
+run 7 2
+run 140 0
+run 7 2
+run 140 0
+run 87 32
+run 18 0
+run 120 128
+run 18 0
+shot exit1.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 550 0
+run 145 128
+run 18 0
+shot exit2.ppm
+run 25 64
+run 18 0
+run 90 16
+run 18 0
+shot exit3.ppm
+run 65 80
+run 18 0
+run 120 64
+run 18 0
+run 45 32
+run 18 0
+shot exit4.ppm
+run 95 16
+run 18 0
+run 120 64
+run 18 0
+shot exit5.ppm
+run 36 32
+run 18 0
+run 65 64
+run 18 0
+shot exit6.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 550 0
+run 42 32
+run 18 0
+run 65 64
+run 18 0
+shot exit7.ppm
+run 175 96
+run 18 0
+shot exit8.ppm
+run 15 32
+run 18 0
+run 70 64
+run 18 0
+shot exit9.ppm
+run 82 96
+run 18 0
+run 18 64
+run 18 0
+run 95 32
+run 18 0
+run 125 160
+run 18 0
+run 100 32
+run 18 0
+shot exit10.ppm
+run 55 128
+run 18 0
+run 100 32
+run 18 0
+run 46 128
+run 18 0
+shot exit11.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 550 0
+run 60 32
+run 18 0
+run 56 128
+run 18 0
+shot exit12.ppm
+run 65 160
+run 18 0
+shot exit13.ppm
+run 40 64
+run 18 0
+run 22 128
+run 18 0
+shot exit14.ppm
+run 55 160
+run 100 0
+shot outside.ppm
+run 53 96
+run 18 0
+shot exit15.ppm
+run 21 64
+run 18 0
+run 20 128
+run 18 0
+run 55 160
+run 70 0
+shot exit16.ppm
+run 42 64
+run 18 0
+shot exit17.ppm
+run 55 160
+run 75 0
+shot exit18.ppm
+run 53 96
+run 18 0
+run 21 64
+run 18 0
+run 8 128
+run 18 0
+shot exit19.ppm
+run 55 160
+run 80 0
+shot exit20.ppm
+run 53 96
+run 18 0
+run 14 64
+run 18 0
+shot exit21.ppm
+run 55 16
+run 18 0
+run 90 64
+run 18 0
+shot exit22.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 550 0
+run 50 96
+run 18 0
+run 12 64
+run 18 0
+shot exit23.ppm
+run 45 160
+run 68 0
+shot exit24.ppm
+run 175 160
+run 18 0
+run 150 32
+run 18 0
+shot musworld1.ppm
+run 155 160
+run 18 0
+run 155 160
+run 18 0
+shot musworld2.ppm
+run 175 32
+run 18 0
+shot musworld3.ppm
+run 145 160
+run 18 0
+shot musworld4.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 550 0
+run 115 160
+run 18 0
+shot musworld5.ppm
+run 85 32
+run 18 0
+shot musworld6.ppm
+run 25 128
+run 18 0
+run 70 16
+run 85 0
+shot muscity1.ppm
+run 230 16
+run 18 0
+shot muscity2.ppm
+run 130 80
+run 18 0
+shot muscity3.ppm
+run 7 1
+run 190 0
+shot muscity4.ppm
+run 7 1
+run 210 0
+shot gate1.ppm
+run 7 1
+run 210 0
+shot gate2.ppm
+run 7 1
+run 210 0
+shot gate3.ppm
+run 7 1
+run 210 0
+shot gate4.ppm
+run 7 1
+run 210 0
+shot gate5.ppm
+run 170 80
+run 75 0
+run 130 80
+run 75 0
+shot mus-room.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 550 0
+shot gate-crossed.ppm
+run 10 1024
+run 220 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot gate-save.ppm
+inspect
+flush legendz.sav
+inspect

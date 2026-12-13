@@ -1,0 +1,65 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot muspel-reopened.ppm
+run 45 64
+run 90 0
+run 10 16
+run 50 0
+run 7 1
+run 190 0
+shot mus-intro1.ppm
+run 7 1
+run 190 0
+shot mus-intro2.ppm
+run 7 1
+run 190 0
+shot mus-intro3.ppm
+run 7 1
+run 190 0
+shot mus-intro4.ppm
+run 7 1
+run 190 0
+shot mus-intro5.ppm
+run 24 64
+run 18 0
+shot mus-adj.ppm
+run 7 1
+run 260 0
+shot mus-talk.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot greedo-ready.ppm
