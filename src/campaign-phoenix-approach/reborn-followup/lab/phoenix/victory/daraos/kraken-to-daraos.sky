@@ -1,0 +1,131 @@
+run 7 1
+run 125 0
+run 7 2
+run 125 0
+run 260 80
+run 95 0
+shot kfr1.ppm
+run 140 16
+run 150 128
+run 100 128
+run 330 128
+run 270 144
+run 140 16
+run 240 64
+run 150 16
+run 130 0
+shot kfr2.ppm
+run 45 64
+run 145 16
+run 170 80
+run 550 0
+shot kfr3.ppm
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 2100 0
+shot kfr4.ppm
+run 65 80
+run 120 16
+run 140 96
+run 120 0
+shot kfr5.ppm
+run 100 0
+run 120 16
+run 200 64
+run 12 160
+run 8 1
+run 210 0
+shot kfr_npc1.ppm
+run 8 1
+run 210 0
+shot kfr_npc2.ppm
+run 8 1
+run 230 0
+shot kfr_q0.ppm
+run 8 1
+run 230 0
+shot kfr_q1.ppm
+run 8 1
+run 230 0
+shot kfr_q2.ppm
+run 8 1
+run 230 0
+shot kfr_q3.ppm
+run 8 1
+run 230 0
+shot kfr_q4.ppm
+run 8 1
+run 190 0
+shot kfr_noclose.ppm
+run 8 1
+run 190 0
+shot kfr_offer.ppm
+run 8 1
+run 190 0
+shot kfr_reoffer0.ppm
+run 8 1
+run 190 0
+shot kfr_reoffer1.ppm
+run 8 1
+run 190 0
+shot kfr_reoffer2.ppm
+run 8 1
+run 190 0
+run 8 64
+run 70 0
+shot kfr_yes.ppm
+run 8 1
+run 270 0
+shot kfr_board.ppm
+run 8 1
+run 1500 0
+shot kfr_daraos.ppm
+run 8 1
+run 190 0
+shot kfr_lead0.ppm
+run 8 1
+run 190 0
+shot kfr_lead1.ppm
+run 8 1
+run 190 0
+shot kfr_lead2.ppm
+run 8 1
+run 190 0
+shot kfr_lead3.ppm
+run 8 1
+run 190 0
+shot kfr_lead4.ppm
+run 8 1
+run 190 0
+shot kfr_lead5.ppm
+run 8 1
+run 190 0
+shot kfr_lead6.ppm
+run 8 1
+run 190 0
+shot kfr_lead7.ppm
+run 8 1
+run 190 0
+shot kfr_lead8.ppm
+run 8 1
+run 190 0
+shot kfr_lead9.ppm
+run 8 1
+run 190 0
+shot kfr_lead10.ppm
+run 10 1024
+run 220 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot kfr_saved.ppm
+inspect
+flush daraos-native.sav
