@@ -1,0 +1,398 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot jogjaga-cold.ppm
+run 64 160
+run 18 0
+shot mov1.ppm
+run 55 128
+run 18 0
+shot mov2.ppm
+run 53 32
+run 18 0
+shot mov3.ppm
+run 42 96
+run 18 0
+shot mov4.ppm
+run 66 32
+run 18 0
+shot mov5.ppm
+run 64 64
+run 18 0
+shot mov6.ppm
+run 69 32
+run 18 0
+shot mov7.ppm
+run 550 0
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 2100 0
+shot goldflee.ppm
+run 66 64
+run 18 0
+shot mov8.ppm
+run 82 32
+run 18 0
+shot mov9.ppm
+run 70 160
+run 18 0
+shot mov10.ppm
+run 64 32
+run 18 0
+shot mov11.ppm
+run 64 128
+run 18 0
+shot mov12.ppm
+run 118 16
+run 18 0
+shot mov13.ppm
+run 95 32
+run 18 0
+shot mov14.ppm
+run 32 64
+run 18 0
+shot mov15.ppm
+run 120 160
+run 18 0
+shot mov16.ppm
+run 18 16
+run 18 0
+run 152 128
+run 18 0
+shot mov17.ppm
+run 550 0
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 2100 0
+shot goldflee2.ppm
+run 190 128
+run 18 0
+shot mov18.ppm
+run 117 128
+run 18 0
+shot mov19.ppm
+run 97 32
+run 18 0
+shot mov20.ppm
+run 155 32
+run 18 0
+shot mov21.ppm
+run 80 96
+run 18 0
+shot mov22.ppm
+run 153 128
+run 18 0
+shot mov23.ppm
+run 125 32
+run 18 0
+shot mov24.ppm
+run 102 32
+run 18 0
+shot fbound.ppm
+run 75 96
+run 115 0
+shot fgate.ppm
+run 550 0
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 2100 0
+shot fapproach.ppm
+run 70 32
+run 18 0
+shot fapproach2.ppm
+run 78 64
+run 125 0
+shot farrival.ppm
+run 37 32
+run 18 0
+shot fdoor1.ppm
+run 95 64
+run 125 0
+shot fdoor2.ppm
+run 42 16
+run 18 0
+shot fdoor3.ppm
+run 65 64
+run 18 0
+shot fdoor4.ppm
+run 75 32
+run 160 0
+shot fdoor5.ppm
+run 250 80
+run 180 80
+run 115 0
+shot elder_way1.ppm
+run 80 64
+run 12 16
+run 8 1
+run 210 0
+shot elder_way2.ppm
+run 8 80
+run 8 1
+run 150 0
+shot elder_actual.ppm
+run 8 1
+run 220 0
+run 8 1
+run 220 0
+shot elder_monster.ppm
+run 8 1
+run 220 0
+run 160 128
+run 120 0
+run 160 128
+run 120 0
+run 220 128
+run 220 32
+run 150 128
+run 220 0
+shot fshore.ppm
+inspect
+run 125 64
+run 18 0
+shot store_left.ppm
+run 37 32
+run 18 0
+shot store_down.ppm
+run 88 64
+run 70 0
+shot store_exit.ppm
+run 42 160
+run 18 0
+shot f_out1.ppm
+run 95 128
+run 18 0
+shot f_out2.ppm
+run 65 32
+run 18 0
+shot f_out3.ppm
+run 90 128
+run 85 0
+shot f_out4.ppm
+run 48 64
+run 18 0
+run 58 32
+run 18 0
+shot f_out5.ppm
+run 142 128
+run 90 0
+shot f_out6.ppm
+run 74 96
+run 18 0
+shot f_unstuck.ppm
+run 64 80
+run 18 0
+shot f_unstuck2.ppm
+run 63 16
+run 18 0
+shot f_unstuck3.ppm
+run 85 64
+run 70 0
+shot f_out7.ppm
+run 63 32
+run 18 0
+shot f_out8.ppm
+run 150 128
+run 115 0
+shot f_out9.ppm
+run 64 32
+run 18 0
+shot f_out10.ppm
+run 170 128
+run 125 0
+shot f_out11.ppm
+run 42 32
+run 18 0
+shot f_out12.ppm
+run 110 128
+run 125 0
+shot f_out13.ppm
+run 55 64
+run 18 0
+run 33 32
+run 18 0
+shot f_out14.ppm
+run 143 128
+run 130 0
+shot f_out15.ppm
+run 64 96
+run 18 0
+shot f_out16.ppm
+run 78 32
+run 18 0
+shot f_out17.ppm
+run 130 0
+shot f_outside.ppm
+run 155 160
+run 18 0
+shot coast1.ppm
+run 90 32
+run 18 0
+shot coast2.ppm
+run 117 128
+run 18 0
+shot coast3.ppm
+run 115 32
+run 18 0
+shot coast4.ppm
+run 48 16
+run 18 0
+shot coast5.ppm
+run 114 128
+run 18 0
+shot coast6.ppm
+run 142 32
+run 18 0
+shot coast7.ppm
+run 150 16
+run 18 0
+shot coast8.ppm
+run 130 128
+run 18 0
+shot coast9.ppm
+run 550 0
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 2100 0
+shot coast10.ppm
+run 125 160
+run 18 0
+shot coast11.ppm
+run 210 32
+run 18 0
+shot coast12.ppm
+run 31 64
+run 18 0
+shot coast13.ppm
+run 195 32
+run 18 0
+shot coast14.ppm
+run 23 16
+run 18 0
+run 45 64
+run 18 0
+shot coast15.ppm
+run 185 32
+run 18 0
+shot coast16.ppm
+run 178 16
+run 18 0
+shot coast17.ppm
+run 104 160
+run 18 0
+shot coast18.ppm
+run 550 0
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 2100 0
+shot coast19.ppm
+run 31 160
+run 18 0
+shot coast20.ppm
+run 166 32
+run 18 0
+shot coast21.ppm
+run 64 160
+run 18 0
+shot coast22.ppm
+run 145 32
+run 18 0
+shot coast23.ppm
+run 18 80
+run 18 0
+shot coast24.ppm
+run 32 32
+run 18 0
+shot coast25.ppm
+run 23 16
+run 18 0
+run 45 64
+run 18 0
+run 185 32
+run 18 0
+run 42 16
+run 18 0
+run 65 64
+run 18 0
+run 75 32
+run 130 0
+shot coast_reentry.ppm
+run 48 16
+run 18 0
+shot coast_smallstep.ppm
+run 110 32
+run 140 0
+shot coast_reset.ppm
+run 70 64
+run 18 0
+shot fr1.ppm
+run 120 128
+run 130 0
+shot fr2.ppm
+run 24 160
+run 4 0
+run 24 128
+run 4 0
+run 24 32
+run 4 0
+run 24 160
+run 4 0
+run 24 32
+run 4 0
+run 24 128
+run 4 0
+run 24 32
+run 4 0
+run 24 32
+run 4 0
+run 550 0
+shot fr3.ppm
+run 24 32
+run 4 0
+run 24 32
+run 4 0
+run 24 32
+run 4 0
+run 24 32
+run 4 0
+run 24 160
+run 4 0
+run 24 144
+run 4 0
+run 12 16
+run 8 1
+run 140 0
+shot fr4.ppm
+run 10 1024
+run 220 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot fielder-saved.ppm
+inspect
+flush fisha-elder-native.sav
