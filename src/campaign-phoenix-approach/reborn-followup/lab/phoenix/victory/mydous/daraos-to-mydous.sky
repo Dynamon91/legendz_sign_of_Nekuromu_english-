@@ -1,0 +1,256 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+run 100 80
+run 120 16
+run 130 80
+run 82 32
+run 8 1
+run 210 0
+run 15 64
+run 8 1
+run 210 0
+inspect
+shot father.ppm
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+inspect
+shot father-2.ppm
+run 8 1
+run 230 0
+run 150 128
+run 100 160
+run 220 160
+run 150 0
+inspect
+shot codcolis.ppm
+run 95 0
+run 240 160
+run 120 32
+run 200 128
+run 0 0
+shot road.ppm
+run 120 160
+run 40 32
+run 0 0
+shot after-road.ppm
+run 1000 0
+shot battle.ppm
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 2100 0
+shot road-clear.ppm
+run 8 1
+run 210 0
+shot leon-first.ppm
+run 30 160
+run 0 0
+shot leon-near.ppm
+run 8 1
+run 210 0
+shot leon-second.ppm
+run 7 32
+run 8 1
+run 210 0
+shot leon-third.ppm
+run 24 32
+run 18 0
+shot adj.ppm
+run 8 1
+run 180 0
+shot greet.ppm
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+shot leon.ppm
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+shot hut.ppm
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+shot shu.ppm
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+shot pass.ppm
+run 8 1
+run 190 0
+shot handoff.ppm
+run 8 1
+run 190 0
+shot pass-get.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot hut-idle.ppm
+run 130 64
+run 55 32
+run 110 64
+run 225 0
+shot hut-exit.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot hut-idle2.ppm
+run 8 2
+run 190 0
+shot hut-b.ppm
+run 120 64
+run 25 0
+shot hut-l.ppm
+run 8 1
+run 190 0
+shot p1.ppm
+run 8 1
+run 190 0
+shot p2.ppm
+run 8 1
+run 190 0
+shot p3.ppm
+run 130 64
+run 55 32
+run 110 64
+run 225 0
+shot exterior.ppm
+run 220 80
+run 550 0
+shot west.ppm
+run 220 80
+run 120 16
+run 200 64
+run 60 0
+shot gate-approach.ppm
+run 225 80
+run 8 1
+run 210 0
+shot gate-1.ppm
+run 8 1
+run 230 0
+shot guard-yes.ppm
+run 8 1
+run 230 0
+shot guard-read.ppm
+run 8 1
+run 230 0
+shot guard-open.ppm
+run 8 1
+run 230 0
+run 130 80
+run 120 0
+shot inner-town.ppm
+run 7 1024
+run 190 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot saved.ppm
+inspect
+flush result.sav
