@@ -1,0 +1,62 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot cure-cold.ppm
+run 100 32
+run 650 0
+shot denwalk1.ppm
+run 90 64
+run 180 32
+run 180 64
+run 105 0
+shot denwalk2.ppm
+run 180 64
+run 120 16
+run 80 64
+shot den-arrival.ppm
+run 110 0
+shot den-approach.ppm
+run 650 0
+shot denwyrm-menu.ppm
+run 1 0
+shot d3.ppm
+run 1 0
+shot d4.ppm
+run 7 32
+run 65 0
+run 7 128
+run 75 0
+run 7 1
+run 850 0
+run 70 32
+run 25 0
+shot d5.ppm
+run 65 96
+run 70 0
+shot d6.ppm
+run 180 64
+run 120 16
+run 80 64
+run 110 0
+run 650 0
+shot d7.ppm
+run 10 1024
+run 220 0
+shot fire-den-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+inspect
+shot den-saved.ppm
+flush legendz.sav
+inspect

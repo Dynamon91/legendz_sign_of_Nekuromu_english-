@@ -1,0 +1,81 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+shot start.ppm
+run 58 32
+run 85 0
+shot manorstairs.ppm
+run 165 64
+run 220 0
+shot outside.ppm
+run 190 96
+run 270 0
+shot manorroad.ppm
+run 185 32
+run 180 128
+run 140 32
+run 120 0
+shot bazaarroad.ppm
+run 200 128
+run 60 16
+run 160 128
+run 165 32
+run 210 0
+shot townexit.ppm
+run 190 144
+run 180 16
+run 200 64
+run 195 16
+run 110 80
+run 550 0
+shot forestpath.ppm
+run 1 0
+shot f0.ppm
+run 7 32
+run 65 0
+run 7 128
+run 75 0
+run 7 1
+run 850 0
+run 125 64
+run 95 0
+shot forest-enter.ppm
+run 135 0
+run 300 80
+run 250 0
+run 230 80
+run 180 144
+run 550 0
+shot f1.ppm
+run 7 32
+run 65 0
+run 7 128
+run 75 0
+run 7 1
+run 850 0
+run 175 128
+run 150 16
+run 165 128
+run 100 16
+run 165 128
+run 100 0
+shot f2.ppm
+run 10 1024
+run 220 0
+shot galeria-native-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+inspect
+shot galeria-saved.ppm
+flush legendz.sav
+inspect
