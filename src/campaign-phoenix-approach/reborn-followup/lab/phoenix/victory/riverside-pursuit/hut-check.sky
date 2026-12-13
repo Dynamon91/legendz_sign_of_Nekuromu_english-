@@ -1,0 +1,12 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+run 160 160
+run 70 32
+run 60 128
+run 120 0
+shot hut.ppm
