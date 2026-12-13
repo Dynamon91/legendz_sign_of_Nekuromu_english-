@@ -1,0 +1,359 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot trained-boss-cold.ppm
+run 130 16
+run 100 128
+run 64 128
+run 52 16
+run 175 0
+shot arena.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot phoenix-dialogue.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 500 0
+shot phoenix-menu.ppm
+run 1 0
+shot trained-battle.ppm
+run 1 0
+shot trained-battle2.ppm
+run 7 1
+run 190 0
+shot moves.ppm
+run 7 128
+run 70 0
+shot twin-choice.ppm
+run 7 1
+run 200 0
+shot twin-action.ppm
+run 350 0
+shot twin-damage.ppm
+run 680 0
+shot twin-settled.ppm
+inspect
+run 7 32
+run 70 0
+run 7 1
+run 170 0
+shot bag.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+shot bag-bottom.ppm
+run 7 128
+run 70 0
+shot power-selected.ppm
+run 7 1
+run 250 0
+shot power-used.ppm
+run 1050 0
+shot boosted.ppm
+run 7 1
+run 190 0
+run 7 128
+run 70 0
+run 7 1
+run 630 0
+shot boosted-twin.ppm
+run 680 0
+shot boost-settled.ppm
+run 7 32
+run 70 0
+run 7 1
+run 170 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+shot mystic-picked.ppm
+run 7 1
+run 1280 0
+shot mystic-settled.ppm
+run 7 1
+run 190 0
+run 7 128
+run 70 0
+run 7 1
+run 1300 0
+shot batt-turn5.ppm
+run 7 1
+run 190 0
+run 7 128
+run 70 0
+run 7 1
+run 1300 0
+shot batt-turn6.ppm
+run 7 32
+run 70 0
+run 7 1
+run 170 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+shot dew-page.ppm
+run 7 128
+run 70 0
+run 7 1
+run 1300 0
+shot batt-turn7.ppm
+run 39 0
+run 7 1
+run 190 0
+run 7 128
+run 70 0
+run 7 1
+run 1650 0
+run 145 0
+shot turn-00.ppm
+run 7 0
+run 7 1
+run 190 0
+run 7 128
+run 70 0
+run 7 1
+run 1650 0
+shot turn-01.ppm
+run 39 0
+run 7 1
+run 190 0
+run 7 128
+run 70 0
+run 7 1
+run 1650 0
+shot turn-02.ppm
+run 7 0
+run 7 1
+run 190 0
+run 7 128
+run 70 0
+run 7 1
+run 1650 0
+shot turn-03.ppm
+run 113 0
+run 7 1
+run 190 0
+run 7 128
+run 70 0
+run 7 1
+run 1650 0
+run 145 0
+run 145 0
+run 145 0
+run 145 0
+shot observed-win.ppm
+inspect
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-2.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-4.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-6.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-8.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-10.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-12.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-14.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-16.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-18.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-20.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-22.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-24.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-26.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-28.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-30.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-32.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-34.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-36.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-38.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-40.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-42.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-44.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-46.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot aftermath-48.ppm
+run 10 1024
+run 220 0
+shot post-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot phoenix-done-saved.ppm
+inspect
+flush phoenix-done.sav
