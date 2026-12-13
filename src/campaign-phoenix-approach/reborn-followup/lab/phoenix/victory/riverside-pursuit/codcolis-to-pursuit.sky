@@ -1,0 +1,199 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot start.ppm
+run 160 160
+run 70 32
+run 60 128
+run 120 0
+shot hut.ppm
+run 200 128
+run 14 144
+run 8 1
+run 210 0
+shot wolfin.ppm
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 90 80
+run 8 1
+run 210 0
+run 24 16
+run 8 1
+run 210 0
+run 38 144
+run 8 1
+run 210 0
+run 39 160
+run 15 0
+run 20 144
+run 8 1
+run 210 0
+shot shu-intro.ppm
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+shot shus-clue.ppm
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+shot dino-bb.ppm
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+shot post-hut.ppm
+run 100 80
+run 75 32
+run 100 96
+run 130 0
+run 220 80
+run 120 16
+run 200 64
+run 180 0
+run 150 80
+shot harpy.ppm
+run 7 128
+run 70 0
+shot flee-selected.ppm
+run 7 1
+run 2100 0
+shot exterior.ppm
+run 38 64
+run 18 0
+run 120 16
+run 200 64
+run 180 0
+run 150 80
+shot harpy-new.ppm
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+shot follow-her.ppm
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 150 160
+run 150 0
+shot ridge.ppm
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 220 96
+run 550 0
+shot ridge-route1.ppm
+run 220 96
+run 640 0
+shot ridge-route2.ppm
+run 260 32
+run 140 160
+run 180 32
+run 230 64
+run 125 32
+run 130 160
+run 65 16
+run 150 0
+shot ridge-route3.ppm
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 2100 0
+shot hipp-clear.ppm
+run 150 128
+run 105 0
+shot ridge-approach.ppm
+run 565 0
+shot south-ridge.ppm
+run 180 160
+run 125 0
+shot path-a.ppm
+run 110 64
+run 18 0
+shot path-b.ppm
+run 100 32
+run 18 0
+shot path-c.ppm
+run 135 128
+run 18 0
+shot path-d.ppm
+run 125 32
+run 18 0
+shot path-e.ppm
+run 115 64
+run 18 0
+run 100 32
+run 18 0
+shot path-f.ppm
+run 130 160
+run 65 16
+run 150 0
+shot path-g.ppm
+run 850 0
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 2100 0
+shot hipp-clear2.ppm
+run 150 128
+run 105 0
+shot ridge-finish-a.ppm
+run 265 0
+shot ridge-finish-b.ppm
+run 7 1024
+run 190 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot pursuit-saved.ppm
+inspect
+flush pursuit.sav
