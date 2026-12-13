@@ -1,0 +1,117 @@
+run 7 1
+run 125 0
+run 7 2
+run 150 0
+run 220 80
+run 120 16
+run 60 0
+run 180 80
+run 130 0
+shot temple-way.ppm
+run 160 16
+run 40 16
+run 150 0
+run 130 144
+run 8 144
+run 8 1
+run 210 0
+shot priest.ppm
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+shot reunion.ppm
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+shot illness.ppm
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+shot temple-dialogue-end.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot temple-end.ppm
+run 8 1
+run 190 0
+shot t1.ppm
+run 8 1
+run 190 0
+shot t2.ppm
+run 8 1
+run 190 0
+shot t3.ppm
+run 8 1
+run 190 0
+shot t4.ppm
+run 8 1
+run 190 0
+shot t5.ppm
+run 8 1
+run 190 0
+shot t6.ppm
+run 7 1024
+run 190 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot temple-saved.ppm
+inspect
+flush temple.sav
