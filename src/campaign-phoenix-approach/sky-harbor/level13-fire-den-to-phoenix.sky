@@ -1,0 +1,173 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot den-cold.ppm
+run 100 128
+run 105 0
+shot lower1.ppm
+run 66 32
+run 110 0
+shot lower2.ppm
+run 140 128
+run 140 0
+shot ridge1.ppm
+run 120 144
+run 160 0
+shot ridge2.ppm
+run 650 0
+shot cerbmenu.ppm
+shot p1.ppm
+run 170 128
+run 140 0
+run 95 32
+run 130 0
+shot p2.ppm
+run 1 0
+shot den-live1.ppm
+run 7 32
+run 70 0
+run 7 1
+run 925 0
+shot den-flee.ppm
+run 7 32
+run 65 0
+run 7 128
+run 75 0
+run 7 1
+run 950 0
+shot den-flee2.ppm
+run 440 0
+shot den-flee-ready.ppm
+run 7 32
+run 65 0
+run 7 128
+run 113 0
+run 7 1
+run 1200 0
+shot den-flee3.ppm
+run 10 1024
+run 190 0
+run 7 32
+run 75 0
+run 7 1
+run 200 0
+run 105 32
+run 95 0
+shot den-vial.ppm
+run 7 1
+run 125 0
+run 7 1
+run 175 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+run 170 128
+run 140 0
+run 95 32
+run 130 0
+shot den-mid-start.ppm
+run 155 128
+run 18 0
+run 110 32
+run 18 0
+shot ph2.ppm
+run 23 64
+run 18 0
+run 105 32
+run 18 0
+shot ph3.ppm
+run 130 64
+shot towest.ppm
+run 8 32
+run 7 1
+run 210 0
+run 70 32
+run 75 0
+shot downrope.ppm
+run 100 160
+shot crossrope.ppm
+run 7 1
+run 210 0
+shot tryrope.ppm
+run 115 32
+shot down3.ppm
+run 70 128
+shot right3.ppm
+run 96 32
+shot down3b.ppm
+run 80 128
+shot exit3.ppm
+run 185 0
+shot roomnew.ppm
+shot ph4.ppm
+shot trained-ropes.ppm
+run 500 0
+run 7 32
+run 65 0
+run 7 128
+run 75 0
+run 7 1
+run 1000 0
+run 93 128
+run 125 0
+shot den-chamber3.ppm
+run 80 128
+run 165 96
+run 130 32
+run 550 0
+shot trained-west.ppm
+run 18 32
+run 18 0
+run 70 160
+run 80 128
+run 100 32
+run 100 128
+run 100 32
+run 85 0
+shot den-lava1.ppm
+run 550 0
+run 7 32
+run 65 0
+run 7 128
+run 75 0
+run 7 1
+run 1000 0
+run 32 128
+run 18 0
+run 100 32
+run 85 0
+shot den-lava2.ppm
+run 150 128
+run 18 0
+run 200 32
+run 18 0
+run 150 128
+run 220 0
+shot trained-lava-end.ppm
+run 10 1024
+run 220 0
+shot trained-approach-status.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+inspect
+shot trained-approach-saved.ppm
+flush legendz.sav
+inspect

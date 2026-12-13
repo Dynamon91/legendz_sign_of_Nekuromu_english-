@@ -1,0 +1,162 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot lv13-cold-field.ppm
+run 10 1024
+run 220 0
+shot lv13-cold-menu.ppm
+run 7 2
+run 125 0
+run 90 64
+run 100 0
+run 130 16
+run 100 0
+shot training-forward.ppm
+run 200 128
+run 100 16
+run 75 16
+run 55 16
+run 60 128
+run 120 0
+shot ward-already.ppm
+run 15 32
+run 45 0
+run 75 64
+run 100 0
+run 25 32
+run 65 0
+run 70 64
+run 100 0
+run 115 16
+run 140 0
+run 90 64
+run 140 0
+run 90 16
+run 115 0
+shot third-rope.ppm
+run 7 16
+run 70 0
+run 7 1
+run 145 0
+run 7 1
+run 1250 0
+shot serp-b-1.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1250 0
+shot serp-b-2.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1210 0
+shot serp-b-3.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1210 0
+shot serp-b-4.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1210 0
+shot serp-b-5.ppm
+run 7 1
+run 145 0
+run 7 1
+run 700 0
+shot serp-b-6.ppm
+run 7 1
+run 145 0
+run 7 1
+run 610 0
+shot serp-b-v1.ppm
+run 190 0
+shot serp-b-v2.ppm
+run 350 0
+shot serp-b-v3.ppm
+run 115 16
+run 140 0
+run 90 64
+run 140 0
+run 90 16
+run 115 0
+run 7 1
+run 200 0
+run 130 16
+run 115 0
+shot rope-up.ppm
+run 28 16
+run 18 0
+run 43 128
+run 125 0
+shot last-sea.ppm
+run 65 96
+run 70 0
+run 180 64
+run 120 16
+run 100 0
+shot fire-den-return-trained.ppm
+run 175 32
+run 18 0
+run 130 64
+run 18 0
+run 70 32
+run 25 0
+shot western-rope-exit.ppm
+run 520 0
+run 7 32
+run 65 0
+run 7 128
+run 75 0
+run 7 1
+run 850 0
+shot western-fled.ppm
+run 70 32
+run 25 0
+run 65 96
+run 70 0
+run 180 64
+run 120 16
+run 100 0
+shot den-gate.ppm
+run 109 64
+run 18 0
+run 120 16
+run 120 0
+shot den-check.ppm
+run 10 1024
+run 220 0
+shot trained-den-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+inspect
+shot trained-den-saved.ppm
+run 180 0
+run 13 1024
+run 250 0
+shot den-menu-open.ppm
+run 7 32
+run 70 0
+run 7 32
+run 70 0
+run 7 1
+run 190 0
+shot trained-den-confirm.ppm
+run 7 1
+run 775 0
+inspect
+shot trained-den-really-saved.ppm
+flush legendz.sav
+inspect

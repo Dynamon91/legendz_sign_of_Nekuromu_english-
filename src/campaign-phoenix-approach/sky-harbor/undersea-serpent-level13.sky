@@ -1,0 +1,87 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot training-cold.ppm
+run 130 128
+run 105 0
+run 100 16
+run 150 0
+shot align.ppm
+run 60 16
+run 90 128
+run 7 1
+run 150 0
+shot rope1.ppm
+run 40 128
+run 60 16
+run 80 128
+run 180 64
+run 7 1
+run 150 0
+shot rope2.ppm
+run 70 32
+run 70 128
+run 7 1
+run 150 0
+shot rope3.ppm
+run 120 96
+run 100 64
+run 100 16
+run 160 0
+shot room3.ppm
+run 600 0
+shot underwater-fight.ppm
+run 1 0
+shot sea-anchor.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1220 0
+shot serp1.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1220 0
+shot serp2.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1230 0
+shot serp3.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1210 0
+shot serp4.ppm
+run 170 0
+shot serp-r1.ppm
+run 190 0
+shot serp-r2.ppm
+run 7 1
+run 195 0
+shot serp-return.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot serp-post.ppm
+run 10 1024
+run 220 0
+shot lv13-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+inspect
+shot lv13-saved.ppm
+flush legendz.sav
+inspect

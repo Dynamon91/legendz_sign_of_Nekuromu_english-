@@ -1,0 +1,240 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot start.ppm
+run 170 32
+run 150 128
+run 48 128
+run 140 32
+run 180 0
+shot townexit.ppm
+run 1 0
+shot first.ppm
+run 1 0
+shot t-exit.ppm
+run 200 128
+run 60 16
+run 160 128
+run 165 32
+run 210 0
+shot townexit.ppm
+run 190 144
+run 180 16
+run 200 64
+run 195 16
+run 110 80
+run 550 0
+shot forestpath.ppm
+run 1 0
+shot f0.ppm
+shot sturm-first.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1220 0
+shot sturm-flood1.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1220 0
+shot sturm-flood2.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1260 0
+shot sturm-flood3.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1130 0
+shot sturm-flood4.ppm
+run 70 64
+run 125 0
+run 135 0
+run 300 80
+run 250 0
+run 230 80
+run 180 144
+run 550 0
+shot second-foe.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1270 0
+shot dwarf-flood1.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1200 0
+shot dwarf-flood2.ppm
+run 7 1
+run 145 0
+run 7 1
+run 500 0
+shot dwarf-win-check.ppm
+run 650 0
+shot dwarf-3-settled.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1100 0
+shot dwarf-win4.ppm
+run 7 1
+run 145 0
+run 7 1
+run 430 0
+shot dwarf-r1.ppm
+run 125 0
+shot dwarf-r2.ppm
+run 125 0
+shot dwarf-r3.ppm
+run 125 0
+shot dwarf-r4.ppm
+run 110 0
+shot dwarf-r5.ppm
+run 110 0
+shot dwarf-r6.ppm
+run 110 0
+shot dwarf-r7.ppm
+run 170 0
+shot dwarf-r8.ppm
+run 7 1
+run 190 0
+shot dwarf-after-button.ppm
+run 175 128
+run 150 16
+run 165 128
+run 100 16
+run 165 128
+run 100 0
+shot approach-galeria.ppm
+run 125 128
+run 100 0
+shot sea1.ppm
+run 85 32
+run 105 0
+shot sea2.ppm
+run 90 16
+run 140 0
+shot backgal.ppm
+run 215 16
+run 110 0
+shot north.ppm
+run 25 32
+run 85 0
+shot forestturn.ppm
+run 35 16
+run 155 0
+shot exitforest.ppm
+run 140 128
+run 125 0
+shot forestedge.ppm
+run 195 16
+run 120 0
+shot gal-north1.ppm
+run 145 128
+run 110 0
+shot gal-north2.ppm
+run 650 0
+shot wyrm-menu.ppm
+shot north-training.ppm
+run 28 64
+run 18 0
+run 180 16
+run 115 0
+shot coast-exit-probe.ppm
+run 425 0
+shot gal-battle.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1200 0
+shot lizard-1.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1250 0
+shot lizard-2.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1230 0
+shot lizard-3.ppm
+run 7 1
+run 145 0
+run 7 1
+run 765 0
+shot lizard-4.ppm
+run 405 0
+shot lizard-4-menu.ppm
+run 420 0
+shot lizard-4-ready.ppm
+run 7 1
+run 145 0
+run 7 1
+run 456 0
+shot liz-r1.ppm
+run 145 0
+shot liz-r2.ppm
+run 220 0
+shot liz-r3.ppm
+run 7 1
+run 190 0
+run 80 80
+run 18 0
+run 140 16
+run 120 0
+shot north-direct.ppm
+run 55 96
+run 125 0
+shot undersea-shortcut.ppm
+run 50 32
+run 18 0
+run 65 64
+run 120 0
+shot gal-west-return.ppm
+run 7 2
+run 125 0
+run 95 64
+run 95 80
+run 35 128
+run 90 0
+shot advance-undersea.ppm
+run 10 1024
+run 190 0
+run 7 32
+run 75 0
+run 7 1
+run 200 0
+run 105 32
+run 95 0
+shot camp-items.ppm
+run 7 1
+run 125 0
+run 7 1
+run 175 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot camp-items-healed.ppm
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+shot camp-healed.ppm
+run 7 32
+run 65 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+inspect
+shot camp-saved.ppm
+flush legendz.sav
+inspect

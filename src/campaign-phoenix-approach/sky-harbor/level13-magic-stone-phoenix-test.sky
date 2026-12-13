@@ -1,0 +1,138 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot trained-boss-cold.ppm
+run 130 16
+run 100 128
+run 64 128
+run 52 16
+run 175 0
+shot arena.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot phoenix-dialogue.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 500 0
+shot phoenix-menu.ppm
+run 1 0
+shot trained-battle.ppm
+run 1 0
+shot trained-battle2.ppm
+run 7 32
+run 70 0
+run 7 1
+run 210 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+shot boost-items.ppm
+run 7 32
+run 70 0
+shot magic-select.ppm
+run 7 1
+run 125 0
+shot magic-effect1.ppm
+run 120 0
+shot magic-effect2.ppm
+run 900 0
+shot magic-settle.ppm
+run 7 32
+run 70 0
+run 7 1
+run 210 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+shot heal-select.ppm
+run 7 1
+run 1250 0
+shot heal-settle.ppm
+run 7 1
+run 145 0
+run 7 1
+run 215 0
+shot magic-flood-animation.ppm
+run 120 0
+shot magic-flood-number.ppm
+run 165 0
+shot magic-flood-500.ppm
+run 800 0
+shot magic-flood-settle.ppm
