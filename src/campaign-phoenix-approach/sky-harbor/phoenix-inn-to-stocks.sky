@@ -1,0 +1,367 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot phoenix-approach-cold.ppm
+run 10 1024
+run 190 0
+run 7 1
+run 210 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 1
+run 210 0
+run 7 32
+run 65 0
+run 7 1
+run 210 0
+run 7 1
+run 210 0
+shot moves-equip.ppm
+run 7 1
+run 190 0
+run 7 32
+run 65 0
+run 7 1
+run 190 0
+shot moves-slot2.ppm
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+run 10 1024
+run 190 0
+run 7 32
+run 75 0
+run 7 1
+run 200 0
+shot cl-bag.ppm
+run 7 1
+run 125 0
+run 7 1
+run 175 0
+shot cl-heal1.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot cl-heal2.ppm
+run 7 1
+run 140 0
+run 7 1
+run 185 0
+run 7 1
+run 185 0
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+shot cl-heal3.ppm
+run 7 2
+run 125 0
+run 130 16
+run 100 128
+run 64 128
+run 52 16
+run 175 0
+shot cl-arena.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot cl-phoenix-dialogue.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 500 0
+shot cl-phoenix-menu.ppm
+shot claw-menu.ppm
+run 7 1
+run 145 0
+shot claw-battle-move.ppm
+run 7 1
+run 1170 0
+shot claw-turn1.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1500 0
+shot trial-loss.ppm
+run 7 1
+run 190 0
+run 7 16
+run 30 0
+run 7 1
+run 200 0
+shot inn-talk.ppm
+run 37 64
+run 18 16
+run 18 0
+run 7 1
+run 210 0
+shot desk.ppm
+run 37 32
+run 67 64
+run 80 16
+run 18 0
+run 7 1
+run 210 0
+shot desk2.ppm
+run 7 1
+run 190 0
+run 7 1
+run 500 0
+run 7 1
+run 210 0
+run 10 1024
+run 205 0
+shot inn-rested.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 10 1024
+run 240 0
+shot inn-health.ppm
+run 7 1
+run 190 0
+run 10 1024
+run 220 0
+shot inn-health-checked.ppm
+run 7 2
+run 125 0
+run 48 160
+run 55 32
+run 100 64
+run 95 32
+run 23 96
+run 7 1
+run 210 0
+shot baz-try.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot baz-shop.ppm
+run 7 128
+run 190 0
+shot baz-sell.ppm
+run 7 1
+run 190 0
+run 7 16
+run 40 0
+run 7 16
+run 40 0
+run 7 16
+run 85 0
+shot baz-sell4.ppm
+run 7 1
+run 190 0
+shot sold-native.ppm
+run 7 64
+run 190 0
+shot buy-native.ppm
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 1
+run 125 0
+run 7 1
+run 210 0
+shot power-native.ppm
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 1
+run 125 0
+run 7 1
+run 210 0
+shot magic-native.ppm
+run 7 2
+run 125 0
+run 7 1
+run 185 0
+run 60 144
+run 40 0
+run 7 1
+run 220 0
+run 7 1
+run 170 0
+run 7 1
+run 170 0
+shot pharmacy.ppm
+run 7 1
+run 190 0
+run 7 2
+run 170 0
+shot baz-exit.ppm
+run 7 1
+run 190 0
+run 7 2
+run 125 0
+run 60 144
+run 50 0
+shot redpots.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot pharm-buy.ppm
+run 7 32
+run 65 0
+run 7 1
+run 125 0
+run 7 16
+run 38 0
+run 7 16
+run 38 0
+run 7 16
+run 38 0
+run 7 16
+run 38 0
+run 7 16
+run 38 0
+run 7 16
+run 38 0
+run 7 16
+run 38 0
+run 7 16
+run 38 0
+run 7 16
+run 38 0
+run 7 16
+run 38 0
+run 7 16
+run 38 0
+run 7 1
+run 225 0
+shot twelve-vials.ppm
+run 7 2
+run 190 0
+run 7 1
+run 210 0
+run 10 1024
+run 220 0
+shot prep-town-menu.ppm
+run 7 1
+run 210 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 1
+run 210 0
+run 7 32
+run 65 0
+run 7 1
+run 210 0
+run 7 1
+run 210 0
+run 7 32
+run 70 0
+shot flood-for-retry.ppm
+run 7 2048
+run 190 0
+run 7 32
+run 75 0
+shot flood-select.ppm
+run 7 16
+run 70 0
+run 7 1
+run 190 0
+shot flood-equipped-retry.ppm
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+run 10 1024
+run 220 0
+shot prep-save-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+inspect
+shot prep-town-saved.ppm
+flush legendz.sav
+inspect
+run 1 0

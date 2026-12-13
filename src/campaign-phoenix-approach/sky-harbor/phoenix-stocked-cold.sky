@@ -1,0 +1,20 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot prep-cold.ppm
+run 10 1024
+run 220 0
+shot prep-cold-status.ppm
+run 7 32
+run 70 0
+run 7 1
+run 190 0
+shot prep-cold-ticket.ppm
+run 105 32
+run 95 0
+shot prep-cold-items.ppm
