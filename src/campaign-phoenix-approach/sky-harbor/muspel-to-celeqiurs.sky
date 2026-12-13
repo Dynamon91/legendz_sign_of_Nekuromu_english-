@@ -1,0 +1,657 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+run 7 1024
+run 220 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+shot muspel-cold-inventory.ppm
+run 7 32
+run 50 0
+shot muspel-cold-silver.ppm
+run 7 2
+run 145 0
+run 7 2
+run 145 0
+run 90 160
+run 90 0
+run 185 160
+run 90 0
+run 95 160
+run 90 0
+shot westward1.ppm
+run 550 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+run 135 160
+run 100 0
+run 100 32
+run 85 0
+shot westward2.ppm
+run 240 160
+run 50 0
+run 230 160
+run 60 0
+shot westward3.ppm
+run 170 160
+run 50 0
+run 100 32
+run 50 0
+shot westward4.ppm
+run 75 160
+run 18 0
+run 95 32
+run 50 0
+shot westward5.ppm
+run 55 96
+run 40 0
+run 74 32
+run 50 0
+shot westward6.ppm
+run 37 64
+run 18 0
+run 140 32
+run 50 0
+shot westward7.ppm
+run 600 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+run 90 32
+run 50 0
+shot westward8.ppm
+run 21 64
+run 18 0
+run 7 1
+run 190 0
+shot westwardchest.ppm
+run 7 1
+run 190 0
+run 7 1024
+run 220 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 85 32
+run 80 0
+shot warp-menu.ppm
+run 60 32
+run 50 0
+shot warp-menu2.ppm
+run 7 16
+run 60 0
+run 7 1
+run 190 0
+shot warp-activate.ppm
+run 7 1
+run 190 0
+run 7 1
+run 300 0
+shot warp-landing.ppm
+run 220 64
+run 18 0
+run 220 64
+run 18 0
+shot westward10.ppm
+run 60 32
+run 18 0
+run 240 64
+run 18 0
+shot westward11.ppm
+run 240 64
+run 18 0
+run 240 64
+run 18 0
+run 240 80
+run 18 0
+shot westward12.ppm
+run 140 16
+run 18 0
+run 240 64
+run 18 0
+shot westward13.ppm
+run 140 16
+run 18 0
+run 210 64
+run 18 0
+shot westward14.ppm
+run 550 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+run 105 16
+run 18 0
+run 230 64
+run 18 0
+shot westward15.ppm
+run 60 16
+run 18 0
+run 220 64
+run 18 0
+shot westward16.ppm
+run 140 16
+run 18 0
+run 150 64
+run 18 0
+shot westward17.ppm
+run 145 16
+run 18 0
+run 150 80
+run 18 0
+shot westward18.ppm
+run 550 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+run 175 32
+run 50 0
+run 90 64
+run 50 0
+shot westward19.ppm
+run 140 16
+run 18 0
+run 150 64
+run 18 0
+run 160 32
+run 50 0
+shot westward20.ppm
+run 600 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+run 80 64
+run 18 0
+shot westward21.ppm
+run 140 16
+run 18 0
+run 95 64
+run 18 0
+shot westward22.ppm
+run 220 128
+run 18 0
+run 150 144
+run 18 0
+shot westward23.ppm
+run 95 32
+run 50 0
+shot westward24.ppm
+run 42 16
+run 18 0
+run 64 64
+run 18 0
+run 55 32
+run 18 0
+shot westward25.ppm
+run 600 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+run 80 64
+run 18 0
+run 52 32
+run 18 0
+shot westward26.ppm
+run 190 64
+run 18 0
+run 190 96
+run 18 0
+run 190 32
+run 18 0
+shot westward27.ppm
+run 190 32
+run 18 0
+run 160 64
+run 18 0
+run 51 64
+run 18 0
+run 90 16
+run 18 0
+shot westward28.ppm
+run 550 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+run 165 32
+run 18 0
+run 150 64
+run 18 0
+shot westward29.ppm
+run 140 16
+run 18 0
+run 140 64
+run 18 0
+shot westward30.ppm
+run 140 128
+run 18 0
+run 105 16
+run 18 0
+run 190 64
+run 18 0
+shot westward31.ppm
+run 140 64
+run 18 0
+run 95 128
+run 18 0
+run 100 16
+run 18 0
+shot desert-west1.ppm
+run 600 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+run 90 16
+run 18 0
+run 150 64
+run 18 0
+run 100 16
+run 18 0
+shot desert-west2.ppm
+run 95 128
+run 18 0
+run 100 16
+run 18 0
+shot desert-west3.ppm
+run 55 128
+run 18 0
+run 95 16
+run 18 0
+run 140 64
+run 18 0
+run 125 16
+run 18 0
+shot desert-west4.ppm
+run 550 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+run 155 64
+run 18 0
+run 100 16
+run 18 0
+shot desert-west5.ppm
+run 140 64
+run 18 0
+run 125 16
+run 18 0
+shot desert-west6.ppm
+run 160 64
+run 18 0
+run 100 16
+run 18 0
+run 95 64
+run 18 0
+shot desert-west7.ppm
+run 550 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+run 120 64
+run 18 0
+run 100 16
+run 18 0
+run 95 64
+run 18 0
+shot desert-west8.ppm
+run 112 64
+run 18 0
+run 100 16
+run 18 0
+run 95 64
+run 18 0
+shot desert-west9.ppm
+run 95 32
+run 18 0
+run 95 96
+run 18 0
+shot desert-west10.ppm
+run 110 32
+run 85 64
+run 18 0
+shot desert-west11.ppm
+run 95 128
+run 18 0
+run 90 32
+run 18 0
+shot desert-west12.ppm
+run 75 128
+run 18 0
+run 150 32
+run 18 0
+shot desert-west13.ppm
+run 48 128
+run 18 0
+run 95 32
+run 18 0
+run 165 64
+run 18 0
+shot desert-west14.ppm
+run 600 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+run 220 64
+run 18 0
+shot desert-west15.ppm
+run 75 64
+run 18 0
+run 90 16
+run 18 0
+run 75 64
+run 18 0
+shot desert-west16.ppm
+run 190 128
+run 80 0
+run 130 128
+run 90 0
+shot nezad-corridor1.ppm
+run 225 16
+run 18 0
+run 180 128
+run 18 0
+shot nezad-corridor2.ppm
+run 190 80
+run 18 0
+run 190 16
+run 18 0
+run 190 16
+run 18 0
+shot nezad-corridor3.ppm
+run 600 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+run 175 16
+run 18 0
+run 150 144
+run 18 0
+shot nezad-corridor4.ppm
+run 75 128
+run 18 0
+run 40 16
+run 18 0
+shot nezad-corridor5.ppm
+run 210 80
+run 125 0
+run 120 144
+run 125 0
+run 110 80
+run 125 0
+run 75 80
+run 125 0
+run 7 1
+run 190 0
+run 31 80
+run 125 0
+run 7 1
+run 210 0
+run 10 16
+run 70 0
+shot leila-approach.ppm
+run 110 32
+run 50 0
+shot nezad-from-shop.ppm
+run 140 64
+run 18 0
+run 85 16
+run 18 0
+shot nezad-shrine-scout1.ppm
+run 48 64
+run 18 0
+run 90 16
+run 18 0
+shot nezad-shrine-scout2.ppm
+run 110 64
+run 18 0
+run 7 1
+run 190 0
+shot leila-actual1.ppm
+run 140 16
+run 18 0
+run 7 1
+run 190 0
+shot leila-actual2.ppm
+run 7 1
+run 190 0
+shot leila-0.ppm
+run 7 1
+run 190 0
+shot leila-1.ppm
+run 7 1
+run 190 0
+shot leila-2.ppm
+run 7 1
+run 190 0
+shot leila-3.ppm
+run 7 1
+run 190 0
+shot leila-4.ppm
+run 7 1
+run 190 0
+shot leila-5.ppm
+run 7 1
+run 190 0
+shot leila-6.ppm
+run 7 1
+run 190 0
+shot leila-7.ppm
+run 7 1
+run 190 0
+shot leila-8.ppm
+run 7 1
+run 190 0
+shot leila-9.ppm
+run 7 1
+run 190 0
+shot leila-10.ppm
+run 7 1
+run 190 0
+shot leila-11.ppm
+run 7 1
+run 190 0
+shot leila-12.ppm
+run 7 1
+run 190 0
+shot leila-13.ppm
+run 7 1
+run 190 0
+shot leila-14.ppm
+run 7 1
+run 190 0
+shot leila-15.ppm
+run 7 1
+run 190 0
+shot leila-b0.ppm
+run 7 1
+run 190 0
+shot leila-b1.ppm
+run 7 1
+run 190 0
+shot leila-b2.ppm
+run 7 1
+run 190 0
+shot leila-b3.ppm
+run 7 1
+run 190 0
+shot leila-b4.ppm
+run 7 1
+run 190 0
+shot leila-b5.ppm
+run 7 1
+run 190 0
+shot leila-b6.ppm
+run 7 1
+run 190 0
+shot leila-b7.ppm
+run 7 1
+run 190 0
+shot leila-b8.ppm
+run 7 1
+run 190 0
+shot leila-b9.ppm
+run 7 1
+run 190 0
+shot leila-b10.ppm
+run 7 1
+run 190 0
+shot leila-b11.ppm
+run 7 1
+run 190 0
+shot leila-b12.ppm
+run 7 1
+run 190 0
+shot leila-b13.ppm
+run 7 1
+run 190 0
+shot leila-b14.ppm
+run 7 1
+run 190 0
+shot leila-b15.ppm
+run 7 1
+run 190 0
+shot leila-b16.ppm
+run 7 1
+run 190 0
+shot leila-b17.ppm
+run 7 1
+run 190 0
+shot leila-b18.ppm
+run 7 1
+run 190 0
+shot leila-b19.ppm
+run 7 1
+run 190 0
+shot leila-b20.ppm
+run 7 1
+run 190 0
+shot leila-b21.ppm
+run 7 1
+run 190 0
+shot leila-b22.ppm
+run 7 1
+run 190 0
+shot leila-b23.ppm
+run 7 1
+run 190 0
+shot leila-b24.ppm
+run 7 1
+run 190 0
+shot leila-b25.ppm
+run 7 1
+run 190 0
+shot leila-b26.ppm
+run 7 1
+run 190 0
+shot leila-b27.ppm
+run 7 1
+run 190 0
+shot leila-b28.ppm
+run 7 1
+run 190 0
+shot leila-b29.ppm
+run 7 1
+run 190 0
+shot leila-b30.ppm
+run 7 1
+run 190 0
+shot leila-b31.ppm
+run 7 1
+run 190 0
+shot leila-b32.ppm
+run 7 1
+run 190 0
+shot leila-b33.ppm
+run 130 32
+run 50 0
+run 130 128
+run 50 0
+run 110 32
+run 50 0
+shot leila-exit.ppm
+run 220 160
+run 50 0
+run 220 128
+run 50 0
+run 160 16
+run 50 0
+shot woods-bound1.ppm
+run 280 0
+shot woods-bound2.ppm
+run 420 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+run 30 16
+run 50 0
+run 120 128
+run 50 0
+run 50 128
+run 420 0
+shot woods-bound3.ppm
+run 75 16
+run 18 0
+run 150 128
+run 80 0
+shot woods-bound4.ppm
+run 420 0
+run 10 1024
+run 220 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot woods-native-saved.ppm
+inspect
+flush legendz.sav
+inspect
