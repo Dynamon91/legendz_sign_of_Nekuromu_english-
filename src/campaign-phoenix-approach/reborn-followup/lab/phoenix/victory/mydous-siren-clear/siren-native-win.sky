@@ -1,0 +1,739 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+run 58 64
+run 18 0
+shot woman-approach.ppm
+run 8 1
+run 210 0
+shot woman-talk.ppm
+run 10 16
+run 18 0
+run 8 1
+run 210 0
+shot woman-face.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot bb8.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot bb13.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot bb19.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot bb27.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 600 0
+shot bb33.ppm
+run 7 32
+run 65 0
+run 8 1
+run 190 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 128
+run 70 0
+shot crit.ppm
+run 8 1
+run 1550 0
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot h1.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot h2.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot h3.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot h4.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot h5.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot h6.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot h7.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot h8.ppm
+run 7 32
+run 65 0
+run 8 1
+run 190 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 8 1
+run 1560 0
+shot hd1.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot phase2.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 8 1
+run 1560 0
+shot s1.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 8 1
+run 1560 0
+shot s2.ppm
+run 7 32
+run 65 0
+run 8 1
+run 190 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 8 1
+run 1560 0
+shot sd1.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 8 1
+run 125 0
+shot sa1.ppm
+run 125 0
+shot sa2.ppm
+run 125 0
+shot sa3.ppm
+run 125 0
+shot sa4.ppm
+run 125 0
+shot sa5.ppm
+run 125 0
+shot sa6.ppm
+run 125 0
+shot sa7.ppm
+run 125 0
+shot sa8.ppm
+run 560 0
+shot s3.ppm
+run 7 128
+run 70 0
+run 8 1
+run 225 0
+shot sf-change.ppm
+run 1320 0
+shot sf-after.ppm
+run 8 1
+run 190 0
+run 7 128
+run 70 0
+shot cure-ready.ppm
+run 8 1
+run 1560 0
+shot cure-after.ppm
+run 7 32
+run 65 0
+run 8 1
+run 190 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 128
+run 70 0
+shot card-ready.ppm
+run 8 1
+run 225 0
+shot card-early.ppm
+run 370 0
+shot card-mid.ppm
+run 950 0
+shot card-end.ppm
+run 7 32
+run 65 0
+run 8 1
+run 190 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 128
+run 70 0
+shot desert-dew-select.ppm
+run 8 1
+run 1560 0
+shot desert-healed.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot desert-twin.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot dt2.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot dt3.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot dt4.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot dt5.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot dt6.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot dt7.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot dt8.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot dt9.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot dt10.ppm
+run 7 32
+run 65 0
+run 8 1
+run 190 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot sd2.ppm
+run 7 32
+run 65 0
+run 8 1
+run 190 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+shot mp-select.ppm
+run 8 1
+run 1560 0
+shot restored-mp.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot dt11.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot dt12.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot dt13.ppm
+run 7 32
+run 65 0
+run 8 1
+run 190 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot sd3.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot dt14.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot dt15.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot dt16.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot dt17.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot dt18.ppm
+run 8 1
+run 190 0
+run 7 32
+run 70 0
+run 7 128
+run 70 0
+run 8 1
+run 1560 0
+shot dt19.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot win5.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot win10.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot win16.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot win24.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot win29.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot win37.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot win42.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot win50.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot win58.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot win66.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot win78.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot win90.ppm
+run 8 1
+run 190 0
+shot endcheck1.ppm
+run 8 1
+run 190 0
+shot endcheck2.ppm
+run 8 1
+run 190 0
+shot endcheck3.ppm
+run 8 1
+run 190 0
+shot endcheck4.ppm
+run 7 1024
+run 190 0
+shot siren-menu.ppm
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot siren-saved.ppm
+inspect
+flush siren-cleared.sav
