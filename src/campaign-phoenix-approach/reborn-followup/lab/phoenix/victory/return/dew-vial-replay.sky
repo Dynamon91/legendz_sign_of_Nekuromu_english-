@@ -1,0 +1,307 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+run 46 64
+run 18 0
+shot chest-left.ppm
+run 7 16
+run 7 1
+run 210 0
+shot rope-climbed.ppm
+run 74 16
+run 18 0
+shot rope-north.ppm
+run 45 128
+run 18 0
+shot rope2-align.ppm
+run 7 16
+run 7 1
+run 210 0
+shot rope2-use.ppm
+run 80 16
+run 18 0
+shot rope2-top.ppm
+run 90 64
+run 18 0
+shot west.ppm
+run 62 16
+run 18 0
+shot west-up.ppm
+run 90 128
+run 18 0
+shot rooftop-east.ppm
+run 100 16
+run 18 0
+shot rooftop-up.ppm
+run 70 64
+run 18 0
+shot rooftop-west.ppm
+run 7 16
+run 7 1
+run 180 0
+shot ropeleftattached.ppm
+run 70 16
+run 18 0
+shot ropelefttop.ppm
+run 7 1
+run 100 0
+shot ropeleftreleased.ppm
+run 80 128
+run 18 0
+shot ropeleftside.ppm
+run 100 16
+run 18 0
+shot north1.ppm
+run 95 64
+run 18 0
+shot north-west.ppm
+run 100 16
+run 18 0
+shot north2.ppm
+run 138 128
+run 18 0
+shot north-east.ppm
+run 100 16
+run 18 0
+shot northeast-up.ppm
+run 650 0
+run 7 32
+run 55 0
+run 7 128
+run 60 0
+run 7 1
+run 1200 0
+shot flee1.ppm
+run 155 16
+run 18 0
+shot north-door-test.ppm
+run 58 128
+run 18 0
+shot x164.ppm
+run 80 16
+run 18 0
+shot x164-up.ppm
+run 90 16
+run 18 0
+shot newnorth.ppm
+run 130 128
+run 18 0
+shot neweast.ppm
+run 80 16
+run 18 0
+shot neweastnorth.ppm
+run 140 64
+run 18 0
+shot baseright-west.ppm
+run 100 16
+run 18 0
+shot backdoor-test.ppm
+run 130 32
+run 18 0
+shot southwest-floor.ppm
+run 100 64
+run 18 0
+shot crosswest2.ppm
+run 650 0
+run 7 32
+run 55 0
+run 7 128
+run 60 0
+run 7 1
+run 1200 0
+shot salamand-retreat.ppm
+run 105 64
+run 18 0
+shot west-back.ppm
+run 85 32
+run 18 0
+shot south-back.ppm
+run 60 32
+run 18 0
+shot mainreturn-diag.ppm
+run 185 64
+run 18 0
+shot mainreturn-west.ppm
+run 35 32
+run 18 0
+shot mainreturn-x0.ppm
+run 80 64
+run 18 0
+shot mainreturn-out.ppm
+run 170 64
+run 18 0
+shot main-den1.ppm
+run 125 64
+run 18 0
+shot main-den2.ppm
+run 25 32
+run 18 0
+shot main-den-exit-align.ppm
+run 80 64
+run 18 0
+shot undersea-return.ppm
+run 115 32
+run 18 0
+shot sea-down.ppm
+run 116 128
+run 18 0
+shot sea-east.ppm
+run 650 0
+run 7 32
+run 55 0
+run 7 128
+run 60 0
+run 7 1
+run 1200 0
+shot surfaceclear.ppm
+run 100 32
+run 18 0
+shot surface-s.ppm
+run 150 128
+run 18 0
+shot surface-e.ppm
+run 140 128
+run 18 0
+shot blue-east.ppm
+run 65 144
+run 18 0
+shot blue-upper.ppm
+run 95 128
+run 18 0
+shot blue-right-wall.ppm
+run 86 32
+run 18 0
+shot blue-right-down.ppm
+run 60 64
+run 18 0
+shot blue-rope2-top.ppm
+run 7 32
+run 7 1
+run 210 0
+shot blue-rope2-a.ppm
+run 95 32
+run 18 0
+shot blue-rope2-ground.ppm
+run 100 128
+run 18 0
+shot blue-endright.ppm
+run 75 32
+run 18 0
+shot blue-rightlow.ppm
+run 86 64
+run 18 0
+shot blue-fieldwest.ppm
+run 28 32
+run 18 0
+shot blue-y112.ppm
+run 90 64
+run 18 0
+shot blue-out1.ppm
+run 450 0
+shot blue-battle-screen.ppm
+run 7 32
+run 55 0
+run 7 128
+run 60 0
+run 7 1
+run 1200 0
+shot blue-battle-fled.ppm
+run 22 32
+run 18 0
+shot floor112.ppm
+run 130 64
+run 18 0
+shot blue-west-door.ppm
+run 26 128
+run 18 0
+shot before-slope.ppm
+run 100 32
+run 18 0
+shot downslope.ppm
+run 100 64
+run 18 0
+shot downslope-west.ppm
+run 15 128
+run 18 0
+shot blue-south-align.ppm
+run 85 32
+run 18 0
+shot blue-south-entry.ppm
+run 13 64
+run 18 0
+shot x72align.ppm
+run 120 32
+run 18 0
+shot blue-overgate.ppm
+run 21 16
+run 18 0
+shot underseaentrance-align.ppm
+run 105 64
+run 18 0
+shot underseaentrance-out.ppm
+run 15 16
+run 18 0
+shot underseaentrance-112.ppm
+run 75 64
+run 18 0
+shot underseaentrance-west2.ppm
+run 130 128
+run 18 0
+shot two-ropes.ppm
+run 75 16
+run 18 0
+shot two-ropes-align.ppm
+run 650 0
+run 7 32
+run 55 0
+run 7 128
+run 60 0
+run 7 1
+run 1200 0
+shot two-ropes-clear.ppm
+run 80 128
+run 18 0
+shot two-ropes-east.ppm
+run 95 144
+run 18 0
+shot first-room-return.ppm
+run 7 32
+run 55 0
+run 7 128
+run 60 0
+run 7 1
+run 1200 0
+shot two-ropes-clear2.ppm
+run 85 128
+run 18 0
+shot two-ropes-east2.ppm
+run 87 144
+run 18 0
+shot first-room-return2.ppm
+run 7 1
+run 190 0
+run 7 128
+run 70 0
+run 7 1
+run 1650 0
+shot seahorse-1.ppm
+run 7 1
+run 190 0
+run 7 128
+run 70 0
+run 7 1
+run 1650 0
+shot seahorse-2.ppm
+run 7 1
+run 190 0
+run 7 128
+run 70 0
+run 7 1
+run 1650 0
+shot seahorse-3.ppm
