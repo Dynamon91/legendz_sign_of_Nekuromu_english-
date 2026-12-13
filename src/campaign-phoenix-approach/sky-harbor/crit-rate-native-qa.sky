@@ -1,0 +1,171 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot phoenix-approach-cold.ppm
+run 10 1024
+run 190 0
+run 7 32
+run 75 0
+run 7 1
+run 200 0
+shot bag.ppm
+run 7 1
+run 125 0
+run 7 1
+run 175 0
+shot heal1.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot heal2.ppm
+run 7 1
+run 140 0
+run 7 1
+run 185 0
+run 7 1
+run 185 0
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+shot heal3.ppm
+run 7 2
+run 125 0
+run 130 16
+run 100 128
+run 64 128
+run 52 16
+run 175 0
+shot arena.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot phoenix-dialogue.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 500 0
+shot phoenix-menu.ppm
+run 7 0
+run 7 1
+run 145 0
+run 7 1
+run 1220 0
+shot turn-00.ppm
+run 0 0
+run 7 128
+run 50 0
+run 7 1
+run 1220 0
+shot turn-01.ppm
+run 211 0
+run 7 1
+run 145 0
+run 7 1
+run 1220 0
+shot turn-02.ppm
+run 7 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 105 0
+shot timeline01.ppm
+run 105 0
+shot timeline02.ppm
+run 105 0
+shot timeline03.ppm
+run 105 0
+shot timeline04.ppm
+run 105 0
+shot timeline05.ppm
+run 105 0
+shot timeline06.ppm
+run 105 0
+shot timeline07.ppm
+run 105 0
+shot timeline08.ppm
+run 105 0
+shot timeline09.ppm
+run 105 0
+shot timeline10.ppm
+run 105 0
+shot timeline11.ppm
+run 105 0
+shot timeline12.ppm
+run 550 0
+shot settled.ppm
+inspect
