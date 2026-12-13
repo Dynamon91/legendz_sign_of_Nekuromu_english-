@@ -1,0 +1,202 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+run 135 64
+run 18 0
+shot directionwest.ppm
+run 650 0
+run 7 32
+run 55 0
+run 7 128
+run 60 0
+run 7 1
+run 2100 0
+shot elf-returncheck.ppm
+run 94 64
+run 18 0
+shot main-fork.ppm
+run 58 32
+run 18 0
+shot main-fork-s.ppm
+run 100 160
+run 18 0
+shot lowertrail-se.ppm
+run 100 160
+run 18 0
+shot forest-door-se.ppm
+run 100 32
+run 18 0
+shot forest-exit1.ppm
+run 150 160
+run 18 0
+shot forest-second-path.ppm
+run 100 128
+run 18 0
+shot forest-second-east.ppm
+run 110 32
+run 18 0
+shot rooth-return.ppm
+run 115 128
+run 18 0
+shot chestline.ppm
+run 55 32
+run 18 0
+shot chestline-s.ppm
+run 45 80
+run 18 0
+shot forest-upper-approach.ppm
+run 75 16
+run 18 0
+shot forest-upper-gate.ppm
+run 150 128
+run 18 0
+shot forest-upper-path.ppm
+run 650 0
+run 7 32
+run 55 0
+run 7 128
+run 60 0
+run 7 1
+run 2100 0
+shot pan-return.ppm
+run 60 144
+run 18 0
+shot pan-upper.ppm
+run 126 128
+run 18 0
+shot top-forest-east.ppm
+run 140 32
+run 18 0
+shot forest-end-to-rooth.ppm
+run 58 128
+run 18 0
+shot forest-end-align.ppm
+run 115 32
+run 18 0
+shot rooth-verified.ppm
+run 170 128
+run 18 0
+shot rooth-east.ppm
+run 150 32
+run 18 0
+shot rooth-south.ppm
+run 100 160
+run 18 0
+shot rooth-townpath.ppm
+run 85 32
+run 18 0
+shot rooth-townentrance.ppm
+run 65 96
+run 18 0
+shot rooth-townalign.ppm
+run 100 32
+run 18 0
+shot dermaiden-return.ppm
+run 650 0
+run 7 32
+run 55 0
+run 7 128
+run 60 0
+run 7 1
+run 2000 0
+shot before-town.ppm
+run 66 64
+run 18 0
+shot approach-town.ppm
+run 85 32
+run 18 0
+shot town-threshold.ppm
+run 360 0
+run 180 64
+run 18 0
+shot legacy-town1.ppm
+run 200 16
+run 220 0
+shot legacy-town2.ppm
+run 400 64
+run 18 0
+shot legacy-town3.ppm
+run 130 96
+run 15 160
+run 18 0
+shot legacy-town4.ppm
+run 7 1
+run 210 0
+shot legacy-npc.ppm
+run 7 1
+run 220 0
+shot ferry-choice.ppm
+run 7 64
+run 70 0
+run 7 1
+run 500 0
+shot ferry-yes.ppm
+run 7 1
+run 1650 0
+shot marinova-port.ppm
+run 7 1
+run 260 0
+shot temple-handoff.ppm
+run 7 1
+run 210 0
+shot ferry-closed.ppm
+run 7 1
+run 220 0
+shot dino-reask.ppm
+run 7 1
+run 220 0
+shot choice-again.ppm
+run 12 0
+shot choice-now.ppm
+run 7 1
+run 190 0
+shot chooser-active.ppm
+run 7 64
+run 70 0
+shot ferry-yes-selected.ppm
+run 7 1
+run 450 0
+shot depart-confirmed.ppm
+run 7 1
+run 1650 0
+shot arrived-marinova.ppm
+run 7 1
+run 250 0
+shot dino-temple.ppm
+run 7 1
+run 240 0
+shot marinova-line-1.ppm
+run 7 1
+run 240 0
+shot marinova-line-2.ppm
+run 7 1
+run 240 0
+shot marinova-line-3.ppm
+run 7 1
+run 240 0
+shot marinova-line-4.ppm
+run 170 64
+run 220 144
+run 180 128
+run 320 0
+shot marinova-market.ppm
+run 10 1024
+run 220 0
+shot marinova-status.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot marinova-saved.ppm
+inspect
+flush marinova-native.sav

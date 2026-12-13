@@ -1,0 +1,13 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+run 10 1024
+run 220 0
+shot cold-marinova-status.ppm
+inspect
