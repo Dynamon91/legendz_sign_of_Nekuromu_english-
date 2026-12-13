@@ -1,0 +1,227 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+run 100 16
+run 18 0
+run 150 80
+run 18 0
+shot ridge.ppm
+
+shot ridge.ppm
+run 160 64
+run 18 0
+shot west.ppm
+run 150 32
+run 18 0
+run 100 128
+run 18 0
+shot west2.ppm
+run 310 0
+shot west3.ppm
+run 100 32
+run 50 0
+run 95 128
+run 18 0
+shot west4.ppm
+run 80 160
+run 18 0
+shot west5.ppm
+run 54 128
+run 18 0
+run 70 32
+run 18 0
+shot west6.ppm
+run 100 128
+run 18 0
+run 70 32
+run 18 0
+shot west7.ppm
+run 100 128
+run 18 0
+shot west8.ppm
+run 85 32
+run 18 0
+run 90 64
+run 18 0
+shot west9.ppm
+run 60 32
+run 50 0
+run 45 128
+run 18 0
+shot west10.ppm
+run 100 32
+run 50 0
+run 100 96
+run 18 0
+shot west11.ppm
+run 120 32
+run 130 96
+run 18 0
+shot west12.ppm
+run 620 0
+shot west13.ppm
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+shot west14.ppm
+run 150 32
+run 18 0
+run 150 32
+run 18 0
+shot west15.ppm
+run 150 32
+run 18 0
+run 150 32
+run 18 0
+shot west16.ppm
+run 160 128
+run 18 0
+run 100 32
+run 18 0
+shot west17.ppm
+run 125 16
+run 18 0
+run 150 128
+run 18 0
+shot west18.ppm
+run 620 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+run 180 128
+run 18 0
+shot west19.ppm
+run 80 128
+run 18 0
+run 150 32
+run 18 0
+shot west20.ppm
+run 150 32
+run 150 64
+run 18 0
+shot west21.ppm
+run 150 32
+run 130 64
+run 18 0
+shot west22.ppm
+run 150 144
+run 18 0
+run 150 16
+run 18 0
+shot west23.ppm
+run 620 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+run 180 16
+run 18 0
+shot west24.ppm
+run 150 128
+run 18 0
+run 150 16
+run 18 0
+shot west25.ppm
+run 240 128
+run 18 0
+run 180 144
+run 18 0
+shot west26.ppm
+run 620 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+run 240 128
+run 18 0
+shot west27.ppm
+run 220 128
+run 18 0
+run 220 160
+run 18 0
+shot west28.ppm
+run 150 32
+run 18 0
+run 150 128
+run 18 0
+shot west29.ppm
+run 600 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+run 180 64
+run 18 0
+run 90 16
+run 18 0
+shot west30.ppm
+run 60 128
+run 18 0
+run 90 16
+run 18 0
+shot west31.ppm
+run 230 16
+run 18 0
+run 130 80
+run 18 0
+run 170 80
+run 75 0
+run 130 80
+run 75 0
+shot west32.ppm
+run 520 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+shot west33.ppm
+run 46 160
+run 18 0
+run 110 16
+run 18 0
+run 60 128
+run 18 0
+shot west34.ppm
+run 70 16
+run 18 0
+run 95 128
+run 18 0
+shot west35.ppm
+run 110 96
+run 18 0
+run 120 16
+run 18 0
+shot west36.ppm
+run 10 1024
+run 220 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot restocked-save.ppm
+inspect
+flush legendz.sav
+inspect
