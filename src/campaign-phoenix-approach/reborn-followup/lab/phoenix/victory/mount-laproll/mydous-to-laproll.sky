@@ -1,0 +1,219 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+shot start.ppm
+run 110 128
+run 18 0
+run 260 32
+run 18 0
+shot exit1.ppm
+run 110 160
+run 190 160
+run 240 0
+shot exit2.ppm
+run 0 0
+run 150 80
+run 18 0
+shot nw1.ppm
+run 165 80
+run 18 0
+shot nw2.ppm
+run 115 64
+run 18 0
+shot nw3.ppm
+run 115 96
+run 18 0
+shot nw4.ppm
+run 155 80
+run 18 0
+shot nw5.ppm
+run 170 80
+run 18 0
+shot nw6.ppm
+run 150 64
+run 18 0
+shot nw7.ppm
+run 100 16
+run 18 0
+shot nw8.ppm
+run 175 64
+run 18 0
+shot nw9.ppm
+run 140 64
+run 190 0
+shot snow0.ppm
+run 100 80
+run 190 0
+shot snow1.ppm
+run 125 64
+run 18 0
+shot snow2.ppm
+run 85 96
+run 18 0
+shot snow3.ppm
+run 110 32
+run 18 0
+shot snow4.ppm
+run 165 64
+run 18 0
+shot snow5.ppm
+run 143 128
+run 18 0
+shot guard-a.ppm
+run 55 32
+run 18 0
+shot guard-b.ppm
+run 9 64
+run 18 0
+run 8 1
+run 190 0
+shot guard-talk.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot guard-clue3.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot guard-clue5.ppm
+run 8 1
+run 190 0
+shot guard-close.ppm
+run 65 32
+run 18 0
+shot snow6.ppm
+run 150 96
+run 180 0
+shot mount-a.ppm
+run 8 1
+run 190 0
+run 65 32
+run 18 0
+shot snow7.ppm
+run 150 96
+run 220 0
+shot mount-b.ppm
+run 31 16
+run 18 0
+run 58 64
+run 18 0
+shot guard-west.ppm
+run 107 32
+run 18 0
+shot mount-c.ppm
+run 850 0
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 2100 0
+shot snow-flee1.ppm
+run 123 32
+run 18 0
+shot mount-d.ppm
+run 60 128
+run 18 0
+shot mount-e.ppm
+run 80 96
+run 18 0
+shot mount-f.ppm
+run 140 96
+run 18 0
+shot mount-g.ppm
+run 140 64
+run 220 0
+shot mount-h.ppm
+run 125 96
+run 18 0
+shot mount-i.ppm
+run 150 64
+run 220 0
+shot mount-j.ppm
+run 140 32
+run 18 0
+shot mount-k.ppm
+run 125 64
+run 18 0
+shot mount-l.ppm
+run 80 96
+run 18 0
+shot mount-m.ppm
+run 100 64
+run 18 0
+shot mount-n.ppm
+run 60 16
+run 18 0
+shot mount-o.ppm
+run 115 64
+run 18 0
+shot mount-p.ppm
+run 850 0
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 2100 0
+shot snow-flee2.ppm
+run 125 80
+run 18 0
+shot mount-q.ppm
+run 27 16
+run 14 0
+run 27 16
+run 14 0
+run 27 16
+run 14 0
+run 27 16
+run 14 0
+run 27 32
+run 14 0
+run 27 144
+run 14 0
+run 27 144
+run 14 0
+run 27 144
+run 14 0
+run 27 144
+run 14 0
+run 27 32
+run 14 0
+run 27 32
+run 14 0
+run 27 64
+run 14 0
+run 27 32
+run 14 0
+run 27 144
+run 14 0
+run 27 144
+run 14 0
+run 27 64
+run 14 0
+run 200 0
+shot laproll-title.ppm
+run 220 0
+shot laproll-field.ppm
+run 7 1024
+run 190 0
+shot laproll-menu.ppm
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot laproll-saved.ppm
+inspect
+flush laproll.sav
