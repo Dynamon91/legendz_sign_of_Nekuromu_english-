@@ -1,0 +1,525 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+shot cold-cleared.ppm
+run 0 0
+inspect
+run 42 64
+run 18 0
+run 70 32
+run 18 0
+run 70 64
+run 145 0
+run 95 96
+run 18 0
+run 95 80
+run 18 0
+shot victorious-grotto.ppm
+inspect
+run 40 144
+run 18 0
+run 120 16
+run 18 0
+shot g-up.ppm
+inspect
+run 31 64
+run 18 0
+shot g-cross.ppm
+run 65 32
+run 18 0
+shot g-exit-test.ppm
+inspect
+run 18 160
+run 18 0
+shot g-exit-test2.ppm
+run 46 32
+run 18 0
+shot g-exit-test3.ppm
+inspect
+run 130 64
+run 18 0
+run 130 80
+run 18 0
+shot g-exit-real.ppm
+inspect
+run 125 64
+run 18 0
+shot inner-left.ppm
+run 0 0
+run 125 80
+run 18 0
+shot ridge-left.ppm
+run 85 16
+run 18 0
+shot ridge-up.ppm
+run 145 32
+run 18 0
+shot cave-a.ppm
+inspect
+run 950 0
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+shot crest-post-flee.ppm
+run 0 0
+inspect
+run 150 128
+run 18 0
+shot crest-right.ppm
+run 65 160
+run 18 0
+shot crest-rightdown.ppm
+inspect
+run 18 64
+run 18 0
+run 70 80
+run 18 0
+shot cave-b.ppm
+run 65 16
+run 190 0
+shot cave-enter.ppm
+run 100 128
+run 18 0
+shot cave-chest-a.ppm
+run 20 16
+run 18 0
+run 8 1
+run 190 0
+shot cave-chest-b.ppm
+run 8 1
+run 190 0
+run 110 64
+run 175 0
+shot cave-exit.ppm
+run 73 144
+run 18 0
+shot return-rope.ppm
+run 37 32
+run 18 0
+run 155 64
+run 190 0
+shot cave-return.ppm
+run 150 144
+run 18 0
+shot tunnel-a.ppm
+run 125 128
+run 18 0
+shot tunnel-b.ppm
+run 48 32
+run 18 0
+shot tunnel-c.ppm
+run 125 128
+run 18 0
+shot tunnel-d.ppm
+inspect
+run 0 0
+inspect
+run 64 144
+run 18 0
+shot crest-step1.ppm
+run 135 16
+run 18 0
+shot crest-step2.ppm
+inspect
+run 900 0
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+run 115 16
+run 18 0
+shot crest-step3.ppm
+inspect
+run 0 0
+inspect
+run 105 80
+run 18 0
+shot crest-step4.ppm
+run 150 144
+run 18 0
+shot crest-step5.ppm
+run 85 16
+run 18 0
+shot crest-step6.ppm
+inspect
+run 102 128
+run 18 0
+shot crest-step7.ppm
+run 100 80
+run 18 0
+shot crest-step8.ppm
+inspect
+run 135 16
+run 18 0
+shot crest4b.ppm
+run 97 144
+run 18 0
+shot crest4c.ppm
+run 14 128
+run 18 0
+run 145 16
+run 18 0
+shot crest4d.ppm
+run 125 64
+run 18 0
+shot crest4e.ppm
+run 45 144
+run 18 0
+shot crest4f.ppm
+run 100 128
+run 18 0
+shot crest4g.ppm
+run 150 80
+run 18 0
+shot crest4h.ppm
+run 139 16
+run 18 0
+shot crest4i.ppm
+run 150 144
+run 18 0
+shot crest5a.ppm
+run 165 16
+run 18 0
+shot crest5b.ppm
+run 37 128
+run 18 0
+shot summit-return.ppm
+inspect
+run 0 0
+inspect
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+run 100 128
+run 18 0
+shot crest4g.ppm
+run 150 80
+run 18 0
+shot crest4h.ppm
+run 139 16
+run 18 0
+shot crest4i.ppm
+run 150 144
+run 18 0
+shot crest5a.ppm
+run 165 16
+run 18 0
+shot crest5b.ppm
+run 37 128
+run 18 0
+shot summit-return2.ppm
+inspect
+run 0 0
+inspect
+run 8 32
+run 70 0
+shot gold-flee-selected.ppm
+run 8 1
+run 2150 0
+shot gold-escaped.ppm
+run 0 0
+inspect
+run 100 128
+run 18 0
+shot crest4g.ppm
+run 150 80
+run 18 0
+shot crest4h.ppm
+run 139 16
+run 18 0
+shot crest4i.ppm
+run 150 144
+run 18 0
+shot crest5a.ppm
+run 165 16
+run 18 0
+shot crest5b.ppm
+run 37 128
+run 18 0
+shot summit-return3.ppm
+inspect
+run 0 0
+inspect
+run 145 16
+run 18 0
+shot crest-ground3.ppm
+run 102 128
+run 18 0
+shot crest4a.ppm
+run 135 16
+run 18 0
+shot crest4b.ppm
+run 97 144
+run 18 0
+shot crest4c.ppm
+run 14 128
+run 18 0
+run 145 16
+run 18 0
+shot crest4d.ppm
+run 125 64
+run 18 0
+shot crest4e.ppm
+run 45 144
+run 18 0
+shot crest4f.ppm
+run 100 128
+run 18 0
+shot crest4g.ppm
+run 150 80
+run 18 0
+shot crest4h.ppm
+run 139 16
+run 18 0
+shot crest4i.ppm
+run 150 144
+run 18 0
+shot crest5a.ppm
+run 165 16
+run 18 0
+shot crest5b.ppm
+run 37 128
+run 18 0
+shot summit-return4.ppm
+inspect
+run 0 0
+inspect
+run 850 0
+shot pre-summit-flee.ppm
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+run 115 144
+run 18 0
+shot summit-platform.ppm
+inspect
+run 0 0
+inspect
+run 8 32
+run 70 0
+shot hip-down.ppm
+run 8 128
+run 70 0
+shot hip-right.ppm
+run 8 1
+run 650 0
+shot hip-flee-result.ppm
+run 1300 0
+shot hip-flee-done.ppm
+run 0 0
+inspect
+run 56 128
+run 18 0
+shot per-approach.ppm
+inspect
+run 23 144
+run 18 0
+run 8 1
+run 200 0
+shot per-rejoin.ppm
+inspect
+run 8 1
+run 190 0
+shot transfer-0.ppm
+run 8 1
+run 190 0
+shot transfer-1.ppm
+run 8 1
+run 190 0
+shot transfer-2.ppm
+run 8 1
+run 190 0
+shot transfer-3.ppm
+run 8 1
+run 190 0
+shot transfer-4.ppm
+run 8 1
+run 190 0
+shot transfer-5.ppm
+run 8 1
+run 190 0
+shot transfer-6.ppm
+run 8 1
+run 190 0
+shot transfer-7.ppm
+run 0 0
+inspect
+run 50 144
+run 18 0
+shot wind-path1.ppm
+inspect
+run 220 0
+shot wind-path2.ppm
+inspect
+run 42 128
+run 18 0
+shot gate-approach.ppm
+run 24 16
+run 18 0
+run 8 1
+run 210 0
+shot gate-touch.ppm
+inspect
+run 13 96
+run 18 0
+shot gate-tile.ppm
+run 8 1
+run 240 0
+shot gate-activation.ppm
+inspect
+run 220 0
+run 70 144
+run 18 0
+shot dragon-near.ppm
+run 8 1
+run 220 0
+shot dragon-first.ppm
+inspect
+run 8 1
+run 190 0
+shot dragon-dialog-00.ppm
+run 8 1
+run 190 0
+shot dragon-dialog-01.ppm
+run 8 1
+run 190 0
+shot dragon-dialog-02.ppm
+run 8 1
+run 190 0
+shot dragon-dialog-03.ppm
+run 8 1
+run 190 0
+shot dragon-dialog-04.ppm
+run 8 1
+run 190 0
+shot dragon-dialog-05.ppm
+run 8 1
+run 190 0
+shot dragon-dialog-06.ppm
+run 8 1
+run 190 0
+shot dragon-dialog-07.ppm
+run 8 1
+run 190 0
+shot dragon-dialog-08.ppm
+run 8 1
+run 190 0
+shot dragon-dialog-09.ppm
+run 8 1
+run 190 0
+shot dragon-dialog-10.ppm
+run 8 1
+run 190 0
+shot dragon-dialog-11.ppm
+run 0 0
+inspect
+run 8 1
+run 190 0
+shot wind-award-00.ppm
+run 8 1
+run 190 0
+shot wind-award-01.ppm
+run 8 1
+run 190 0
+shot wind-award-02.ppm
+run 8 1
+run 190 0
+shot wind-award-03.ppm
+run 8 1
+run 190 0
+shot wind-award-04.ppm
+run 8 1
+run 190 0
+shot wind-award-05.ppm
+run 8 1
+run 190 0
+shot wind-award-06.ppm
+run 8 1
+run 190 0
+shot wind-award-07.ppm
+run 8 1
+run 190 0
+shot wind-award-08.ppm
+run 8 1
+run 190 0
+shot wind-award-09.ppm
+run 8 1
+run 190 0
+shot wind-award-10.ppm
+run 8 1
+run 190 0
+shot wind-award-11.ppm
+run 8 1
+run 190 0
+shot wind-award-12.ppm
+run 0 0
+inspect
+run 8 1
+run 190 0
+shot wind-next-00.ppm
+run 8 1
+run 190 0
+shot wind-next-01.ppm
+run 8 1
+run 190 0
+shot wind-next-02.ppm
+run 8 1
+run 190 0
+shot wind-next-03.ppm
+run 8 1
+run 190 0
+shot wind-next-04.ppm
+run 8 1
+run 190 0
+shot wind-next-05.ppm
+run 8 1
+run 190 0
+shot wind-next-06.ppm
+run 8 1
+run 190 0
+shot wind-next-07.ppm
+run 8 1
+run 190 0
+shot wind-next-08.ppm
+run 8 1
+run 190 0
+shot wind-next-09.ppm
+run 8 1
+run 190 0
+shot wind-next-10.ppm
+run 8 1
+run 190 0
+shot wind-next-11.ppm
+run 8 1
+run 190 0
+shot wind-next-12.ppm
+run 0 0
+inspect
+run 7 1024
+run 190 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot wind-command-saved.ppm
+inspect
+flush wind-command-native.sav

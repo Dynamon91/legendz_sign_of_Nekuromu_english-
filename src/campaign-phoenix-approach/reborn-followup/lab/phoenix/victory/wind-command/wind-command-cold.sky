@@ -1,0 +1,29 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot wind-cold.ppm
+run 7 1024
+run 180 0
+shot wind-menu.ppm
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+shot wind-items.ppm
+run 7 128
+run 110 0
+shot wind-key.ppm
+inspect
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+shot wind-selected.ppm
+inspect
