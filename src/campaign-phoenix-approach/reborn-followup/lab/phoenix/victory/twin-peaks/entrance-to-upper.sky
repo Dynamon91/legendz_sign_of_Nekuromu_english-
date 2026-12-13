@@ -1,0 +1,41 @@
+run 7 1
+run 125 0
+run 7 2
+run 150 0
+run 200 128
+run 100 16
+shot first-rope.ppm
+run 180 144
+run 100 16
+run 120 80
+shot second-rope.ppm
+run 200 80
+run 120 16
+shot third-rope.ppm
+run 850 0
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 2100 0
+shot troll-clear.ppm
+run 130 80
+run 120 16
+shot rope-three-cleared.ppm
+run 130 16
+run 420 0
+shot upper-map.ppm
+run 7 1024
+run 190 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot upper-saved.ppm
+inspect
+flush upper.sav

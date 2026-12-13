@@ -1,0 +1,147 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot start.ppm
+run 152 64
+run 18 0
+shot a.ppm
+run 140 32
+run 18 0
+shot b.ppm
+run 140 96
+run 18 0
+shot c.ppm
+run 100 32
+run 18 0
+shot d.ppm
+run 100 96
+run 18 0
+shot e.ppm
+run 82 64
+run 18 0
+shot f.ppm
+run 90 32
+run 18 0
+shot g.ppm
+run 50 128
+run 18 0
+shot h.ppm
+run 85 160
+run 18 0
+shot i.ppm
+run 41 144
+run 18 0
+shot j.ppm
+run 100 128
+run 18 0
+shot k.ppm
+run 130 16
+run 18 0
+shot l.ppm
+run 130 128
+run 18 0
+shot m.ppm
+run 700 0
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 2100 0
+run 130 16
+run 265 128
+run 400 0
+shot east-1.ppm
+run 0 0
+run 125 16
+run 18 0
+shot east-2.ppm
+run 170 144
+run 18 0
+shot east-3.ppm
+run 160 128
+run 18 0
+shot east-4.ppm
+run 130 96
+run 18 0
+shot w1.ppm
+run 150 64
+run 18 0
+shot w2.ppm
+run 130 96
+run 80 0
+shot w3.ppm
+run 46 32
+run 18 0
+shot w4.ppm
+run 120 64
+run 18 0
+shot w5.ppm
+run 130 64
+run 18 0
+shot w6.ppm
+run 160 96
+run 18 0
+shot w7.ppm
+run 100 32
+run 18 0
+shot w8.ppm
+run 50 128
+run 18 0
+run 48 16
+run 18 0
+shot w9.ppm
+run 175 128
+run 18 0
+shot w10.ppm
+run 33 32
+run 18 0
+shot w11.ppm
+run 250 128
+run 18 0
+shot w12.ppm
+run 750 0
+run 7 32
+run 60 0
+run 7 128
+run 75 0
+run 7 1
+run 2100 0
+run 35 32
+run 18 0
+shot w13.ppm
+run 240 128
+run 18 0
+shot w14.ppm
+run 0 0
+run 21 16
+run 18 0
+shot w15.ppm
+run 85 128
+run 18 0
+shot w16.ppm
+run 100 0
+shot peak-entry-a.ppm
+run 125 0
+shot peak-entry-b.ppm
+run 240 0
+shot peak-entry-c.ppm
+run 220 0
+run 7 1024
+run 190 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot peak-entry-saved.ppm
+inspect
+flush peaks.sav
