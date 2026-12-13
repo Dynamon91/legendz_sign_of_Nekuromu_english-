@@ -1,0 +1,142 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+run 300 128
+run 100 32
+run 550 0
+shot woods-run1.ppm
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+run 170 128
+run 100 16
+shot woods-run2.ppm
+run 7 1
+run 850 0
+shot woods-run3.ppm
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+shot woods-run4.ppm
+run 170 128
+run 100 16
+run 200 128
+run 100 16
+run 110 128
+run 160 16
+run 550 0
+shot woods-run5.ppm
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+run 170 16
+run 240 16
+run 50 0
+shot woods-run6.ppm
+run 95 16
+run 18 0
+run 210 128
+run 18 0
+run 480 0
+shot rooth-run1.ppm
+run 155 128
+run 18 0
+run 175 144
+run 175 16
+run 50 0
+shot rooth-run2.ppm
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+shot rooth-run3.ppm
+run 175 144
+run 175 16
+run 50 0
+run 110 16
+run 7 1
+run 190 0
+shot rooth-run4.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot rooth-triton-done.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 90 32
+run 50 0
+shot lakeside-after.ppm
+run 28 128
+run 18 0
+run 7 1
+run 190 0
+shot lakeside-undine.ppm
+run 28 160
+run 18 0
+run 7 1
+run 190 0
+shot lakeside-undine2.ppm
+run 47 32
+run 50 0
+run 7 1
+run 190 0
+shot lakeside-undine3.ppm
+run 32 128
+run 18 0
+run 7 1
+run 190 0
+shot lakeside-undine4.ppm
+run 22 64
+run 18 0
+run 100 32
+run 18 0
+run 60 128
+run 18 0
+run 7 1
+run 190 0
+shot lakeside-undine5.ppm
+run 95 64
+run 18 0
+run 150 32
+run 50 0
+shot lakeside-floor.ppm
+run 320 0
+run 10 1024
+run 220 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot rooth-native-saved.ppm
+inspect
+flush legendz.sav
+inspect
