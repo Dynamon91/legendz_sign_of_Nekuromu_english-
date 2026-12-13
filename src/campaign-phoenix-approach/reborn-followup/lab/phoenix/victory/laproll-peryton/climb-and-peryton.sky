@@ -1,0 +1,499 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+run 23 64
+run 18 0
+run 110 16
+run 18 0
+shot a.ppm
+run 1200 0
+run 7 32
+run 65 0
+run 7 128
+run 75 0
+run 7 1
+run 2150 0
+shot b.ppm
+run 48 64
+run 18 0
+shot chest-a.ppm
+run 8 1
+run 210 0
+shot chest-b.ppm
+run 12 16
+run 18 0
+run 8 1
+run 215 0
+shot chest-c.ppm
+run 8 1
+run 190 0
+run 101 128
+run 18 0
+shot rope1.ppm
+run 110 16
+run 18 0
+shot rope2.ppm
+run 65 128
+run 18 0
+shot rope3.ppm
+run 135 16
+run 18 0
+shot rope4.ppm
+run 84 144
+run 18 0
+shot rope5.ppm
+run 125 16
+run 18 0
+shot rope6.ppm
+run 27 64
+run 18 0
+run 140 16
+run 18 0
+shot rope7.ppm
+run 95 144
+run 18 0
+shot rope8.ppm
+run 125 16
+run 18 0
+shot rope9.ppm
+run 18 128
+run 18 0
+run 135 16
+run 18 0
+shot inner1.ppm
+run 79 144
+run 18 0
+shot inner2.ppm
+run 12 128
+run 18 0
+run 135 16
+run 18 0
+shot inner3.ppm
+run 90 144
+run 18 0
+shot inner4.ppm
+run 145 80
+run 18 0
+shot inner5.ppm
+run 120 64
+run 18 0
+shot inner6.ppm
+run 64 96
+run 18 0
+shot inner7.ppm
+run 120 64
+run 18 0
+shot inner8.ppm
+run 1200 0
+run 7 32
+run 65 0
+run 7 128
+run 75 0
+run 7 1
+run 2150 0
+shot inner-flee.ppm
+run 125 64
+run 18 0
+shot inner-left.ppm
+run 0 0
+run 125 80
+run 18 0
+shot ridge-left.ppm
+run 85 16
+run 18 0
+shot ridge-up.ppm
+run 145 32
+run 18 0
+shot cave-a.ppm
+run 70 80
+run 18 0
+shot cave-b.ppm
+run 65 16
+run 190 0
+shot cave-enter.ppm
+run 100 128
+run 18 0
+shot cave-chest-a.ppm
+run 20 16
+run 18 0
+run 8 1
+run 190 0
+shot cave-chest-b.ppm
+run 8 1
+run 190 0
+run 110 64
+run 175 0
+shot cave-exit.ppm
+run 73 144
+run 18 0
+shot return-rope.ppm
+run 37 32
+run 18 0
+run 155 64
+run 190 0
+shot cave-return.ppm
+run 150 144
+run 18 0
+shot tunnel-a.ppm
+run 125 128
+run 18 0
+shot tunnel-b.ppm
+run 48 32
+run 18 0
+shot tunnel-c.ppm
+run 125 128
+run 18 0
+shot tunnel-d.ppm
+run 8 32
+run 18 0
+run 8 1
+run 230 0
+shot crystal.ppm
+run 100 64
+run 18 0
+shot tunnel-left.ppm
+run 110 16
+run 18 0
+shot tunnel-out.ppm
+run 64 96
+run 18 0
+shot tunnel-z.ppm
+run 72 160
+run 18 0
+shot tunnel-z2.ppm
+run 72 80
+run 18 0
+shot tunnel-z3.ppm
+run 42 144
+run 18 0
+shot tunnel-z4.ppm
+run 105 66
+run 18 0
+shot tunnel-z5.ppm
+run 7 1024
+run 190 0
+shot tunnel-menu.ppm
+run 8 1
+run 190 0
+shot bee-close.ppm
+run 80 64
+run 18 0
+shot bee-left.ppm
+run 75 80
+run 18 0
+shot bee-exit.ppm
+run 12 32
+run 18 0
+run 96 64
+run 18 0
+shot bee-exit2.ppm
+run 95 96
+run 18 0
+shot bee-exit3.ppm
+run 80 32
+run 18 0
+shot bee-exit4.ppm
+run 85 80
+run 18 0
+shot bee-exit5.ppm
+run 100 16
+run 18 0
+shot bee-exit6.ppm
+run 85 144
+run 18 0
+run 135 16
+run 18 0
+run 152 128
+run 18 0
+shot summit-a.ppm
+run 105 16
+run 18 0
+shot summit-b.ppm
+run 150 160
+run 18 0
+shot tunnel-next.ppm
+run 130 128
+run 18 0
+shot tunnel-next2.ppm
+run 120 64
+run 18 0
+shot tunnel-back1.ppm
+run 12 32
+run 18 0
+run 120 64
+run 18 0
+run 100 16
+run 190 0
+shot tunnel-back2.ppm
+run 80 32
+run 18 0
+run 100 16
+run 190 0
+shot exterior.ppm
+run 110 128
+run 18 0
+shot approach-upper.ppm
+run 65 160
+run 18 0
+shot z-lower.ppm
+run 65 96
+run 18 0
+shot z-lower2.ppm
+run 100 16
+run 18 0
+shot z-lower3.ppm
+run 12 32
+run 18 0
+run 96 64
+run 18 0
+run 95 96
+run 18 0
+run 80 32
+run 18 0
+run 85 80
+run 18 0
+run 100 16
+run 18 0
+shot exterior-confirm.ppm
+run 220 0
+run 85 144
+run 18 0
+shot upper-again.ppm
+run 135 16
+run 18 0
+run 165 128
+run 150 0
+shot summit-right.ppm
+run 80 160
+run 18 0
+shot summit-se.ppm
+run 120 128
+run 18 0
+shot summit-e.ppm
+run 7 1024
+run 190 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot bee-saved.ppm
+inspect
+flush bee.sav
+run 7 1
+run 125 0
+run 7 2
+run 150 0
+run 27 64
+run 18 0
+shot back-snow1.ppm
+run 120 32
+run 18 0
+shot back-snow2.ppm
+run 64 128
+run 18 0
+shot crest-chest1.ppm
+run 8 1
+run 190 0
+shot crest-chest2.ppm
+run 8 32
+run 18 0
+run 8 1
+run 190 0
+shot crest-loot.ppm
+run 8 1
+run 190 0
+run 108 128
+run 18 0
+shot crest-rope.ppm
+run 150 16
+run 18 0
+shot crest-north.ppm
+run 105 80
+run 18 0
+shot crest-bend.ppm
+run 150 144
+run 18 0
+shot crest-next.ppm
+run 85 16
+run 18 0
+shot crest-next2.ppm
+run 1200 0
+run 7 32
+run 65 0
+run 7 128
+run 75 0
+run 7 1
+run 2150 0
+shot crest-flee.ppm
+run 155 128
+run 18 0
+shot crest-cross.ppm
+run 8 32
+run 65 0
+shot proof-flee.ppm
+run 8 1
+run 2100 0
+shot crest-ground.ppm
+run 155 128
+run 18 0
+shot crest-ground2.ppm
+run 145 16
+run 18 0
+shot crest-ground3.ppm
+run 102 128
+run 18 0
+shot crest4a.ppm
+run 135 16
+run 18 0
+shot crest4b.ppm
+run 97 144
+run 18 0
+shot crest4c.ppm
+run 14 128
+run 18 0
+run 145 16
+run 18 0
+shot crest4d.ppm
+run 125 64
+run 18 0
+shot crest4e.ppm
+run 45 144
+run 18 0
+shot crest4f.ppm
+run 100 128
+run 18 0
+shot crest4g.ppm
+run 150 80
+run 18 0
+shot crest4h.ppm
+run 139 16
+run 18 0
+shot crest4i.ppm
+run 150 144
+run 18 0
+shot crest5a.ppm
+run 165 16
+run 18 0
+shot crest5b.ppm
+run 37 128
+run 18 0
+run 8 1
+run 220 0
+shot creature.ppm
+run 8 1
+run 190 0
+shot per1.ppm
+run 8 1
+run 190 0
+shot per2.ppm
+run 8 1
+run 190 0
+shot per3.ppm
+run 8 1
+run 190 0
+shot per4.ppm
+run 8 1
+run 190 0
+shot per5.ppm
+run 8 1
+run 190 0
+shot per6.ppm
+run 8 1
+run 190 0
+shot per7.ppm
+run 8 1
+run 190 0
+shot per8.ppm
+run 8 1
+run 190 0
+shot per9.ppm
+run 8 1
+run 190 0
+shot per10.ppm
+run 8 1
+run 190 0
+shot per11.ppm
+run 8 1
+run 190 0
+shot per12.ppm
+run 8 1
+run 190 0
+shot per13.ppm
+run 8 1
+run 190 0
+shot per14.ppm
+run 8 1
+run 190 0
+shot per15.ppm
+run 8 1
+run 190 0
+shot per16.ppm
+run 8 1
+run 190 0
+shot per17.ppm
+run 8 1
+run 190 0
+shot per18.ppm
+run 8 1
+run 190 0
+shot per19.ppm
+run 8 1
+run 190 0
+shot per20.ppm
+run 8 1
+run 190 0
+shot per21.ppm
+run 8 1
+run 190 0
+shot per22.ppm
+run 8 1
+run 190 0
+shot per23.ppm
+run 8 1
+run 190 0
+shot per24.ppm
+run 8 1
+run 190 0
+shot per25.ppm
+run 8 1
+run 190 0
+shot per26.ppm
+run 8 1
+run 190 0
+shot per27.ppm
+run 8 1
+run 190 0
+shot per28.ppm
+run 8 1
+run 190 0
+shot per29.ppm
+run 8 1
+run 190 0
+shot per30.ppm
+run 8 1
+run 190 0
+shot per31.ppm
+run 8 1
+run 190 0
+shot per32.ppm
+run 7 1024
+run 190 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot per-saved.ppm
+inspect
+flush peryton.sav

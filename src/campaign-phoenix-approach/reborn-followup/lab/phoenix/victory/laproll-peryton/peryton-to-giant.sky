@@ -1,0 +1,201 @@
+run 7 1
+run 125 0
+run 7 2
+run 150 0
+run 125 96
+run 190 0
+shot back-crest4.ppm
+run 800 0
+shot back-menu.ppm
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+shot field-back.ppm
+run 125 96
+run 160 0
+shot crest4back.ppm
+run 0 0
+run 125 32
+run 18 0
+shot crest4desc.ppm
+run 96 96
+run 18 0
+shot crest4desc2.ppm
+run 65 64
+run 18 0
+shot crest4desc3.ppm
+run 108 32
+run 18 0
+shot crest4desc4.ppm
+run 19 128
+run 18 0
+run 135 32
+run 18 0
+shot crest4desc5.ppm
+run 130 64
+run 190 0
+shot crest3back.ppm
+run 150 32
+run 18 0
+shot crest4-finalrope.ppm
+run 134 64
+run 190 0
+shot crest3back2.ppm
+run 150 32
+run 18 0
+run 40 160
+run 18 0
+shot crest4-escape1.ppm
+run 150 96
+run 18 0
+shot crest4-escape2.ppm
+run 48 32
+run 18 0
+shot crest4-escape3.ppm
+run 85 64
+run 180 0
+shot crest3back3.ppm
+run 118 96
+run 18 0
+shot crest3down1.ppm
+run 104 160
+run 18 0
+shot crest3down2.ppm
+run 130 32
+run 18 0
+shot crest3down3.ppm
+run 109 64
+run 18 0
+shot crest3left.ppm
+run 102 32
+run 18 0
+shot crest3down4.ppm
+run 100 160
+run 18 0
+shot crest3down5.ppm
+run 1080 0
+shot yeti-menu.ppm
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+shot crest3-field.ppm
+run 85 160
+run 18 0
+shot crest3-bend.ppm
+run 125 32
+run 18 0
+shot crest3-rope-b.ppm
+run 150 64
+run 18 0
+shot crest3-door-a.ppm
+run 50 16
+run 18 0
+shot crest3-door-b.ppm
+run 64 64
+run 18 0
+shot crest3-door-c.ppm
+run 145 16
+run 18 0
+shot crest3-grotto.ppm
+run 150 128
+run 18 0
+shot grotto-right.ppm
+run 145 144
+run 18 0
+shot grotto-ridge.ppm
+run 150 16
+run 18 0
+shot grotto-north.ppm
+run 130 128
+run 18 0
+shot grotto-more.ppm
+run 145 160
+run 18 0
+shot grotto-corner.ppm
+run 100 128
+run 18 0
+shot grotto-door.ppm
+run 85 32
+run 18 0
+shot grotto-down.ppm
+run 115 128
+run 18 0
+shot grotto-door2.ppm
+run 102 160
+run 18 0
+shot grotto-ramp.ppm
+run 80 128
+run 18 0
+shot grotto-ramp2.ppm
+run 89 32
+run 18 0
+shot grotto-ramp3.ppm
+run 128 144
+run 18 0
+shot grotto-ramp4.ppm
+run 72 16
+run 18 0
+shot grotto-ramp5.ppm
+run 104 128
+run 18 0
+shot grotto-ramp6.ppm
+run 145 160
+run 18 0
+shot grotto-ramp7.ppm
+run 115 16
+run 150 0
+shot grotto-trial.ppm
+run 104 32
+run 18 0
+shot grotto-lane-a.ppm
+run 130 128
+run 18 0
+shot grotto-lane-b.ppm
+run 33 32
+run 18 0
+shot grotto-lane-c.ppm
+run 145 128
+run 18 0
+shot grotto-lane-d.ppm
+run 84 128
+run 18 0
+shot trial-chest-a.ppm
+run 25 16
+run 18 0
+run 8 1
+run 210 0
+shot trial-chest-b.ppm
+run 8 1
+run 190 0
+shot cloud1.ppm
+run 8 1
+run 190 0
+shot cloud2.ppm
+run 8 1
+run 190 0
+shot cloud3.ppm
+run 8 1
+run 190 0
+shot cloud4.ppm
+run 8 1
+run 190 0
+shot cloud5.ppm
+run 8 1
+run 190 0
+shot cloud6.ppm
+run 8 1
+run 190 0
+shot cloud7.ppm
+run 8 1
+run 190 0
+shot cloud8.ppm
+run 700 0
+shot cloud-menu.ppm
+run 800 0
+shot cloud-ready.ppm
