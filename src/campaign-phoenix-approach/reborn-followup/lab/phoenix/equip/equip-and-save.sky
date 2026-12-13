@@ -1,0 +1,100 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+run 10 1024
+run 190 0
+run 7 1
+run 210 0
+shot tal.ppm
+run 7 32
+run 65 0
+run 7 32
+run 65 0
+shot tal2.ppm
+run 7 1
+run 210 0
+shot tal3.ppm
+run 7 32
+run 65 0
+shot tal4.ppm
+run 7 1
+run 210 0
+shot tal5.ppm
+run 7 1
+run 210 0
+shot tal6.ppm
+run 7 32
+run 70 0
+run 7 1
+run 250 0
+shot twinsel.ppm
+run 7 2048
+run 90 0
+shot selectsort.ppm
+run 7 1
+run 250 0
+shot follow.ppm
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+shot backskills.ppm
+run 7 32
+run 70 0
+run 7 32
+run 70 0
+shot trainpick.ppm
+run 7 1
+run 190 0
+shot train.ppm
+run 7 2
+run 125 0
+run 7 16
+run 70 0
+run 7 16
+run 70 0
+run 7 16
+run 70 0
+shot equip-tab.ppm
+run 7 1
+run 190 0
+shot equip-native.ppm
+run 7 32
+run 70 0
+run 7 32
+run 70 0
+run 7 32
+run 70 0
+shot equip-twin.ppm
+run 7 1
+run 230 0
+shot equip-confirm.ppm
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+shot before-reopen.ppm
+run 10 1024
+run 220 0
+shot save-menu.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+inspect
+shot equipped-saved.ppm
+flush equipped.sav

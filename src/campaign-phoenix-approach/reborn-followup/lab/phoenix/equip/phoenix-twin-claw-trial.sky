@@ -1,0 +1,351 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot trained-boss-cold.ppm
+run 130 16
+run 100 128
+run 64 128
+run 52 16
+run 175 0
+shot arena.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+shot phoenix-dialogue.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 500 0
+shot phoenix-menu.ppm
+run 1 0
+shot trained-battle.ppm
+run 1 0
+shot trained-battle2.ppm
+run 7 1
+run 190 0
+shot moves.ppm
+run 7 128
+run 70 0
+shot twin-choice.ppm
+run 7 1
+run 200 0
+shot twin-action.ppm
+run 350 0
+shot twin-damage.ppm
+run 680 0
+shot twin-settled.ppm
+inspect
+run 7 32
+run 70 0
+run 7 1
+run 170 0
+shot bag.ppm
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+shot bag-bottom.ppm
+run 7 128
+run 70 0
+shot power-selected.ppm
+run 7 1
+run 250 0
+shot power-used.ppm
+run 1050 0
+shot boosted.ppm
+run 7 1
+run 190 0
+run 7 128
+run 70 0
+run 7 1
+run 630 0
+shot boosted-twin.ppm
+run 680 0
+shot boost-settled.ppm
+run 7 32
+run 70 0
+run 7 1
+run 170 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+shot mystic-picked.ppm
+run 7 1
+run 1280 0
+shot mystic-settled.ppm
+run 7 1
+run 190 0
+run 7 128
+run 70 0
+run 7 1
+run 1300 0
+shot batt-turn5.ppm
+run 7 1
+run 190 0
+run 7 128
+run 70 0
+run 7 1
+run 1300 0
+shot batt-turn6.ppm
+run 7 32
+run 70 0
+run 7 1
+run 170 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+shot dew-page.ppm
+run 7 128
+run 70 0
+run 7 1
+run 1300 0
+shot batt-turn7.ppm
+run 7 1
+run 190 0
+run 7 128
+run 70 0
+run 7 1
+run 1300 0
+shot batt-turn8.ppm
+run 7 1
+run 190 0
+run 7 128
+run 70 0
+run 7 1
+run 1300 0
+shot batt-turn9.ppm
+run 550 0
+shot turn9-done.ppm
+inspect
+run 7 32
+run 70 0
+run 7 1
+run 170 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 128
+run 70 0
+run 7 1
+run 1820 0
+shot turn10.ppm
+run 7 1
+run 190 0
+run 7 128
+run 70 0
+run 7 1
+run 1820 0
+shot turn11.ppm
+run 7 1
+run 190 0
+run 7 128
+run 70 0
+run 7 1
+run 1820 0
+shot turn12.ppm
+run 7 32
+run 70 0
+run 7 1
+run 170 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 128
+run 70 0
+run 7 1
+run 1820 0
+shot turn13.ppm
+run 7 32
+run 70 0
+run 7 1
+run 170 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 128
+run 70 0
+shot crit-select.ppm
+run 7 1
+run 1820 0
+shot turn14.ppm
+run 7 1
+run 190 0
+run 7 128
+run 70 0
+run 7 1
+run 1820 0
+shot turn15.ppm
+run 7 128
+run 70 0
+run 7 1
+run 1820 0
+shot shifted.ppm
+run 7 32
+run 70 0
+run 7 1
+run 170 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 128
+run 70 0
+run 7 1
+run 1820 0
+shot turn17.ppm
+run 7 32
+run 70 0
+run 7 1
+run 170 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+shot ward.ppm
+run 7 1
+run 1820 0
+shot ward-done.ppm
+run 7 1
+run 190 0
+run 7 128
+run 70 0
+run 7 1
+run 1820 0
+shot turn19.ppm
+run 7 32
+run 70 0
+run 7 1
+run 170 0
+run 7 32
+run 50 0
+run 7 512
+run 190 0
+shot orb-help.ppm
+run 7 512
+run 70 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 128
+run 70 0
+shot dew-again.ppm
+run 7 1
+run 1820 0
+shot turn20.ppm
+run 7 1
+run 190 0
+run 7 1
+run 1820 0
+shot turn21.ppm
+run 7 1
+run 190 0
+run 7 1
+run 1820 0
+shot turn22.ppm
