@@ -1,0 +1,207 @@
+run 7 1
+run 125 0
+run 7 2
+run 150 0
+run 90 96
+run 100 32
+run 150 160
+run 300 160
+run 16 64
+run 8 1
+run 210 0
+shot quarantine-pre.ppm
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 320 160
+run 120 32
+run 200 128
+run 8 1
+run 230 0
+shot closed.ppm
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+shot questioned.ppm
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+shot see-general.ppm
+run 8 1
+run 230 0
+run 250 80
+run 130 0
+run 115 144
+run 130 16
+run 45 16
+run 140 0
+run 220 144
+run 110 144
+run 70 16
+run 10 64
+run 8 1
+run 230 0
+shot general.ppm
+run 8 1
+run 190 0
+shot q1.ppm
+run 250 80
+run 130 0
+run 115 144
+run 130 16
+run 45 16
+run 140 0
+run 220 144
+run 110 144
+run 70 16
+run 10 64
+run 8 1
+run 230 0
+shot general-new.ppm
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+shot real-witch.ppm
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+shot gate-reopened.ppm
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+shot general-done.ppm
+run 8 1
+run 230 0
+run 8 1
+run 230 0
+run 130 32
+run 170 64
+run 120 0
+run 180 96
+run 120 32
+run 260 32
+run 110 160
+run 190 160
+run 440 0
+shot cod-exit.ppm
+run 8 1
+run 190 0
+shot g-exit-ready.ppm
+run 130 32
+run 170 64
+run 120 0
+run 180 96
+run 120 32
+run 260 32
+run 110 160
+run 190 160
+run 440 0
+shot cod-exit-real.ppm
+run 8 1
+run 190 0
+shot gbye1.ppm
+run 8 1
+run 190 0
+shot gbye2.ppm
+run 8 1
+run 190 0
+shot gbye3.ppm
+run 8 1
+run 190 0
+shot gbye4.ppm
+run 8 1
+run 190 0
+shot gbye5.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 130 32
+run 170 64
+run 120 0
+run 180 96
+run 120 32
+run 260 32
+run 110 160
+run 190 160
+run 440 0
+shot codcolis-out.ppm
+run 7 1024
+run 190 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot quarantine-saved.ppm
+inspect
+flush quarantine.sav
