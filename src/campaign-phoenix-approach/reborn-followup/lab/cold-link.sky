@@ -1,0 +1,56 @@
+inspect
+run 375 0
+inspect
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot cold.ppm
+run 8 1024
+run 155 0
+run 8 32
+run 35 0
+run 8 32
+run 35 0
+run 8 32
+run 35 0
+run 8 32
+run 35 0
+shot auto.ppm
+run 8 1
+run 165 0
+shot first.ppm
+run 7 1
+run 165 0
+shot quest01.ppm
+run 7 1
+run 165 0
+shot quest02.ppm
+run 7 1
+run 165 0
+shot quest03.ppm
+run 7 1
+run 165 0
+shot quest04.ppm
+run 7 1
+run 165 0
+shot quest05.ppm
+run 7 1
+run 165 0
+shot quest06.ppm
+run 7 1
+run 165 0
+shot quest07.ppm
+run 7 1
+run 165 0
+shot quest08.ppm
+run 7 1
+run 165 0
+shot quest09.ppm
+run 7 1
+run 165 0
+shot quest10.ppm
+ram reopened.ram

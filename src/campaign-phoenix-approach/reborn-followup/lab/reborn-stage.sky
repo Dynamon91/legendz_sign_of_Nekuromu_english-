@@ -1,0 +1,162 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+run 10 1024
+run 190 0
+run 7 1
+run 150 0
+shot tal1.ppm
+run 7 1
+run 150 0
+shot tal2.ppm
+run 7 32
+run 90 0
+run 7 1
+run 150 0
+shot sk-menu.ppm
+run 7 32
+run 70 0
+run 7 32
+run 70 0
+run 7 1
+run 230 0
+shot sk-list1.ppm
+run 7 2048
+run 190 0
+shot sk-list-element.ppm
+run 7 2
+run 125 0
+run 7 32
+run 80 0
+run 7 1
+run 210 0
+shot skill-training.ppm
+run 7 2
+run 125 0
+run 7 2
+run 125 0
+shot tal-back.ppm
+run 7 32
+run 60 0
+run 7 32
+run 60 0
+run 7 32
+run 60 0
+shot reborn-select.ppm
+run 7 1
+run 190 0
+shot reborn-confirm.ppm
+run 400 0
+shot reborn-full.ppm
+run 7 1
+run 190 0
+shot reborn-next1.ppm
+run 7 1
+run 250 0
+shot reborn-next2.ppm
+run 7 1
+run 280 0
+shot reborn-next3.ppm
+run 7 1
+run 950 0
+shot reborn-yes1.ppm
+run 7 1
+run 250 0
+shot reborn-yes2.ppm
+run 7 1
+run 250 0
+shot reborn-yes3.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot reborn-complete.ppm
+inspect
+run 7 1
+run 190 0
+shot reborn-end1.ppm
+run 7 1
+run 190 0
+shot reborn-end2.ppm
+run 7 2
+run 190 0
+shot reborn-field.ppm
+inspect
+run 800 0
+shot reborn-settled.ppm
+run 7 1
+run 240 0
+shot reborn-settled2.ppm
+run 7 1
+run 190 0
+shot reborn-done1.ppm
+run 7 1
+run 190 0
+shot reborn-done2.ppm
+run 7 2
+run 190 0
+shot reborn-done3.ppm
+run 7 1
+run 190 0
+shot reborn-list-again.ppm
+run 7 32
+run 130 0
+shot twister-candidate.ppm
+run 7 1
+run 1100 0
+shot twister-prompt.ppm
+run 7 2
+run 190 0
+run 7 2
+run 190 0
+shot reborn-exit-prompt.ppm
+run 7 1
+run 950 0
+shot reborn-return.ppm
+run 7 1
+run 230 0
+shot reborn-return2.ppm
+run 7 2
+run 190 0
+shot re-exit.ppm
+run 7 1
+run 950 0
+inspect
+shot re-result.ppm
+run 7 1
+run 950 0
+inspect
+run 1 0
+shot re-result2.ppm
+run 7 1
+run 1000 0
+inspect
+shot settled.ppm
+ram settled.ram
+flush output.sav
