@@ -1,0 +1,195 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+run 161 32
+run 23 160
+run 69 128
+run 207 32
+run 23 160
+run 23 128
+run 23 144
+run 46 128
+run 8 128
+run 8 64
+run 200 128
+run 520 0
+shot del-cross1.ppm
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+run 90 128
+run 18 0
+run 105 32
+run 18 0
+shot del-cross2.ppm
+run 115 128
+run 18 0
+shot route0.ppm
+run 420 16
+run 200 0
+shot route1.ppm
+run 1 0
+run 380 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 750 0
+run 107 16
+run 18 0
+shot r2.ppm
+run 210 64
+run 18 0
+run 220 16
+run 18 0
+run 190 64
+run 520 0
+shot r3.ppm
+run 1 0
+shot r4.ppm
+run 15 128
+run 18 0
+run 47 16
+run 18 0
+shot r5.ppm
+run 180 144
+run 120 0
+run 120 64
+run 160 0
+shot arrival.ppm
+run 260 0
+run 7 32
+run 65 0
+run 7 128
+run 75 0
+run 7 1
+run 850 0
+shot r6.ppm
+run 120 64
+run 160 0
+shot town-entry.ppm
+run 180 16
+run 152 144
+run 155 64
+run 290 0
+run 7 1024
+run 150 0
+shot field-name.ppm
+run 7 2
+run 80 0
+run 180 64
+run 200 16
+run 220 0
+shot bazaar.ppm
+run 38 128
+run 50 0
+run 150 16
+run 100 0
+shot otherstairs.ppm
+run 20 64
+run 50 0
+run 90 16
+run 100 0
+shot otherstairs2.ppm
+run 125 16
+run 85 0
+shot sideplaza.ppm
+run 72 128
+run 90 0
+shot sideturn.ppm
+run 22 32
+run 50 0
+run 82 128
+run 85 0
+shot manorpath.ppm
+run 100 16
+run 105 0
+shot manordoor.ppm
+run 18 128
+run 44 0
+run 78 16
+run 100 0
+shot manorinside.ppm
+run 100 16
+run 85 0
+shot man1.ppm
+run 90 128
+run 95 0
+shot man2.ppm
+run 18 32
+run 55 0
+run 7 1
+run 180 0
+shot rajifirst.ppm
+run 7 1
+run 180 0
+shot rajiline2.ppm
+run 7 1
+run 180 0
+shot rajiline3.ppm
+run 7 1
+run 180 0
+shot rajiline4.ppm
+run 7 1
+run 180 0
+shot rajiline5.ppm
+run 7 1
+run 180 0
+shot rajiline6.ppm
+run 7 1
+run 180 0
+shot rajiline7.ppm
+run 7 1
+run 180 0
+shot rajiline8.ppm
+run 7 1
+run 180 0
+shot rajiline9.ppm
+run 7 1
+run 180 0
+shot rajiline10.ppm
+run 7 1
+run 180 0
+shot rajiline11.ppm
+run 7 1
+run 180 0
+shot rajiline12.ppm
+run 7 1
+run 180 0
+shot rajiline13.ppm
+run 7 1
+run 180 0
+shot raji14.ppm
+run 7 1
+run 180 0
+shot raji15.ppm
+run 7 1
+run 180 0
+shot raji16.ppm
+run 7 1
+run 165 0
+shot raji17.ppm
+run 7 1024
+run 180 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+shot saveconfirm.ppm
+run 7 1
+run 775 0
+shot saved.ppm
+inspect
+flush legendz.sav
+inspect
