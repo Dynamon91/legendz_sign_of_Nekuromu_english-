@@ -1,0 +1,610 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot init.ppm
+run 185 16
+run 18 0
+shot north.ppm
+run 130 144
+run 18 0
+shot p2.ppm
+run 165 16
+run 18 0
+shot p3.ppm
+run 85 144
+run 18 0
+shot p4.ppm
+run 155 16
+run 18 0
+shot p5.ppm
+run 125 144
+run 18 0
+shot p6.ppm
+run 100 80
+run 18 0
+shot p7.ppm
+run 64 16
+run 18 0
+shot p8.ppm
+run 7 1
+run 240 0
+shot p9.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 88 32
+run 18 0
+shot back.ppm
+run 8 2
+run 125 0
+run 83 32
+run 40 0
+shot back2.ppm
+run 8 1
+run 24 0
+shot d1.ppm
+run 8 1
+run 24 0
+shot d2.ppm
+run 8 1
+run 24 0
+shot d3.ppm
+run 150 0
+shot back3.ppm
+run 95 32
+run 18 0
+shot back4.ppm
+run 100 0
+shot back5.ppm
+run 125 128
+run 26 0
+shot further.ppm
+run 65 16
+run 18 0
+shot temple1.ppm
+run 8 1
+run 190 0
+shot temple2.ppm
+run 24 144
+run 25 0
+shot temple3.ppm
+run 48 32
+run 18 0
+shot t_down.ppm
+run 42 128
+run 18 0
+shot t_right.ppm
+run 48 64
+run 18 0
+shot t_left.ppm
+run 65 80
+run 45 0
+shot t_inside.ppm
+run 42 32
+run 18 0
+run 70 64
+run 18 0
+shot t_aligned.ppm
+run 85 16
+run 90 0
+shot t_enter.ppm
+run 70 96
+run 18 0
+shot t_downleft.ppm
+run 75 64
+run 18 0
+shot t_backleft.ppm
+run 48 144
+run 18 0
+shot t_diag.ppm
+run 23 128
+run 18 0
+shot t_al.ppm
+run 74 16
+run 100 0
+shot t_door.ppm
+run 48 32
+run 125 0
+run 92 64
+run 18 0
+shot t_west.ppm
+run 145 16
+run 60 0
+shot t_nw.ppm
+run 12 64
+run 18 0
+run 120 32
+run 90 0
+shot outside.ppm
+run 100 64
+run 30 0
+shot west.ppm
+run 180 16
+run 60 0
+shot northwest.ppm
+run 85 16
+run 70 0
+shot beyond.ppm
+run 95 32
+run 18 0
+shot t_s.ppm
+run 125 64
+run 80 0
+shot t_sw.ppm
+run 48 128
+run 18 0
+shot stairline.ppm
+run 120 32
+run 65 0
+shot marketreturn.ppm
+run 37 64
+run 18 0
+run 105 32
+run 60 0
+shot m_r.ppm
+run 220 32
+run 18 0
+shot search1.ppm
+run 160 128
+run 30 0
+shot search2.ppm
+run 150 128
+run 18 0
+shot search3.ppm
+run 190 96
+run 18 0
+shot search4.ppm
+run 37 32
+run 18 0
+shot roadalign.ppm
+run 155 128
+run 60 0
+shot roadfar.ppm
+run 65 32
+run 18 0
+shot roadmid.ppm
+run 170 128
+run 120 0
+shot templenew.ppm
+run 48 32
+run 18 0
+shot roadmid2.ppm
+run 170 128
+run 120 0
+shot interior.ppm
+run 64 64
+run 190 0
+shot cityback.ppm
+run 155 64
+run 18 0
+shot cityroad.ppm
+run 8 1
+run 125 0
+shot citya.ppm
+run 80 80
+run 125 0
+shot cityul.ppm
+run 38 128
+run 18 0
+shot away.ppm
+run 80 64
+run 65 0
+shot reenter.ppm
+run 220 64
+run 18 0
+shot gleft.ppm
+run 155 64
+run 65 0
+shot m2.ppm
+run 65 80
+run 18 0
+shot g2.ppm
+run 140 64
+run 18 0
+shot g3.ppm
+run 25 16
+run 18 0
+run 80 64
+run 80 0
+shot backmarket.ppm
+run 55 144
+run 18 0
+shot g4.ppm
+run 95 64
+run 100 0
+shot g5.ppm
+run 13 32
+run 18 0
+run 130 64
+run 75 0
+shot g6.ppm
+run 32 128
+run 18 0
+run 24 32
+run 18 0
+run 170 64
+run 80 0
+shot g7.ppm
+run 12 16
+run 18 0
+shot g8.ppm
+run 150 64
+run 95 0
+shot g9.ppm
+run 48 128
+run 18 0
+run 19 16
+run 18 0
+shot g10.ppm
+run 155 64
+run 95 0
+shot g11.ppm
+run 32 80
+run 18 0
+shot g12.ppm
+run 80 64
+run 80 0
+shot g13.ppm
+run 13 16
+run 18 0
+run 105 64
+run 110 0
+shot g14.ppm
+run 37 16
+run 18 0
+shot g15.ppm
+run 85 64
+run 90 0
+shot g16.ppm
+run 102 64
+run 18 0
+shot m_center0.ppm
+run 125 16
+run 18 0
+shot m_center1.ppm
+run 42 128
+run 18 0
+shot mc2.ppm
+run 95 16
+run 18 0
+shot mc3.ppm
+run 145 64
+run 70 0
+shot mcstairs.ppm
+run 145 64
+run 18 0
+shot mcnew.ppm
+run 42 16
+run 18 0
+run 200 64
+run 60 0
+shot mcnew2.ppm
+run 95 16
+run 18 0
+shot mcnew3.ppm
+run 150 0
+shot mcnew4.ppm
+run 125 16
+run 18 0
+shot mcnew5.ppm
+run 117 64
+run 18 0
+shot beforemia.ppm
+run 8 1
+run 230 0
+shot talkmia.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 38 32
+run 18 0
+run 119 64
+run 18 0
+shot reach_mia.ppm
+run 64 16
+run 18 0
+shot before_audience.ppm
+run 39 80
+run 18 0
+shot before_audience2.ppm
+run 8 1
+run 240 0
+shot audience.ppm
+run 89 144
+run 18 0
+shot near_mia.ppm
+run 13 96
+run 18 0
+run 8 1
+run 235 0
+shot mia_start.ppm
+run 14 128
+run 18 0
+run 8 1
+run 235 0
+shot mia_actual.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 54 32
+run 18 0
+run 46 128
+run 18 0
+shot below_leila.ppm
+run 48 16
+run 18 0
+run 8 1
+run 230 0
+shot leila_try.ppm
+run 7 1
+run 125 0
+shot priest0.ppm
+run 7 1
+run 125 0
+shot priest1.ppm
+run 7 1
+run 125 0
+shot priest2.ppm
+run 7 1
+run 125 0
+shot priest3.ppm
+run 7 1
+run 125 0
+shot priest4.ppm
+run 7 1
+run 125 0
+shot priest5.ppm
+run 7 1
+run 125 0
+shot priest6.ppm
+run 7 1
+run 125 0
+shot priest7.ppm
+run 7 1
+run 125 0
+shot priest8.ppm
+run 7 1
+run 125 0
+shot priest9.ppm
+run 7 1
+run 125 0
+shot priest10.ppm
+run 7 1
+run 125 0
+shot priest11.ppm
+run 7 1
+run 125 0
+shot priest12.ppm
+run 7 1
+run 125 0
+shot priest13.ppm
+run 7 1
+run 125 0
+shot priest14.ppm
+run 7 1
+run 125 0
+run 32 32
+run 18 0
+shot leila_align.ppm
+run 45 128
+run 18 0
+shot leila_at.ppm
+run 8 1
+run 235 0
+shot leila_a.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 62 64
+run 18 0
+shot lmove1.ppm
+run 67 32
+run 18 0
+shot lmove2.ppm
+run 85 128
+run 18 0
+shot lmove3.ppm
+run 37 80
+run 18 0
+shot lmove4.ppm
+run 8 1
+run 235 0
+shot ldialogue.ppm
+run 37 16
+run 18 0
+shot lmove5.ppm
+run 8 1
+run 235 0
+shot ldialogue2.ppm
+run 42 128
+run 18 0
+shot lmove6.ppm
+run 8 1
+run 235 0
+shot ldialogue3.ppm
+run 7 1
+run 125 0
+run 7 1
+run 125 0
+run 40 32
+run 18 0
+run 46 128
+run 18 0
+shot lmove7.ppm
+run 36 16
+run 18 0
+shot lmove8.ppm
+run 8 1
+run 235 0
+shot ldialogue4.ppm
+run 42 32
+run 18 0
+shot lmove9.ppm
+run 8 1
+run 235 0
+shot ldialogue5.ppm
+run 23 64
+run 18 0
+shot lmove10.ppm
+run 8 1
+run 235 0
+shot leila_scene.ppm
+run 14 80
+run 18 0
+run 8 1
+run 235 0
+shot leila_scene2.ppm
+run 14 16
+run 18 0
+run 8 1
+run 235 0
+shot leila_scene3.ppm
+run 7 1
+run 156 0
+shot scene0.ppm
+run 7 1
+run 156 0
+shot scene1.ppm
+run 7 1
+run 156 0
+shot scene2.ppm
+run 7 1
+run 156 0
+shot scene3.ppm
+run 7 1
+run 156 0
+shot scene4.ppm
+run 7 1
+run 156 0
+shot scene5.ppm
+run 7 1
+run 156 0
+shot scene6.ppm
+run 7 1
+run 156 0
+shot scene7.ppm
+run 7 1
+run 156 0
+shot scene8.ppm
+run 7 1
+run 156 0
+shot scene9.ppm
+run 7 1
+run 156 0
+shot scene10.ppm
+run 7 1
+run 156 0
+shot scene11.ppm
+run 7 1
+run 156 0
+shot scene12.ppm
+run 7 1
+run 156 0
+shot scene13.ppm
+run 7 1
+run 156 0
+shot scene14.ppm
+run 7 1
+run 156 0
+shot scene15.ppm
+run 7 1
+run 156 0
+shot scene16.ppm
+run 7 1
+run 156 0
+shot scene17.ppm
+run 7 1
+run 156 0
+shot scene18.ppm
+run 7 1
+run 156 0
+shot scene19.ppm
+run 7 1
+run 156 0
+shot scene20.ppm
+run 7 1
+run 156 0
+shot scene21.ppm
+run 7 1
+run 156 0
+shot scene22.ppm
+run 7 1
+run 156 0
+shot scene23.ppm
+run 7 1
+run 156 0
+shot scene24.ppm
+run 7 1
+run 156 0
+shot scene25.ppm
+run 7 1
+run 156 0
+shot scene26.ppm
+run 7 1
+run 156 0
+shot scene27.ppm
+run 7 1
+run 156 0
+shot scene28.ppm
+run 7 1
+run 156 0
+shot scene29.ppm
+run 7 1
+run 156 0
+shot scene30.ppm
+run 7 1
+run 156 0
+shot scene31.ppm
+run 7 1
+run 156 0
+shot scene32.ppm
+run 7 1
+run 156 0
+shot scene33.ppm
+run 7 1
+run 156 0
+shot scene34.ppm
+run 7 1
+run 156 0
+shot scene35.ppm
+run 7 1
+run 156 0
+shot scene36.ppm
+run 7 1
+run 156 0
+shot scene37.ppm
+run 7 1
+run 156 0
+shot scene38.ppm
+run 10 1024
+run 220 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot temple-saved.ppm
+inspect
+flush marinova-temple-native.sav
