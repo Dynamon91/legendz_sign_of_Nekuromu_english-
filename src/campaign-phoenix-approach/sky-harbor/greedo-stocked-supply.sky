@@ -1,0 +1,666 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot muspel-reopened.ppm
+run 45 64
+run 90 0
+run 10 16
+run 50 0
+run 7 1
+run 190 0
+shot mus-intro1.ppm
+run 7 1
+run 190 0
+shot mus-intro2.ppm
+run 7 1
+run 190 0
+shot mus-intro3.ppm
+run 7 1
+run 190 0
+shot mus-intro4.ppm
+run 7 1
+run 190 0
+shot mus-intro5.ppm
+run 24 64
+run 18 0
+shot mus-adj.ppm
+run 7 1
+run 260 0
+shot mus-talk.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot greedo-ready.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1100 0
+run 7 1
+run 145 0
+run 7 1
+run 1100 0
+run 7 1
+run 145 0
+run 7 1
+run 1100 0
+run 7 1
+run 145 0
+run 7 1
+run 1100 0
+run 7 1
+run 145 0
+run 7 1
+run 1100 0
+run 7 1
+run 145 0
+run 7 1
+run 1100 0
+run 7 1
+run 145 0
+run 7 1
+run 1100 0
+run 7 1
+run 145 0
+run 7 1
+run 1100 0
+shot result.ppm
+run 7 1
+run 190 0
+run 7 1
+run 180 0
+run 7 1
+run 180 0
+run 7 1
+run 200 0
+shot oasis1.ppm
+run 190 32
+run 18 0
+shot prep1.ppm
+run 650 0
+shot prep-battle.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1200 0
+shot sal1.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1200 0
+shot sal2.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1200 0
+shot sal3.ppm
+run 7 1
+run 190 0
+run 150 96
+run 18 0
+run 180 32
+run 18 0
+shot prep2.ppm
+run 80 128
+run 18 0
+run 195 32
+run 18 0
+shot prep3.ppm
+run 95 32
+run 18 0
+run 130 96
+run 18 0
+shot prep4.ppm
+run 49 32
+run 18 0
+run 150 128
+run 18 0
+shot prep5.ppm
+run 600 0
+run 7 1
+run 145 0
+run 7 1
+run 1200 0
+shot hell1.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1200 0
+shot hell2.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1200 0
+shot hell3.ppm
+run 12 32
+run 18 0
+run 125 128
+run 70 0
+shot mine1.ppm
+run 35 32
+run 18 0
+run 125 128
+run 50 0
+shot mine2.ppm
+run 80 0
+run 190 16
+run 18 0
+run 190 144
+run 18 0
+shot mine3.ppm
+run 190 16
+run 18 0
+run 190 64
+run 18 0
+shot mine4.ppm
+run 190 80
+run 18 0
+run 190 64
+run 18 0
+shot mine5.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 550 0
+run 175 80
+run 18 0
+run 190 64
+run 18 0
+shot mine6.ppm
+run 100 128
+run 18 0
+run 95 16
+run 18 0
+shot mine7.ppm
+run 64 160
+run 18 0
+run 150 32
+run 18 0
+shot mine8.ppm
+run 70 96
+run 18 0
+shot mine9.ppm
+run 90 32
+run 18 0
+shot mine10.ppm
+run 105 160
+run 18 0
+run 145 128
+run 18 0
+run 140 144
+run 18 0
+shot mine11.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 550 0
+run 105 160
+run 18 0
+run 145 128
+run 18 0
+run 140 144
+run 18 0
+shot mine12.ppm
+run 190 16
+run 18 0
+shot mine13.ppm
+run 190 64
+run 18 0
+shot mine14.ppm
+run 190 80
+run 18 0
+run 190 64
+run 18 0
+shot mine15.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 550 0
+run 175 80
+run 18 0
+run 190 64
+run 18 0
+shot mine16.ppm
+run 145 128
+run 18 0
+run 140 144
+run 18 0
+run 190 16
+run 18 0
+shot mine17.ppm
+run 25 32
+run 18 0
+run 70 96
+run 18 0
+run 105 160
+run 18 0
+shot mine18.ppm
+run 40 128
+run 18 0
+run 130 32
+run 18 0
+shot mine19.ppm
+run 550 0
+run 7 1
+run 145 0
+run 7 1
+run 1200 0
+shot wisp1.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1200 0
+shot wisp2.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1200 0
+shot wisp3.ppm
+run 650 0
+shot wisp-reward.ppm
+run 55 160
+run 18 0
+run 90 32
+run 18 0
+run 65 96
+run 18 0
+shot mine20.ppm
+run 48 32
+run 18 0
+run 105 160
+run 18 0
+run 145 128
+run 18 0
+run 140 144
+run 18 0
+run 190 16
+run 18 0
+shot mine21.ppm
+run 75 64
+run 18 0
+run 190 80
+run 18 0
+shot mine22.ppm
+run 23 64
+run 18 0
+run 150 80
+run 18 0
+shot mine23.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 550 0
+run 23 64
+run 18 0
+run 150 80
+run 18 0
+shot mine24.ppm
+run 35 0
+shot mine25.ppm
+run 190 64
+run 75 0
+run 145 128
+run 18 0
+run 140 144
+run 18 0
+run 190 16
+run 18 0
+run 190 144
+run 18 0
+shot mine26.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 550 0
+shot mine27.ppm
+run 42 144
+run 18 0
+shot vialseek1.ppm
+run 16 96
+run 18 0
+run 150 32
+run 18 0
+shot vialseek2.ppm
+run 90 32
+run 18 0
+shot vialseek3.ppm
+run 75 32
+run 130 0
+shot vialseek4.ppm
+run 75 160
+run 18 0
+run 105 160
+run 18 0
+shot vialseek5.ppm
+run 125 32
+run 18 0
+run 150 32
+run 18 0
+shot vialseek6.ppm
+run 60 80
+run 18 0
+shot vialseek7.ppm
+run 80 144
+run 18 0
+run 75 16
+run 18 0
+shot vialseek8.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 550 0
+run 90 144
+run 18 0
+run 90 16
+run 18 0
+shot vialseek9.ppm
+run 25 0
+shot vialseek10.ppm
+run 95 144
+run 18 0
+shot vialseek11.ppm
+run 100 128
+run 18 0
+shot vialseek12.ppm
+run 60 160
+run 18 0
+run 75 128
+run 18 0
+shot vialseek13.ppm
+run 70 32
+run 18 0
+run 75 128
+run 18 0
+shot vialseek14.ppm
+run 80 16
+run 18 0
+shot vialseek15.ppm
+run 70 80
+run 18 0
+run 90 16
+run 18 0
+shot vialseek16.ppm
+run 35 96
+run 18 0
+run 70 64
+run 18 0
+shot vialseek17.ppm
+run 25 32
+run 18 0
+run 52 64
+run 18 0
+shot vialseek18.ppm
+run 42 16
+run 18 0
+shot vialseek19.ppm
+run 55 64
+run 18 0
+shot vialseek20.ppm
+run 12 32
+run 18 0
+run 56 80
+run 18 0
+shot vialseek21.ppm
+run 650 0
+run 7 32
+run 50 0
+run 7 128
+run 50 0
+run 7 1
+run 550 0
+run 60 64
+run 18 0
+shot vialseek22.ppm
+run 25 144
+run 18 0
+run 160 16
+run 18 0
+shot vialseek23.ppm
+run 16 64
+run 18 0
+run 150 16
+run 18 0
+shot vialseek24.ppm
+run 105 64
+run 18 0
+run 145 16
+run 18 0
+shot vialseek25.ppm
+run 85 16
+run 18 0
+shot vialseek26.ppm
+run 75 64
+run 18 0
+run 100 16
+run 18 0
+shot vialseek27.ppm
+run 190 128
+run 18 0
+shot vialseek28.ppm
+run 113 144
+run 18 0
+shot vialseek29.ppm
+run 25 160
+run 18 0
+run 110 32
+run 18 0
+shot vialseek30.ppm
+run 25 96
+run 18 0
+run 24 128
+run 18 0
+shot vialseek31.ppm
+run 105 32
+run 18 0
+shot vialseek32.ppm
+run 650 0
+run 7 1
+run 145 0
+run 7 1
+run 1200 0
+shot wisp2-1.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1200 0
+shot wisp2-2.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1200 0
+shot wisp2-3.ppm
+run 7 1
+run 190 0
+run 115 32
+run 18 0
+shot vialseek33.ppm
+run 60 32
+run 35 0
+shot vialseek34.ppm
+run 50 160
+run 18 0
+shot vialseek35.ppm
+run 150 32
+run 18 0
+shot vialseek36.ppm
+run 75 96
+run 18 0
+shot vialseek37.ppm
+run 115 32
+run 18 0
+shot vialseek38.ppm
+run 25 160
+run 18 0
+shot vialseek39.ppm
+run 12 32
+run 18 0
+run 7 1
+run 320 0
+shot vial-acquired.ppm
+run 7 1
+run 190 0
+run 10 1024
+run 220 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot vial-saved.ppm
+inspect
+flush legendz.sav
+inspect
+run 7 1
+run 190 0
+run 40 32
+run 18 0
+run 47 96
+run 18 0
+run 70 16
+run 18 0
+shot second1.ppm
+run 7 2
+run 125 0
+run 40 32
+run 18 0
+run 47 96
+run 18 0
+run 70 16
+run 18 0
+shot second2.ppm
+run 60 16
+run 18 0
+shot second3.ppm
+run 35 80
+run 18 0
+run 90 64
+run 18 0
+shot second4.ppm
+run 7 1
+run 310 0
+shot second-item.ppm
+run 7 1
+run 190 0
+run 43 128
+run 18 0
+run 135 16
+run 18 0
+shot vialexit1.ppm
+run 95 16
+run 18 0
+run 150 16
+run 18 0
+shot vialexit2.ppm
+run 650 0
+run 7 1
+run 145 0
+run 7 1
+run 1200 0
+shot ifrit1.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1200 0
+shot ifrit2.ppm
+run 7 1
+run 145 0
+run 7 1
+run 1200 0
+shot ifrit3.ppm
+run 7 1024
+run 220 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+run 7 32
+run 50 0
+shot vial-2-items.ppm
+run 7 2
+run 140 0
+run 7 32
+run 50 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot vial-stock-save.ppm
+inspect
+flush legendz.sav
+inspect

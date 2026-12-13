@@ -17,4 +17,12 @@ SkyEmu v4 core `36771a16bfde7eb5c1c0315877b5e465e6f38858`, UTC epoch `1797113400
 - [Cold Continue check](greedo-vial-cold.sky): begins from native output `07331d94861020ca38bcf8c534eba5d885eff9c582b5755c71ceb6c5f2ce1062` and checks Lv11 and the Vial. The file remains byte-identical.
 - This backup contains documentation, screenshots, and controller inputs only.
 
+## Additional recovery items
+
+- ✅ Opened the nearby upper west chest for **Aroma Dew**, then defeated a mine Ifrit through native Flood and earned **Dew Vial**. Both items and the unused Mystic Vial survived cold Continue at (176,112), with Lv11 and the original 288 Doll XP.
+- The Dew Vial's English Items help says it restores **60% HP to one Legendz**. The battle pickup line still shows a Japanese name for this drop; no text change is included here.
+- [Complete stocked route](greedo-stocked-supply.sky) from the same original Muspel-room anchor includes both native saves. A [fresh Continue](greedo-stocked-cold.sky) checked the newer, unmodified 131,072-byte output: `85bbf6fdd821722b9127b3326046820c6973b2697dd3126c5bf0565303990010`. Upper bank unchanged again.
+
+![Native unlock and the cold inventory](../../preview/greedo-stocked-native.png)
+
 **Next milestone step:** Bring the improved loadout back to Muspel and win the two original boss encounters.
