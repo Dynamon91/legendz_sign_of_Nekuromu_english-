@@ -1,0 +1,120 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot cold-quest.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot report8.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot report18.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot report30.ppm
+inspect
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot report38.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot report43.ppm
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot report48.ppm
+inspect
+run 7 1
+run 190 0
+run 7 1
+run 190 0
+shot post-surf.ppm
+inspect
+flush claimed.sav

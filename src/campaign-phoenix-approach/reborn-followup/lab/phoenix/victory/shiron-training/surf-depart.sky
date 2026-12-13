@@ -1,0 +1,93 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+run 8 1024
+run 180 0
+run 8 16
+run 70 0
+shot menu.ppm
+run 8 1
+run 190 0
+shot auto.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot area.ppm
+run 8 1
+run 190 0
+shot area2.ppm
+run 8 1
+run 190 0
+shot area3.ppm
+run 350 0
+shot area4.ppm
+run 8 1
+run 190 0
+shot target.ppm
+run 8 128
+run 70 0
+shot target2.ppm
+run 27 80
+run 18 0
+shot map-nw.ppm
+run 34 64
+run 18 0
+shot map-w.ppm
+run 37 16
+run 18 0
+shot map-n.ppm
+run 61 128
+run 18 0
+run 38 32
+run 18 0
+shot right-marker.ppm
+run 8 1
+run 190 0
+shot surf-go.ppm
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot surf-confirm.ppm
+run 8 1
+run 1400 0
+shot surf-depart.ppm
+inspect
+run 8 1
+run 190 0
+shot no-item.ppm
+run 8 1
+run 400 0
+shot departing.ppm
+inspect
+run 7 32
+run 85 0
+run 7 128
+run 85 0
+shot xp-tip.ppm
+run 8 1
+run 190 0
+shot surf-step1.ppm
+run 8 1
+run 190 0
+shot surf-step2.ppm
+run 8 1
+run 190 0
+shot surf-step3.ppm
+run 8 1
+run 370 0
+shot surf-step4.ppm
+inspect
+run 650 0
+shot surf-active.ppm
+inspect
+flush depart.sav

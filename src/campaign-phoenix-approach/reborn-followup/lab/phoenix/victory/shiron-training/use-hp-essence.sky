@@ -1,0 +1,53 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+run 8 1024
+run 180 0
+run 8 32
+run 70 0
+run 8 1
+run 190 0
+run 8 32
+run 45 0
+run 8 32
+run 45 0
+run 8 32
+run 45 0
+run 8 32
+run 45 0
+run 8 32
+run 45 0
+run 8 32
+run 45 0
+run 8 32
+run 45 0
+run 8 32
+run 45 0
+run 8 32
+run 45 0
+shot essence-help.ppm
+run 8 1
+run 190 0
+shot essence-target.ppm
+run 8 1
+run 190 0
+shot essence-pick.ppm
+run 8 1
+run 190 0
+shot essence-used.ppm
+run 8 2
+run 190 0
+run 8 32
+run 70 0
+shot save-choice.ppm
+run 8 1
+run 190 0
+run 8 1
+run 775 0
+shot essence-saved.ppm
+inspect
+flush essence.sav

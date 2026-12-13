@@ -1,0 +1,21 @@
+# Twin Peaks: repeatable native training test
+[████░░░░░░] **4/10 verified project milestones**
+
+From the current upper-ridge save, Ally took the [Surf Tor Auto-Quest](surf-tor.png) with the [XP tip](xp-tip.png) and no item. The report's exploration objective failed, but the game still awarded [207 XP](surf-207.png) and did not award an item. Ally [cold-continued at level 15](level-15.png) on the same [upper ridge](cold-ridge.png), with no active quest for a second payout. The complete result stayed byte-identical across the verification restart. Departure and claim appended the expected quest records; the original Soul Doll record was byte-identical. No boss attempt, Fire Crystals spent, or campaign reroute.
+
+Reproduce with stock SkyEmu v4 and the exact pinned campaign ROM SHA-256 `3790568d5ed8c6ae8e3c31db24451a2c663ec88e2a38d8dd5ed670159d990653`. The test uses a fixed UTC cartridge RTC at departure, then a later RTC for the independent return, without editing save data or bypassing the game's timer. Run `surf-depart.sky` at epoch 1797113400 from the equipped Shiron prep battery (07a95def8f9b0f8f5e6cd26ebbdccf4792510df4bc9d83c953404eb91ee09188). Its native departure result is `4101f7c336a33ca1a320f4b19930c88de9571f8a6ead2e91faf553e84963ba35`. Use that result for `surf-claim.sky` at epoch 1797114300. Then use `surf-cold.sky` with the native claim result `ca49f993c447702bab67c568557b35eff1438b81100addba90d82b3818d6a937` at that same return epoch. Both bosses remain open. No ROMs, batteries, states, or release patch updates.
+
+**Next milestone step:** Build a sustainable level and Fire EP reserve, then clear the back-to-back Shiron and Harpy encounter.
+
+## Second independent quest preserved
+The same Ally returned to Surf Tor with the XP tip. The second report again failed the exploration objective and awarded no item, but paid [197 XP](surf-197.png) and the next cold run showed [level 16](level-16.png). Combined visible rewards: **404 XP**, with no duplicate claim and both original Fire Crystals still available. New departure and reward records were appended, without overwriting the first reward or the original Doll record. The complete save was unchanged across this cold restart.
+
+Run `surf-repeat-depart.sky` at UTC epoch 1797114300 from the first claimed result (ca49f993…). It uses the retained Surf Tor map selection. It produces `119626d0ffb878489e46dbda6f25c6ebfe4eccb0cac3a5d3f51508e5f272dc56`. Run `surf-repeat-claim.sky` with that result at epoch 1797115200; the new battery is `7b7d0a08a2a8d52df7f6dc316a619a31a42f086aec5b26849ff8d696f163858c`. Cold verify with `surf-cold.sky` at that same return epoch. Same game and story state; both boss victories open.
+
+## Permanent HP gain verified
+Used the Phoenix reward HP Essence through the [ordinary Items menu](essence-description.png). Two independent cold Details screens show [922 max HP before](hp-before.png) and [966 max HP after](hp-after.png), a **44 HP** increase at the same level and XP. The upper bank was unchanged; no Fire Crystals were spent. The full 128 KiB result (362eff4f2bf5ac481b2726f9158b5c59f405b5315947b5c70c999d2a7414388f) was unchanged by a cold load. Run `use-hp-essence.sky` from the exact second claim at epoch 1797115200, then `check-ally-stats.sky` separately from either side of the change to see the matched Details screens.
+
+## Third independent quest and Level 17
+Repeating the same return flow after using the Essence raised native XP from 2,123 to 2,320. The [cold Details screen](level-17.png) shows **level 17 and 1,008 max HP**, with no pending quest. The hint [says to pack the Pearl](pearl-clue.png); the XP-only tests didn't pack any quest item. Total gain across the three reports: **601 XP**, with no edits to stats or campaign flags. The original Soul Doll record remained identical and the final battery remained byte-identical across its cold verification.
+
+Use the same repeat departure and claim tapes, from the HP Essence result (362eff4f…) at epoch 1797115200 and then from the new departure (63c6ca8baf5b0946093d52e761a9860ea73393ab198de01586fb55e9da5f8739) at epoch 1797116100. Cold inspect the final 128 KiB result `a7153bbb7037ab5c3b24bea0d5cba7a013e9d8d54d4b2d46b36f55bbccdfe92b` using `check-ally-stats.sky` at epoch 1797116100.
