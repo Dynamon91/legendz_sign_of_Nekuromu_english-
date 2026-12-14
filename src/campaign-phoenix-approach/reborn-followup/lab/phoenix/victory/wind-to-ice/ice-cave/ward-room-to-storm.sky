@@ -1,0 +1,69 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+run 86 64
+run 16 0
+run 70 32
+run 140 0
+run 135 80
+run 18 0
+shot first-nw.png
+run 89 16
+run 160 0
+shot dew-main.png
+run 117 144
+run 18 0
+shot dew-right.png
+run 64 16
+run 18 0
+shot dew-middle.png
+run 92 128
+run 18 0
+shot dew-door.png
+run 50 16
+run 150 0
+shot onward.png
+run 64 16
+run 18 0
+shot room4-mid.png
+run 136 128
+run 18 0
+shot room4-east.png
+run 1300 0
+run 8 32
+run 35 0
+run 8 128
+run 35 0
+run 8 1
+run 1900 0
+run 35 160
+run 18 0
+shot room4-target.png
+run 155 0
+shot room5.png
+run 178 128
+run 18 0
+shot room5-mid.png
+run 48 144
+run 18 0
+run 52 16
+run 155 0
+shot room6.png
+run 118 144
+run 18 0
+shot boss-approach.png
+run 7 1024
+run 190 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot boss-saved.png

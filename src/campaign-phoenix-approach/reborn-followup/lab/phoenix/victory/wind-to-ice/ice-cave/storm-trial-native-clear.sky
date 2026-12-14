@@ -1,0 +1,464 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+shot serpent-cold.png
+run 42 128
+run 18 0
+run 8 1
+run 230 0
+shot serpent-story.png
+run 8 1
+run 190 0
+shot s0.png
+run 8 1
+run 190 0
+shot s1.png
+run 8 1
+run 190 0
+shot s2.png
+run 8 1
+run 190 0
+shot s3.png
+run 8 1
+run 190 0
+shot s4.png
+run 8 1
+run 190 0
+shot s5.png
+run 8 1
+run 190 0
+shot s6.png
+run 8 1
+run 190 0
+shot s7.png
+run 8 1
+run 190 0
+shot s8.png
+run 8 1
+run 190 0
+shot s9.png
+run 8 1
+run 190 0
+shot s10.png
+run 8 1
+run 190 0
+shot s11.png
+run 8 1
+run 190 0
+shot st0.png
+run 8 1
+run 190 0
+shot st1.png
+run 8 1
+run 190 0
+shot st2.png
+run 8 1
+run 190 0
+shot st3.png
+run 8 1
+run 190 0
+shot st4.png
+run 8 1
+run 190 0
+shot st5.png
+run 1200 0
+shot fight-or-trial.png
+run 8 32
+run 70 0
+run 8 1
+run 1680 0
+shot l1.png
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1700 0
+shot l2.png
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1700 0
+shot l3.png
+run 8 1
+run 190 0
+run 8 128
+run 70 0
+run 8 1
+run 1700 0
+shot lh.png
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1700 0
+shot l4.png
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1700 0
+shot l5.png
+run 8 32
+run 70 0
+run 8 1
+run 200 0
+shot levi-items.png
+run 8 32
+run 70 0
+run 8 32
+run 70 0
+run 8 32
+run 70 0
+run 8 32
+run 70 0
+run 8 32
+run 70 0
+shot levi-items2.png
+run 8 1
+run 1680 0
+shot levi-dew.png
+run 8 1
+run 190 0
+run 8 128
+run 70 0
+run 8 1
+run 1700 0
+shot ldance1.png
+run 8 1
+run 190 0
+run 8 128
+run 70 0
+run 8 1
+run 1700 0
+shot ldance2.png
+run 8 1
+run 190 0
+run 8 128
+run 70 0
+run 8 1
+run 1700 0
+shot ldance3.png
+run 800 0
+shot levi-check.png
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1700 0
+shot l6.png
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1700 0
+shot l7.png
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1700 0
+shot l8.png
+run 8 1
+run 190 0
+run 8 128
+run 70 0
+run 8 1
+run 1700 0
+shot lheal-next.png
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1700 0
+shot l9.png
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1700 0
+shot l10.png
+run 8 1
+run 190 0
+run 8 128
+run 70 0
+run 8 1
+run 1700 0
+shot at-edge-heal.png
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1700 0
+shot levi-final.png
+run 8 1
+run 190 0
+shot lv0.png
+run 8 1
+run 190 0
+shot lv1.png
+run 8 1
+run 190 0
+shot lv2.png
+run 8 1
+run 190 0
+shot lv3.png
+run 8 1
+run 190 0
+shot lv4.png
+run 8 1
+run 190 0
+shot lv5.png
+run 8 1
+run 190 0
+shot lv6.png
+run 8 1
+run 190 0
+shot lv7.png
+run 8 1
+run 190 0
+shot lv8.png
+run 8 1
+run 190 0
+shot lv9.png
+run 8 1
+run 190 0
+shot lv10.png
+run 8 1
+run 190 0
+shot lv11.png
+run 8 1
+run 190 0
+shot lv12.png
+run 8 1
+run 190 0
+shot thaw0.png
+run 8 1
+run 190 0
+shot thaw1.png
+run 8 1
+run 190 0
+shot thaw2.png
+run 8 1
+run 190 0
+shot thaw3.png
+run 8 1
+run 190 0
+shot thaw4.png
+run 8 1
+run 190 0
+shot thaw5.png
+run 8 1
+run 190 0
+shot thaw6.png
+run 8 1
+run 190 0
+shot thaw7.png
+run 8 1
+run 190 0
+shot thaw8.png
+run 8 1
+run 190 0
+shot thaw9.png
+run 8 1
+run 190 0
+shot thaw10.png
+run 8 1
+run 190 0
+shot thaw11.png
+run 8 1
+run 190 0
+shot thaw12.png
+run 8 1
+run 190 0
+shot thaw13.png
+run 8 1
+run 190 0
+shot thaw14.png
+run 8 1
+run 190 0
+shot after0.png
+run 8 1
+run 190 0
+shot after1.png
+run 8 1
+run 190 0
+shot after2.png
+run 8 1
+run 190 0
+shot after3.png
+run 8 1
+run 190 0
+shot after4.png
+run 8 1
+run 190 0
+shot after5.png
+run 8 1
+run 190 0
+shot after6.png
+run 8 1
+run 190 0
+shot after7.png
+run 8 1
+run 190 0
+shot after8.png
+run 8 1
+run 190 0
+shot after9.png
+run 8 1
+run 190 0
+shot meg0.png
+run 8 1
+run 190 0
+shot meg1.png
+run 8 1
+run 190 0
+shot meg2.png
+run 8 1
+run 190 0
+shot meg3.png
+run 8 1
+run 190 0
+shot meg4.png
+run 8 1
+run 190 0
+shot meg5.png
+run 8 1
+run 190 0
+shot meg6.png
+run 8 1
+run 190 0
+shot meg7.png
+run 8 1
+run 190 0
+shot meg8.png
+run 8 1
+run 190 0
+shot meg9.png
+run 8 1
+run 190 0
+shot meg10.png
+run 8 1
+run 190 0
+shot meg11.png
+run 8 1
+run 190 0
+shot meg12.png
+run 8 1
+run 190 0
+shot meg13.png
+run 8 1
+run 190 0
+shot meg14.png
+run 8 1
+run 190 0
+shot late0.png
+run 8 1
+run 190 0
+shot late1.png
+run 8 1
+run 190 0
+shot late2.png
+run 8 1
+run 190 0
+shot late3.png
+run 8 1
+run 190 0
+shot late4.png
+run 8 1
+run 190 0
+shot late5.png
+run 8 1
+run 190 0
+shot late6.png
+run 8 1
+run 190 0
+shot late7.png
+run 8 1
+run 190 0
+shot late8.png
+run 8 1
+run 190 0
+shot late9.png
+run 8 1
+run 190 0
+shot late10.png
+run 8 1
+run 190 0
+shot late11.png
+run 8 1
+run 190 0
+shot late12.png
+run 8 1
+run 190 0
+shot late13.png
+run 8 1
+run 190 0
+shot late14.png
+run 8 1
+run 190 0
+shot regroup0.png
+run 8 1
+run 190 0
+shot regroup1.png
+run 8 1
+run 190 0
+shot regroup2.png
+run 8 1
+run 190 0
+shot regroup3.png
+run 8 1
+run 190 0
+shot regroup4.png
+run 8 1
+run 190 0
+shot regroup5.png
+run 8 1
+run 190 0
+shot regroup6.png
+run 8 1
+run 190 0
+shot regroup7.png
+run 8 1
+run 190 0
+shot regroup8.png
+run 8 1
+run 190 0
+shot regroup9.png
+run 8 1
+run 190 0
+shot regroup10.png
+run 8 1
+run 190 0
+shot regroup11.png
+run 8 1
+run 190 0
+shot regroup12.png
+run 8 1
+run 190 0
+shot regroup13.png
+run 7 1024
+run 190 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot water-saved.png
