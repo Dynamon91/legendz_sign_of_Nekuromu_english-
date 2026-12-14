@@ -1,0 +1,26 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+run 64 32
+run 170 0
+run 64 96
+run 170 0
+run 64 64
+run 170 0
+run 48 128
+run 18 0
+run 48 96
+run 18 0
+run 64 32
+run 190 0
+run 64 16
+run 170 0
+run 23 32
+run 18 0
+run 64 16
+run 172 0
+shot ravine-proof.ppm
