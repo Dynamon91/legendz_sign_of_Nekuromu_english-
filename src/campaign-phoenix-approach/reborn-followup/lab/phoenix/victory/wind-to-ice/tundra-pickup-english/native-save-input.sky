@@ -1,0 +1,16 @@
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 7 1024
+run 190 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot saved.ppm
+inspect

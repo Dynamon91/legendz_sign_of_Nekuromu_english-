@@ -1,0 +1,14 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+run 90 32
+shot s1.ppm
+run 85 64
+shot s2.ppm
+run 8 1
+run 220 0
+shot quick-essence.ppm
