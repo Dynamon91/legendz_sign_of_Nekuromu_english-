@@ -1,0 +1,479 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+shot zeke-cold.png
+run 48 144
+run 18 0
+run 49 16
+run 18 0
+run 8 1
+run 220 0
+shot zeke-talk.png
+run 8 1
+run 190 0
+shot z0.png
+run 8 1
+run 190 0
+shot z1.png
+run 8 1
+run 190 0
+shot z2.png
+run 8 1
+run 190 0
+shot z3.png
+run 8 1
+run 190 0
+shot z4.png
+run 8 1
+run 190 0
+shot z5.png
+run 8 1
+run 190 0
+shot z6.png
+run 8 1
+run 190 0
+shot z7.png
+run 8 1
+run 190 0
+shot z8.png
+run 8 1
+run 190 0
+shot z9.png
+run 8 1
+run 190 0
+shot z10.png
+run 8 1
+run 190 0
+shot z11.png
+run 8 1
+run 190 0
+shot mid0.png
+run 8 1
+run 190 0
+shot mid1.png
+run 8 1
+run 190 0
+shot mid2.png
+run 8 1
+run 190 0
+shot mid3.png
+run 8 1
+run 190 0
+shot mid4.png
+run 8 1
+run 190 0
+shot mid5.png
+run 8 1
+run 190 0
+shot mid6.png
+run 8 1
+run 190 0
+shot mid7.png
+run 8 1
+run 190 0
+shot mid8.png
+run 8 1
+run 190 0
+shot mid9.png
+run 950 0
+shot rampart-fight.png
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1700 0
+shot m1.png
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1700 0
+shot m2.png
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1700 0
+shot m3.png
+run 8 1
+run 190 0
+run 8 128
+run 70 0
+run 8 1
+run 1700 0
+shot mh1.png
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1700 0
+shot m4.png
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1700 0
+shot m5.png
+run 8 1
+run 190 0
+run 8 128
+run 70 0
+run 8 1
+run 1700 0
+shot mh2.png
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1700 0
+shot m6.png
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1700 0
+shot m7.png
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1700 0
+shot i1.png
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1700 0
+shot i2.png
+run 8 1
+run 190 0
+run 8 128
+run 70 0
+run 8 1
+run 1700 0
+shot ih1.png
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1700 0
+shot i3.png
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1700 0
+shot i4.png
+run 8 1
+run 190 0
+run 8 128
+run 70 0
+run 8 1
+run 1700 0
+shot ih2.png
+run 8 1
+run 190 0
+run 8 32
+run 70 0
+run 8 1
+run 1700 0
+shot i5.png
+run 8 1
+run 190 0
+shot end0.png
+run 8 1
+run 190 0
+shot end1.png
+run 8 1
+run 190 0
+shot end2.png
+run 8 1
+run 190 0
+shot end3.png
+run 8 1
+run 190 0
+shot end4.png
+run 8 1
+run 190 0
+shot end5.png
+run 8 1
+run 190 0
+shot end6.png
+run 8 1
+run 190 0
+shot end7.png
+run 8 1
+run 190 0
+shot end8.png
+run 8 1
+run 190 0
+shot end9.png
+run 8 1
+run 190 0
+shot end10.png
+run 8 1
+run 190 0
+shot end11.png
+run 8 1
+run 190 0
+shot end12.png
+run 8 1
+run 190 0
+shot end13.png
+run 8 1
+run 190 0
+shot plot0.png
+run 8 1
+run 190 0
+shot plot1.png
+run 8 1
+run 190 0
+shot plot2.png
+run 8 1
+run 190 0
+shot plot3.png
+run 8 1
+run 190 0
+shot plot4.png
+run 8 1
+run 190 0
+shot plot5.png
+run 8 1
+run 190 0
+shot plot6.png
+run 8 1
+run 190 0
+shot plot7.png
+run 8 1
+run 190 0
+shot plot8.png
+run 8 1
+run 190 0
+shot plot9.png
+run 8 1
+run 190 0
+shot plot10.png
+run 8 1
+run 190 0
+shot plot11.png
+run 8 1
+run 190 0
+shot plot12.png
+run 8 1
+run 190 0
+shot plot13.png
+run 8 1
+run 190 0
+shot plot14.png
+run 8 1
+run 190 0
+shot plot15.png
+run 8 1
+run 190 0
+shot plotb0.png
+run 8 1
+run 190 0
+shot plotb1.png
+run 8 1
+run 190 0
+shot plotb2.png
+run 8 1
+run 190 0
+shot plotb3.png
+run 8 1
+run 190 0
+shot plotb4.png
+run 8 1
+run 190 0
+shot plotb5.png
+run 8 1
+run 190 0
+shot plotb6.png
+run 8 1
+run 190 0
+shot plotb7.png
+run 8 1
+run 190 0
+shot plotb8.png
+run 8 1
+run 190 0
+shot plotb9.png
+run 8 1
+run 190 0
+shot plotb10.png
+run 8 1
+run 190 0
+shot plotb11.png
+run 8 1
+run 190 0
+shot plotb12.png
+run 8 1
+run 190 0
+shot plotb13.png
+run 8 1
+run 190 0
+shot plotc0.png
+run 8 1
+run 190 0
+shot plotc1.png
+run 8 1
+run 190 0
+shot plotc2.png
+run 8 1
+run 190 0
+shot plotc3.png
+run 8 1
+run 190 0
+shot plotc4.png
+run 8 1
+run 190 0
+shot plotc5.png
+run 8 1
+run 190 0
+shot plotc6.png
+run 8 1
+run 190 0
+shot plotc7.png
+run 8 1
+run 190 0
+shot plotc8.png
+run 8 1
+run 190 0
+shot plotc9.png
+run 8 1
+run 190 0
+shot plotc10.png
+run 8 1
+run 190 0
+shot plotc11.png
+run 8 1
+run 190 0
+shot plotc12.png
+run 8 1
+run 190 0
+shot plotd0.png
+run 8 1
+run 190 0
+shot plotd1.png
+run 8 1
+run 190 0
+shot plotd2.png
+run 8 1
+run 190 0
+shot plotd3.png
+run 8 1
+run 190 0
+shot plotd4.png
+run 8 1
+run 190 0
+shot plotd5.png
+run 8 1
+run 190 0
+shot plotd6.png
+run 8 1
+run 190 0
+shot plotd7.png
+run 8 1
+run 190 0
+shot plotd8.png
+run 8 1
+run 190 0
+shot plotd9.png
+run 8 1
+run 190 0
+shot plotd10.png
+run 8 1
+run 190 0
+shot plotd11.png
+run 8 1
+run 190 0
+shot plotd12.png
+run 8 1
+run 190 0
+shot plote0.png
+run 8 1
+run 190 0
+shot plote1.png
+run 8 1
+run 190 0
+shot plote2.png
+run 8 1
+run 190 0
+shot plote3.png
+run 8 1
+run 190 0
+shot plote4.png
+run 8 1
+run 190 0
+shot plote5.png
+run 8 1
+run 190 0
+shot plote6.png
+run 8 1
+run 190 0
+shot plote7.png
+run 8 1
+run 190 0
+shot plote8.png
+run 8 1
+run 190 0
+shot plote9.png
+run 8 1
+run 190 0
+shot plote10.png
+run 8 1
+run 190 0
+shot plote11.png
+run 8 1
+run 190 0
+shot plote12.png
+run 8 1
+run 190 0
+shot plote13.png
+run 8 1
+run 190 0
+shot plote14.png
+run 8 1
+run 190 0
+shot plote15.png
+run 8 1
+run 190 0
+shot plote16.png
+run 8 1
+run 190 0
+shot plote17.png
+run 8 1
+run 190 0
+shot plote18.png
+run 8 1
+run 190 0
+shot plote19.png
+run 8 1
+run 190 0
+shot plote20.png
+run 7 1024
+run 190 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot urinda-clear-saved.png

@@ -1,0 +1,311 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+run 145 144
+run 18 0
+shot ridge-mid.png
+run 13 96
+run 18 0
+run 8 1
+run 350 0
+shot rope-down.png
+run 8 32
+run 18 0
+run 8 1
+run 360 0
+shot rope-s.png
+run 55 160
+run 18 0
+shot ridge-far.png
+run 64 128
+run 190 0
+shot earth-overworld.png
+run 220 160
+run 18 0
+shot earth-way1.png
+run 155 32
+run 18 0
+shot earth-way2.png
+run 145 160
+run 18 0
+shot earth-way3.png
+run 1170 0
+run 8 32
+run 35 0
+run 8 128
+run 35 0
+run 8 1
+run 1900 0
+run 115 160
+run 18 0
+shot earth-way4.png
+run 118 96
+run 18 0
+shot fen-sw.png
+run 117 32
+run 18 0
+shot fen-sw2.png
+run 117 160
+run 18 0
+shot fen-sw3.png
+run 150 96
+run 18 0
+shot fen-sw4.png
+run 145 32
+run 18 0
+shot fen-sw5.png
+run 150 160
+run 18 0
+shot fen-sw6.png
+run 1170 0
+run 8 32
+run 35 0
+run 8 128
+run 35 0
+run 8 1
+run 1900 0
+run 158 128
+run 18 0
+shot fen-sw7.png
+run 37 32
+run 18 0
+run 8 1
+run 210 0
+shot fen-person.png
+run 8 1
+run 190 0
+shot troll-2.png
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+shot troll-3.png
+run 173 144
+run 18 0
+shot eld-east.png
+run 65 32
+run 18 0
+run 115 128
+run 18 0
+shot eld-east2.png
+run 37 32
+run 18 0
+run 128 128
+run 18 0
+shot eld-east3.png
+run 117 16
+run 18 0
+shot eld-cave1.png
+run 1170 0
+run 8 32
+run 35 0
+run 8 128
+run 35 0
+run 8 1
+run 1900 0
+run 16 80
+run 18 0
+run 32 96
+run 150 0
+shot eld-cave2.png
+run 64 64
+run 155 0
+shot urinda-enter.png
+run 210 64
+run 18 0
+shot forest-west.png
+run 150 64
+run 18 0
+shot forest-west2.png
+run 28 80
+run 18 0
+run 42 64
+run 145 0
+shot forest-next.png
+run 48 16
+run 18 0
+shot forest-nw.png
+run 48 80
+run 18 0
+run 45 64
+run 155 0
+shot urinda-true.png
+run 64 160
+run 18 0
+run 41 128
+run 140 0
+shot forest-return.png
+run 64 160
+run 18 0
+run 240 128
+run 18 0
+shot forest-east1.png
+run 220 32
+run 18 0
+shot eld-south1.png
+run 150 96
+run 18 0
+shot eld-south2.png
+run 121 160
+run 18 0
+shot eld-south3.png
+run 64 16
+run 125 0
+shot real-rampart.png
+run 220 0
+run 145 144
+run 18 0
+run 13 96
+run 18 0
+run 8 1
+run 350 0
+run 8 32
+run 18 0
+run 8 1
+run 360 0
+run 55 160
+run 18 0
+run 64 128
+run 190 0
+shot rampart-next.png
+run 8 32
+run 35 0
+run 8 128
+run 35 0
+run 8 1
+run 1900 0
+run 53 128
+run 18 0
+shot rampart-rope.png
+run 13 96
+run 18 0
+run 8 1
+run 350 0
+run 8 32
+run 18 0
+run 8 1
+run 360 0
+run 55 160
+run 18 0
+run 64 128
+run 190 0
+shot rampart-phase2.png
+run 37 160
+run 18 0
+shot rope2a.png
+run 8 32
+run 18 0
+run 8 1
+run 360 0
+shot rope2b.png
+run 64 64
+run 18 0
+shot rope3a.png
+run 42 32
+run 18 0
+shot rope3b.png
+run 8 1
+run 380 0
+shot rope3bottom.png
+run 23 64
+run 18 0
+run 8 1
+run 220 0
+shot rampart-loot.png
+run 8 16
+run 18 0
+run 8 1
+run 220 0
+shot rampart-loot2.png
+run 8 1
+run 190 0
+run 65 128
+run 18 0
+run 52 160
+run 18 0
+shot ramp2-exit.png
+run 8 32
+run 18 0
+run 8 1
+run 340 0
+run 77 128
+run 18 0
+shot ramp2-exit2.png
+run 64 64
+run 18 0
+run 42 32
+run 18 0
+run 8 1
+run 380 0
+shot ramp2-exit3.png
+run 8 32
+run 18 0
+run 8 1
+run 460 0
+run 64 64
+run 18 0
+run 42 32
+run 18 0
+run 8 1
+run 480 0
+shot ramp2-exit4.png
+run 64 160
+run 18 0
+shot ramp2-exit5.png
+run 37 144
+run 18 0
+run 72 128
+run 145 0
+shot ramp3.png
+run 13 96
+run 18 0
+shot ramp3marker.png
+run 48 160
+run 145 0
+shot ramp3check.png
+run 142 160
+run 18 0
+shot ramp3east.png
+run 108 96
+run 18 0
+shot ramp3-rope.png
+run 1170 0
+run 8 32
+run 35 0
+run 8 128
+run 35 0
+run 8 1
+run 1900 0
+run 94 96
+run 18 0
+shot ramp3-atrop.png
+run 37 32
+run 18 0
+run 8 1
+run 420 0
+shot ramp3lower.png
+run 13 144
+run 18 0
+run 8 32
+run 18 0
+run 8 1
+run 440 0
+shot ramp3lower2.png
+run 150 128
+run 18 0
+shot ramp3-red.png
+run 7 1024
+run 190 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot urinda-checkpoint.png
