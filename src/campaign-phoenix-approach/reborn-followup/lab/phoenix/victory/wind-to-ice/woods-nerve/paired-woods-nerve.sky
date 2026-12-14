@@ -1,0 +1,33 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot woods-cold.ppm
+run 150 160
+run 18 0
+run 125 16
+run 18 0
+run 23 128
+run 18 0
+run 8 1
+run 200 0
+shot nerve-chest.ppm
+run 8 1
+run 225 0
+run 7 1024
+run 190 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot nerve-saved.ppm
+inspect
+flush pickup-native.sav

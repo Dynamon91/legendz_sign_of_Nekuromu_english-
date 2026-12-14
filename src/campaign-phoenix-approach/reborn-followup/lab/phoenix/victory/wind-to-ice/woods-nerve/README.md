@@ -1,0 +1,4 @@
+# Nerve Cure: second field pickup verified
+The chest above the path in the first forest room was a second native Nerve Cure pickup still using Japanese. The previously guarded [Nerve Cure field-caption builder](../../laproll-peryton/localize_nerve_cure.py) also fixes this chest. At 240×160, the [original](nerve-base.png) and [translated](nerve-en.png) pictures differ only in the lowest dialogue strip, with ample margin. This is separate from the unchanged public patch.
+
+Run `paired-woods-nerve.sky` from the exact eastern-woods entry battery documented in the parent folder, RTC 1797122400. The clean campaign build 3790568d… and Nerve Cure candidate e2191c4c… reached the same native save at (124,32). The complete 128 KiB exports match exactly, SHA-256 `4c291bb13070d400e9dc4ac47b16c6d9080f0c2611891d0f64b99a2dcef6f770`. The candidate cold tape verifies the save stays unchanged with the native item in inventory. No ROMs, batteries, states, or release patch updates.

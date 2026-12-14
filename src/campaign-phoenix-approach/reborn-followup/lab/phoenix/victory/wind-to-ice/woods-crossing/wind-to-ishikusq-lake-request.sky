@@ -1,0 +1,903 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+run 150 96
+run 18 0
+run 40 128
+run 18 0
+run 75 32
+run 18 0
+inspect
+run 150 64
+run 18 0
+inspect
+run 150 64
+run 18 0
+run 150 32
+run 18 0
+run 145 128
+run 18 0
+run 150 32
+run 18 0
+run 150 128
+run 18 0
+inspect
+run 0 0
+inspect
+run 1000 0
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+run 115 128
+run 18 0
+inspect
+run 0 0
+inspect
+run 118 160
+run 18 0
+run 150 32
+run 18 0
+run 145 64
+run 18 0
+inspect
+run 0 0
+inspect
+run 110 64
+run 18 0
+run 8 1
+run 195 0
+inspect
+run 8 1
+run 190 0
+run 98 128
+run 18 0
+run 115 32
+run 18 0
+run 150 64
+run 18 0
+run 130 96
+run 18 0
+inspect
+run 0 0
+inspect
+run 12 128
+run 18 0
+run 125 96
+run 18 0
+inspect
+run 150 64
+run 18 0
+run 150 32
+run 18 0
+run 150 128
+run 18 0
+run 150 32
+run 18 0
+run 150 128
+run 18 0
+inspect
+run 0 0
+inspect
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+run 150 64
+run 18 0
+run 150 32
+run 18 0
+run 150 128
+run 18 0
+run 150 32
+run 18 0
+run 150 128
+run 18 0
+inspect
+run 0 0
+inspect
+run 113 128
+run 18 0
+run 120 96
+run 18 0
+inspect
+run 72 160
+run 18 0
+run 95 32
+run 18 0
+inspect
+run 950 0
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+inspect
+run 0 0
+inspect
+run 84 160
+run 18 0
+run 115 32
+run 18 0
+inspect
+run 150 160
+run 18 0
+run 95 32
+run 18 0
+inspect
+run 150 128
+run 18 0
+run 145 32
+run 18 0
+inspect
+run 220 0
+run 7 1024
+run 190 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+inspect
+run 8 1
+run 125 0
+run 8 2
+run 125 0
+run 150 160
+run 18 0
+inspect
+run 150 128
+run 18 0
+run 125 160
+run 18 0
+inspect
+run 150 32
+run 18 0
+run 145 96
+run 18 0
+inspect
+run 850 0
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+inspect
+run 0 0
+inspect
+run 145 160
+run 18 0
+run 90 32
+run 18 0
+inspect
+run 150 96
+run 18 0
+run 100 64
+run 18 0
+inspect
+run 150 96
+run 18 0
+run 105 32
+run 18 0
+inspect
+run 820 0
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+run 155 96
+run 18 0
+inspect
+run 0 0
+inspect
+run 135 160
+run 18 0
+run 115 128
+run 18 0
+inspect
+run 150 32
+run 18 0
+run 130 160
+run 18 0
+inspect
+run 48 96
+run 18 0
+run 8 1
+run 195 0
+inspect
+run 38 32
+run 18 0
+run 8 1
+run 195 0
+inspect
+run 8 1
+run 190 0
+run 110 16
+run 18 0
+run 150 144
+run 18 0
+inspect
+run 850 0
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+run 115 128
+run 18 0
+inspect
+run 0 0
+inspect
+run 150 144
+run 18 0
+run 120 16
+run 18 0
+inspect
+run 55 64
+run 18 0
+run 105 80
+run 18 0
+inspect
+run 117 16
+run 18 0
+inspect
+run 150 16
+run 18 0
+run 150 144
+run 18 0
+inspect
+run 150 80
+run 18 0
+run 110 16
+run 18 0
+inspect
+run 150 128
+run 18 0
+run 130 160
+run 18 0
+inspect
+run 890 0
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+run 122 128
+run 18 0
+inspect
+run 0 0
+inspect
+run 150 144
+run 18 0
+run 150 16
+run 18 0
+inspect
+run 105 128
+run 18 0
+run 100 16
+run 18 0
+inspect
+run 150 160
+run 18 0
+run 110 16
+run 18 0
+inspect
+run 95 32
+run 18 0
+run 115 128
+run 18 0
+inspect
+run 145 16
+run 18 0
+run 140 80
+run 18 0
+inspect
+run 900 0
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+run 115 64
+run 18 0
+run 115 16
+run 18 0
+inspect
+run 0 0
+inspect
+run 150 128
+run 18 0
+run 95 144
+run 18 0
+inspect
+run 42 64
+run 18 0
+run 73 80
+run 18 0
+inspect
+run 145 16
+run 18 0
+run 145 128
+run 18 0
+inspect
+run 150 64
+run 18 0
+run 150 80
+run 18 0
+inspect
+run 150 96
+run 18 0
+run 125 64
+run 18 0
+inspect
+run 145 160
+run 18 0
+run 90 32
+run 18 0
+run 150 96
+run 18 0
+run 100 64
+run 18 0
+inspect
+run 800 0
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+run 115 160
+run 18 0
+run 90 32
+run 18 0
+run 150 96
+run 18 0
+run 100 64
+run 18 0
+inspect
+run 0 0
+inspect
+run 150 64
+run 18 0
+run 130 16
+run 18 0
+inspect
+run 890 0
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+run 115 64
+run 18 0
+inspect
+run 0 0
+inspect
+run 84 128
+run 18 0
+run 110 16
+run 18 0
+inspect
+run 130 128
+run 18 0
+run 110 16
+run 18 0
+inspect
+run 150 160
+run 18 0
+run 120 128
+run 18 0
+inspect
+run 31 80
+run 18 0
+run 8 1
+run 200 0
+inspect
+run 12 64
+run 18 0
+run 8 1
+run 210 0
+inspect
+run 12 16
+run 18 0
+run 8 1
+run 190 0
+run 30 96
+run 18 0
+run 8 1
+run 190 0
+inspect
+run 64 32
+run 18 0
+run 95 160
+run 18 0
+inspect
+run 150 144
+run 18 0
+run 115 16
+run 18 0
+inspect
+run 19 128
+run 18 0
+run 80 32
+run 18 0
+run 96 64
+run 18 0
+inspect
+run 220 0
+inspect
+run 150 32
+run 18 0
+run 150 160
+run 18 0
+inspect
+run 800 0
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+run 150 160
+run 18 0
+inspect
+run 0 0
+inspect
+run 150 32
+run 18 0
+inspect
+run 150 160
+run 18 0
+run 145 32
+run 18 0
+inspect
+run 8 1
+run 190 0
+inspect
+run 8 1
+run 190 0
+run 150 96
+run 18 0
+run 118 32
+run 18 0
+inspect
+run 800 0
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+run 115 32
+run 18 0
+inspect
+run 0 0
+inspect
+run 220 0
+shot woods3-world.ppm
+inspect
+run 150 64
+run 18 0
+run 150 96
+run 18 0
+inspect
+run 150 32
+run 18 0
+run 150 64
+run 18 0
+inspect
+run 150 32
+run 18 0
+run 150 96
+run 18 0
+inspect
+run 850 0
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+run 155 64
+run 18 0
+inspect
+run 0 0
+inspect
+run 130 32
+run 18 0
+run 130 160
+run 18 0
+inspect
+run 150 80
+run 18 0
+run 150 64
+run 18 0
+inspect
+run 150 16
+run 18 0
+run 150 80
+run 18 0
+inspect
+run 150 16
+run 18 0
+run 150 80
+run 18 0
+inspect
+run 37 96
+run 18 0
+run 47 32
+run 18 0
+inspect
+run 1020 0
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+run 82 32
+run 18 0
+run 100 64
+run 18 0
+inspect
+run 0 0
+inspect
+run 150 64
+run 18 0
+run 110 80
+run 18 0
+inspect
+run 150 16
+run 18 0
+run 150 80
+run 18 0
+inspect
+run 150 160
+run 18 0
+run 150 128
+run 18 0
+inspect
+run 150 128
+run 18 0
+inspect
+run 800 0
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+inspect
+run 0 0
+inspect
+run 150 64
+run 18 0
+run 150 64
+run 18 0
+inspect
+run 150 32
+run 18 0
+inspect
+run 150 64
+run 18 0
+inspect
+run 65 16
+run 18 0
+run 105 64
+run 18 0
+shot backwest6.ppm
+inspect
+run 84 32
+run 18 0
+inspect
+run 1020 0
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+run 82 32
+run 18 0
+inspect
+run 0 0
+inspect
+run 48 160
+run 18 0
+run 210 0
+inspect
+run 72 32
+run 18 0
+run 210 0
+inspect
+run 64 64
+run 18 0
+run 210 0
+shot village-arrive3.ppm
+run 0 0
+run 240 0
+run 100 80
+run 18 0
+shot village-inside1.ppm
+run 7 1024
+run 210 0
+shot village-status.ppm
+inspect
+run 0 0
+inspect
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot village-save-confirmed.ppm
+inspect
+run 0 0
+inspect
+flush ishikusq-native.sav
+run 8 1
+run 125 0
+run 8 2
+run 125 0
+run 150 80
+run 18 0
+shot ish-nw1.ppm
+inspect
+run 48 64
+run 18 0
+shot ish-nw2.ppm
+run 75 16
+run 18 0
+shot ish-nw3.ppm
+inspect
+run 55 80
+run 18 0
+run 8 1
+run 220 0
+shot ish-npc1.ppm
+inspect
+run 8 1
+run 190 0
+shot ish-elder-00.ppm
+run 8 1
+run 190 0
+shot ish-elder-01.ppm
+run 8 1
+run 190 0
+shot ish-elder-02.ppm
+run 8 1
+run 190 0
+shot ish-elder-03.ppm
+run 8 1
+run 190 0
+shot ish-elder-04.ppm
+run 8 1
+run 190 0
+shot ish-elder-05.ppm
+run 8 1
+run 190 0
+shot ish-elder-06.ppm
+run 8 1
+run 190 0
+shot ish-elder-07.ppm
+run 8 1
+run 190 0
+shot ish-elder-08.ppm
+run 8 1
+run 190 0
+shot ish-elder-09.ppm
+run 8 1
+run 190 0
+shot ish-elder-10.ppm
+run 8 1
+run 190 0
+shot ish-elder-11.ppm
+run 8 1
+run 190 0
+shot ish-elder-12.ppm
+run 8 1
+run 190 0
+shot ish-elder-13.ppm
+run 8 1
+run 190 0
+shot ish-elder-14.ppm
+run 8 1
+run 190 0
+shot ish-elder-15.ppm
+inspect
+run 96 160
+run 18 0
+shot ish-houseexit1.ppm
+run 60 32
+run 18 0
+shot ish-houseexit2.ppm
+inspect
+run 42 32
+run 18 0
+shot ish-houseexit3.ppm
+run 95 64
+run 18 0
+shot ish-houseexit4.ppm
+inspect
+run 150 32
+run 18 0
+shot ish-sw1.ppm
+inspect
+run 48 128
+run 18 0
+run 8 1
+run 195 0
+shot ish-sw2.ppm
+inspect
+run 12 32
+run 18 0
+run 8 1
+run 200 0
+shot ish-sw3.ppm
+inspect
+run 8 1
+run 190 0
+shot ish-boy-00.ppm
+run 8 1
+run 190 0
+shot ish-boy-01.ppm
+run 8 1
+run 190 0
+shot ish-boy-02.ppm
+run 8 1
+run 190 0
+shot ish-boy-03.ppm
+run 8 1
+run 190 0
+shot ish-boy-04.ppm
+run 8 1
+run 190 0
+shot ish-boy-05.ppm
+run 8 1
+run 190 0
+shot ish-boy-06.ppm
+run 8 1
+run 190 0
+shot ish-boy-07.ppm
+run 8 1
+run 190 0
+shot ish-boy-08.ppm
+run 8 1
+run 190 0
+shot ish-boy-09.ppm
+run 8 1
+run 190 0
+shot ish-boy-10.ppm
+run 8 1
+run 190 0
+shot ish-boy-11.ppm
+run 8 1
+run 190 0
+shot ish-boy-12.ppm
+run 8 1
+run 190 0
+shot ish-boy-13.ppm
+run 8 1
+run 190 0
+shot ish-boy-14.ppm
+run 8 1
+run 190 0
+shot ish-boy-15.ppm
+run 8 1
+run 190 0
+shot ish-boy-16.ppm
+run 8 1
+run 190 0
+shot ish-boy-17.ppm
+run 8 1
+run 190 0
+shot ish-boy-18.ppm
+run 8 1
+run 190 0
+shot ish-boy-19.ppm
+inspect
+run 8 1
+run 190 0
+shot ish-lake-00.ppm
+run 8 1
+run 190 0
+shot ish-lake-01.ppm
+run 8 1
+run 190 0
+shot ish-lake-02.ppm
+run 8 1
+run 190 0
+shot ish-lake-03.ppm
+run 8 1
+run 190 0
+shot ish-lake-04.ppm
+run 8 1
+run 190 0
+shot ish-lake-05.ppm
+run 8 1
+run 190 0
+shot ish-lake-06.ppm
+run 8 1
+run 190 0
+shot ish-lake-07.ppm
+run 8 1
+run 190 0
+shot ish-lake-08.ppm
+run 8 1
+run 190 0
+shot ish-lake-09.ppm
+run 8 1
+run 190 0
+shot ish-lake-10.ppm
+run 8 1
+run 190 0
+shot ish-lake-11.ppm
+run 8 1
+run 190 0
+shot ish-lake-12.ppm
+run 8 1
+run 190 0
+shot ish-lake-13.ppm
+run 8 1
+run 190 0
+shot ish-lake-14.ppm
+run 8 1
+run 190 0
+shot ish-lake-15.ppm
+run 8 1
+run 190 0
+shot ish-lake-16.ppm
+run 8 1
+run 190 0
+shot ish-lake-17.ppm
+run 8 1
+run 190 0
+shot ish-lake-18.ppm
+run 8 1
+run 190 0
+shot ish-lake-19.ppm
+run 8 1
+run 190 0
+shot ish-lake-20.ppm
+run 8 1
+run 190 0
+shot ish-lake-21.ppm
+inspect
+run 7 1024
+run 190 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot ish-lake-saved.ppm
+inspect
+run 0 0
+inspect
+flush ishikusq-lake-native.sav

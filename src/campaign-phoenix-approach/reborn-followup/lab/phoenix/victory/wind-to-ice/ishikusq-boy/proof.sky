@@ -1,0 +1,78 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot wind-cold.ppm
+run 150 80
+run 18 0
+inspect
+run 48 64
+run 18 0
+run 75 16
+run 18 0
+inspect
+run 55 80
+run 18 0
+run 8 1
+run 220 0
+inspect
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+run 8 1
+run 190 0
+inspect
+run 96 160
+run 18 0
+run 60 32
+run 18 0
+inspect
+run 42 32
+run 18 0
+run 95 64
+run 18 0
+inspect
+run 150 32
+run 18 0
+inspect
+run 48 128
+run 18 0
+run 8 1
+run 195 0
+inspect
+run 12 32
+run 18 0
+run 8 1
+run 200 0
+shot ish-sw3.ppm
