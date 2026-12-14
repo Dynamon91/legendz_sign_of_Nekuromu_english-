@@ -11,3 +11,10 @@ Use the [Japanese GBA staff-roll reference](https://raido.moe/staff/gba/gba_lege
 **[████░░░░░░] 4/10 milestones verified.** No credits insertion, ROM/battery upload, or public patch update.
 
 **Next milestone step:** Trace the credits renderer and its width/spacing controls, then verify every group through the complete roll and cold-reopen clear data with the same Soul Doll at the actual campaign ending.
+
+## Sequel renderer probe (not a credits translation)
+The [preceding game's documented credits parser](https://github.com/mtlgames/legendz-yomigaeru-shiren-no-shima-en/blob/v1.2/docs/re/text.md#L82-L84) gives a hypothesis: F1 and F2 consume one operand, and F3, FD, FF are single-byte page, newline and end controls. With those widths the audited BLVJ sequel stream tokenizes to exactly 18 pictures, 85 palette changes, 17 page breaks, 294 newlines and one final terminator, with no unknown or truncated controls. These are structural checks, not proof of what the sequel draws.
+
+`probe_credit_glyphs.py` has a read-only default mode. For the disposable candidate, use the exact audited campaign ROM and `--offset 0x9d827d --expected 1a2919001f0a14 --replacement a4a5a600a4a5a6 --probe <new-local-path>`. This replaces part of one staff line with candidate uppercase glyphs. The program refuses other ROM identities, changed stream hashes, unexpected target bytes, crossing a control/operand, a non-glyph replacement, or overwriting an existing file. Reproduced candidate SHA-256: `41f169f62a33cb43032148dca2477ce3fa161b85a7db95aa3296cf733fd837ea`. Byte comparison verifies no changes outside the selected glyph window, and both audited references retain their original values. No ROM file is included.
+
+Once the campaign reaches the ending, compare the unmodified roll to this probe at 240×160, including before and after the altered line, page and picture transitions, and the original end-of-roll return. Do not copy the other title's staff list, assume lowercase or punctuation renders, repoint the possible interior reference, or count credits complete before the native roll and clear-data reload pass.
