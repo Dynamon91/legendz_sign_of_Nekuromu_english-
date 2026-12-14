@@ -1,0 +1,279 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+run 150 144
+run 18 0
+shot to-market1.png
+run 42 32
+run 18 0
+run 135 128
+run 18 0
+shot to-market2.png
+run 48 64
+run 18 0
+run 56 160
+run 18 0
+shot breakout.png
+run 150 128
+run 18 0
+run 85 144
+run 18 0
+shot district-out.png
+run 48 32
+run 18 0
+run 103 128
+run 18 0
+shot district-out2.png
+run 70 16
+run 18 0
+run 66 144
+run 18 0
+shot district-out3.png
+run 64 64
+run 18 0
+run 44 16
+run 18 0
+shot district-out4.png
+run 64 32
+run 18 0
+run 62 128
+run 130 0
+shot house-out.png
+run 64 160
+run 18 0
+run 95 128
+run 18 0
+shot house-out2.png
+run 75 16
+run 18 0
+run 100 144
+run 18 0
+shot house-out3.png
+run 89 80
+run 18 0
+shot house-out4.png
+run 58 16
+run 18 0
+run 60 128
+run 18 0
+shot house-out5.png
+run 64 64
+run 18 0
+run 60 32
+run 145 0
+shot storage-out.png
+run 32 144
+run 18 0
+run 56 128
+run 18 0
+shot behind-npcs.png
+run 117 32
+run 18 0
+run 100 160
+run 18 0
+shot south-around.png
+run 48 96
+run 18 0
+run 78 32
+run 18 0
+shot south-around2.png
+run 48 96
+run 18 0
+run 80 160
+run 18 0
+shot south-around3.png
+run 48 160
+run 18 0
+run 30 144
+run 18 0
+shot south-around4.png
+run 109 128
+run 18 0
+shot south-around5.png
+run 64 160
+run 18 0
+run 64 144
+run 18 0
+shot south-around6.png
+run 64 16
+run 18 0
+run 48 144
+run 155 0
+shot out-market.png
+run 145 144
+run 18 0
+run 130 160
+run 18 0
+shot market-east.png
+run 118 32
+run 100 160
+run 100 128
+run 200 160
+run 85 160
+run 118 144
+run 18 0
+run 48 144
+run 18 0
+shot palminia-out.png
+run 78 32
+run 18 0
+run 122 128
+run 18 0
+run 151 128
+run 18 0
+run 64 144
+run 18 0
+run 64 32
+run 18 0
+run 88 160
+run 18 0
+run 64 16
+run 18 0
+shot penantos-left-route.png
+run 150 128
+run 18 0
+shot penantos-left-route2.png
+run 1170 0
+run 8 32
+run 35 0
+run 8 128
+run 35 0
+run 8 1
+run 1900 0
+run 88 128
+run 18 0
+run 54 144
+run 165 0
+shot warp-chamber.png
+run 8 1024
+run 420 0
+run 8 32
+run 70 0
+run 8 1
+run 420 0
+run 150 32
+run 18 0
+run 8 16
+run 70 0
+run 8 16
+run 70 0
+run 8 16
+run 70 0
+run 8 16
+run 70 0
+run 8 16
+run 70 0
+shot warp.png
+run 8 1
+run 185 0
+run 8 1
+run 650 0
+shot folks.png
+run 42 32
+run 18 0
+run 114 144
+run 15 0
+run 64 144
+run 18 0
+run 165 144
+run 18 0
+shot folks-first.png
+run 220 144
+run 18 0
+run 120 16
+run 18 0
+shot folks-east.png
+run 1170 0
+run 8 32
+run 35 0
+run 8 128
+run 35 0
+run 8 1
+run 1900 0
+run 143 144
+run 18 0
+run 150 80
+run 18 0
+shot folks-north.png
+run 150 16
+run 18 0
+shot ice-near.png
+run 124 144
+run 18 0
+run 64 128
+run 18 0
+run 73 144
+run 18 0
+run 94 64
+run 18 0
+run 42 80
+run 18 0
+run 23 128
+run 18 0
+run 8 1
+run 235 0
+shot triton-new.png
+run 8 32
+run 35 0
+run 8 128
+run 35 0
+run 8 1
+run 1900 0
+run 64 128
+run 18 0
+run 73 144
+run 18 0
+run 94 64
+run 18 0
+run 42 80
+run 18 0
+run 23 128
+run 18 0
+run 8 1
+run 235 0
+shot triton-answer.png
+run 8 1
+run 190 0
+shot t0.png
+run 8 1
+run 190 0
+shot t1.png
+run 8 1
+run 190 0
+shot t2.png
+run 8 1
+run 190 0
+shot t3.png
+run 8 1
+run 190 0
+shot t4.png
+run 8 1
+run 190 0
+shot t5.png
+run 8 1
+run 190 0
+shot t6.png
+run 8 1
+run 190 0
+shot t7.png
+run 8 1
+run 190 0
+shot t8.png
+run 8 1
+run 190 0
+shot t9.png
+run 7 1024
+run 190 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot pass-saved.png
