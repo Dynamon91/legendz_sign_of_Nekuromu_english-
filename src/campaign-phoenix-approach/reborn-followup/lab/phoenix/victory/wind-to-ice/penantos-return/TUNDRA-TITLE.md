@@ -1,0 +1,3 @@
+# Tundra Path arrival title
+
+The exact Phoenix campaign candidate `61c966b51e1fe6ed400e6f767c9d3ce6eeade0373b852ac94c705b1bcee3a9e6`, built with the guarded `localize_tundra.py`, uses **TUNDRA PATH** to match the field menu and hides the duplicate Japanese subtitle. Identical normal input from the older, cold-verified Undine checkpoint at RTC 1797122400 gave the paired 240×160 previews (only title bands differ; gameplay pixels y16–143 match). Both wrote ordinary 131,072-byte saves and cold-continued at (136,192), with identical entire 64 KiB Soul Doll banks; whole-file hashes differ. This is a separate localization candidate. The pinned campaign and public release are unchanged.
