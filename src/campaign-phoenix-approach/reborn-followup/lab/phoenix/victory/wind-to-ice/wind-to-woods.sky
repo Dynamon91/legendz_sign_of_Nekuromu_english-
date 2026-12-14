@@ -1,0 +1,181 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot wind-cold.ppm
+run 150 96
+run 18 0
+run 40 128
+run 18 0
+shot route-grey.ppm
+run 75 32
+run 18 0
+shot route-south.ppm
+inspect
+run 150 64
+run 18 0
+shot route-ridge.ppm
+inspect
+run 150 64
+run 18 0
+run 150 32
+run 18 0
+run 145 128
+run 18 0
+run 150 32
+run 18 0
+run 150 128
+run 18 0
+shot route-ridge2.ppm
+inspect
+run 0 0
+inspect
+run 1000 0
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+run 115 128
+run 18 0
+shot route-ridge3.ppm
+inspect
+run 0 0
+inspect
+run 118 160
+run 18 0
+run 150 32
+run 18 0
+run 145 64
+run 18 0
+shot route-ridge4.ppm
+inspect
+run 0 0
+inspect
+run 110 64
+run 18 0
+run 8 1
+run 195 0
+shot route-aroma.ppm
+inspect
+run 8 1
+run 190 0
+run 98 128
+run 18 0
+run 115 32
+run 18 0
+run 150 64
+run 18 0
+run 130 96
+run 18 0
+shot route-ridge5.ppm
+inspect
+run 0 0
+inspect
+run 12 128
+run 18 0
+shot route-ridge5a.ppm
+run 125 96
+run 18 0
+shot route-ridge6.ppm
+inspect
+run 150 64
+run 18 0
+run 150 32
+run 18 0
+run 150 128
+run 18 0
+run 150 32
+run 18 0
+run 150 128
+run 18 0
+shot route-ridge7.ppm
+inspect
+run 0 0
+inspect
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+run 150 64
+run 18 0
+run 150 32
+run 18 0
+run 150 128
+run 18 0
+run 150 32
+run 18 0
+run 150 128
+run 18 0
+shot route-ridge8.ppm
+inspect
+run 0 0
+inspect
+run 113 128
+run 18 0
+shot fork1.ppm
+run 120 96
+run 18 0
+shot fork2.ppm
+inspect
+run 72 160
+run 18 0
+shot fork3.ppm
+run 95 32
+run 18 0
+shot fork4.ppm
+inspect
+run 950 0
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+shot fork-field.ppm
+inspect
+run 0 0
+inspect
+run 84 160
+run 18 0
+shot fork-exit1.ppm
+run 115 32
+run 18 0
+shot fork-exit2.ppm
+inspect
+run 150 160
+run 18 0
+shot fork-exit3.ppm
+run 95 32
+run 18 0
+shot fork-exit4.ppm
+inspect
+run 150 128
+run 18 0
+shot fork-exit5.ppm
+run 145 32
+run 18 0
+shot fork-exit6.ppm
+inspect
+run 220 0
+shot woods-enter.ppm
+run 7 1024
+run 190 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot woods-saved.ppm
+inspect
+flush halhadai-woods-native.sav

@@ -1,0 +1,79 @@
+run 375 0
+run 15 1024
+run 260 0
+run 15 1024
+run 185 0
+run 8 1
+run 412 0
+inspect
+shot wind-cold.ppm
+run 150 96
+run 18 0
+run 40 128
+run 18 0
+shot route-grey.ppm
+run 75 32
+run 18 0
+shot route-south.ppm
+inspect
+run 150 64
+run 18 0
+shot route-ridge.ppm
+inspect
+run 150 64
+run 18 0
+run 150 32
+run 18 0
+run 145 128
+run 18 0
+run 150 32
+run 18 0
+run 150 128
+run 18 0
+shot route-ridge2.ppm
+inspect
+run 0 0
+inspect
+run 1000 0
+run 7 32
+run 70 0
+run 7 128
+run 80 0
+run 8 1
+run 2150 0
+run 115 128
+run 18 0
+shot route-ridge3.ppm
+inspect
+run 0 0
+inspect
+run 118 160
+run 18 0
+run 150 32
+run 18 0
+run 145 64
+run 18 0
+shot route-ridge4.ppm
+inspect
+run 0 0
+inspect
+run 110 64
+run 18 0
+run 8 1
+run 195 0
+shot route-aroma.ppm
+run 8 1
+run 220 0
+run 7 1024
+run 190 0
+run 7 32
+run 55 0
+run 7 32
+run 55 0
+run 7 1
+run 190 0
+run 7 1
+run 775 0
+shot aroma-saved.ppm
+inspect
+flush aroma-native.sav
